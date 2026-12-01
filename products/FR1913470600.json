@@ -1,110 +1,287 @@
 {
   "serviceIdentification": {
     "fedRampPackageId": "FR1913470600",
-    "providerName": "Palo Alto Networks, Inc.",
+    "ueiNumber": "KXQCTZ1GS851",
+    "providerName": "Palo Alto Networks Government Cloud Services",
     "serviceName": "Palo Alto Networks Government Cloud Services",
-    "serviceAcronym": "Palo Alto Networks Government Cloud Services",
-    "serviceDescription": "Strata Network Security Platform\n\nSecure users, apps, and data anywhere— on-premises, in the cloud, or hybrid. Get complete Zero Trust network security to see and secure everything from your headquarters to branch offices and data centers, as well as your mobile workforce.\n \nPrisma Access - a Secure Access Service Edge (SASE) that provides scalable, cloud-delivered networking and security to branch offices and remote users. With Prisma Access, agencies are able to rapidly enable consistent, secure connectivity for remote locations and employees.\n\nPrisma SD-WAN - a product that provides deep application visibility, with Layer 7 intelligence for network policy creation and traffic engineering. It automates operations and problem avoidance using machine learning and data science methodologies. Prisma SD-WAN enables branch services such as networking and security to be delivered from the cloud, simplifying WAN management.\n\nZTNA Connector - The Zero Trust Network Access (ZTNA) Connector lets you connect Prisma Access to your organization's private apps simply and securely. ZTNA Connector provides mobile users and users at branch locations access to your private apps using an automated secure tunnel. Because the ZTNA Connector sets up the tunnels automatically, you don't have to manually set up IPSec tunnels and routing to the data center or headquarters locations, public cloud locations, and partner networks where your private apps are located.\n\nColo Connect - Colo-Connect builds on the Colo-based performance hub concept, offering high-bandwidth (up to 20 Gbps) private connections along with seamless Layer 2/3 connectivity to Prisma Access from existing performance hubs. \n\nTraffic Replication - We partnered with Google Cloud Platform (GCP) to enable Google Cloud Packet Mirroring outside the Prisma Access security processing node so it wouldn’t interfere with the security inspection efficacy and overall performance of Prisma Access.Google Cloud Packet Mirroring clones the traffic and delivers a line-rate performance with zero impact on current operations. As with any GCP service, traffic cloning enables Prisma Access Traffic Replication to elastically manage the scale of traffic volume for any of the largest organizations.\n\n5g SASE - Prisma SASE 5G extends comprehensive zero-trust security to enterprise 5G deployments. Prisma SASE 5G feature integrates zero-trust security with 5G networks, enabling service providers to offer comprehensive SASE services for 5G-connected devices without the complexity of agents or inline hardware.\n\nExplicit Proxy - Prisma Access provides a complete cloud Secure Web Gateway (SWG) capability, including an Explicit Proxy connection method based in the cloud. If your organization’s existing network already uses explicit proxy and deploys PAC files on your client endpoints, you can smoothly migrate from legacy proxy-based SWG solutions to Prisma Access to secure mobile users’ outbound internet traffic. You can also use an Explicit Proxy if you need to use a proxy for compliance purposes.\n\nCloud Manager for Prisma Access - a cloud delivered solution used by customers to manage Prisma Access from Palo Alto Networks’ Hub. Fawkes allows customers to quickly onboard branches and mobile users through an intuitive and function oriented user experience. Fawkes also provides configuration management of Prisma Access’ security policies.\n\nStrata Logging Service (SLS, formerly CDL) - collects, normalizes, and integrates data from Palo Alto Networks products with public cloud scale.\n\nWildFire - an analysis and prevention engine for highly evasive zero-day exploits and malware. The cloud-based service employs a unique multi-technique approach combining dynamic and static analysis and innovative machine learning techniques to detect and prevent even the most evasive threats. It is a subscription service that works with the Palo Alto Networks Next Generation Firewalls (including VM-Series and CN-Series), Prisma Access, Prisma Cloud, Cortex XSIAM, and Cortex XDR.\n\nAdvanced URL Filtering - Advanced URL Filtering is a comprehensive URL filtering solution that protects your network and users from web-based threats. Combining the capabilities of PAN-DB with a web security engine powered by machine learning, Advanced URL Filtering categorizes and blocks malicious URLs in real-time. With an Advanced URL Filtering license (or legacy URL filtering license), you can restrict access to websites and control user interactions with web content. For example, you can prevent users from accessing websites known to host malware or entering corporate credentials into websites in specific categories.\n\nSaaS Security (API, Inline, SSPM) - is an integrated CASB (Cloud Access Security Broker) solution that helps Security teams meet the challenges of protecting the growing availability of sanctioned and unsanctioned SaaS applications and maintaining compliance consistently in the cloud while stopping threats to sensitive information, users and resources. SaaS Security Inline helps discover and manage risks posed by unsanctioned SaaS applications while SaaS Security Posture Management (SSPM) helps detect and remediate misconfigured security settings in sanctioned SaaS applications through continuous monitoring.\n\nInline DLP - serves as a data security service integrated with various Palo Alto Networks services (called channels) such as SaaS Security, Prisma Access, Prisma Cloud, and the Next Generation Firewall platform to provide data security at these various enforcement points. These channels send files to the DLP service via APIs, where DLP will scan the file, perform analysis to detect sensitive data in violation of customer policies in the file, and return this verdict and other data back to the channel. The channel then uses this information to take remedial action in order to protect sensitive data.\n\nEmail DLP - Enterprise DLP prevents exfiltration of emails containing sensitive information with AI/ML powered data detections. For example, Enterprise DLP can prevent exfiltration of sensitive data over an outbound email sent from a salesperson within your organization to their personal email.\n\nACE - a generic platform that enables the firewall or Panorama to download App-IDs from the cloud for applications that do not have specific predefined App-IDs from the Palo Alto Networks content releases.\n\nCIE - Identity-based security controls are a foundational requirement to achieve Zero Trust. Palo Alto Networks Cloud Identity Engine is an entirely new cloud-based architecture for identity-based security that can consistently authenticate and authorize your users, regardless of location and where user identity stores live - on-premises, in the cloud, or hybrid. As a result, security teams can effortlessly allow all users access to applications and data everywhere and quickly move toward a Zero Trust security posture.\n\nIoT Security - Protects your IoT attack surface with the industry’s smartest IoT Security solution delivering ML-powered visibility, prevention, and zero-trust enforcement in a single platform. IoT Edge Cloud now included. \n\nDevice Security - a unified, AI-first solution that provides comprehensive\nprotection and monitoring across your entire attack surface. To achieve this, it discovers all connected devices, as well as identifies and mitigates hidden risks that would otherwise remain invisible.\n\nPrisma SD-WAN - a product that provides deep application visibility, with Layer 7 intelligence for network policy creation and traffic engineering. It automates operations and problem avoidance using machine learning and data science methodologies. Prisma SD-WAN enables branch services such as networking and security to be delivered from the cloud, simplifying WAN management.\n\nStrata® Cloud Manager (SCM) for Prisma Access - AI-powered unified solution for managing and operating the entire network security infrastructure. It transforms how organizations oversee their NGFW & SASE deployments, aggregating telemetry from every enforcement point to deliver actionable insights. By combining AI-driven intelligence, automated operations, and integrated threat intelligence, it helps security teams stay ahead of emerging risks, maintain optimal performance, and reduce operational costs.\nStrata Cloud Manager is available in Essentials and Pro (paid) tiers.\n\nCloud Next-Generation Firewall (CNGFW) - Cloud NGFW is Palo Alto Networks ML-powered Next-Generation Firewall (NGFW) capability delivered as a fully managed cloud-native service by Palo Alto Networks on the Amazon Web Services (AWS) and Azure platforms. This deployment model combines the power of the Palo Alto NGFW with the ease of use. The Cloud NGFW service provides advanced application visibility and access control using Palo Alto Networks’ App-ID and URL filtering technologies. It provides threat prevention and detection through cloud-delivered security services and threat prevention signatures.\n\nMSP for Prisma SASE - a set of two services (pa-passthru-api-service and pa-custom-api-service) that provide APIs to support the following functionality: Aggregate application, application usage, threats and URL metrics across tenants in a tenant hierarchy Constrain the list of tenants being aggregated to the list of tenants that are authorized for the user in question.\n\nAIOps - AIOps harnesses big data from operational appliances and has the unique ability to detect and respond to issues instantaneously. Using the power of ML, AIOps strategizes using the various forms of data it compiles to yield automated insights that work to refine and iterate continually. AIOps seeks to address a quickly evolving IT landscape using the convenience of machine learning, automation and big data.\n\nRemote Browser Isolation (RBI) - Fully isolate zero-day web attacks far away from local devices and browsers. Deliver superior browser isolation without sacrificing web performance with Palo Alto Network’s RBI, which combines the latest isolation technologies with proprietary technologies and creates a no-code execution channel between users and web content.\n\nAdvanced Threat Prevention (ATP) - Advanced Threat Prevention Powered by Precision AI defends your network against both commodity threats—which are pervasive but not sophisticated—and targeted, advanced threats perpetuated by organized cyber adversaries. Advanced Threat Prevention includes comprehensive exploit, malware, and command-and-control protection, and Palo Alto Networks frequently publishes updates that equip the firewall with the very latest threat intelligence.\n\nPrisma Access Browser (PAB) - The Prisma Access Secure Enterprise Browser (Prisma Access Browser) is a browser designed specifically for enterprise use and is fortified with security features to protect users and organizations against cyber threats like phishing, malware, eavesdropping, and data exfiltration. Prisma Access Browser is the only solution that secures both managed and unmanaged devices, through a natively integrated enterprise browser that extends protection to the devices by placing security in the browser.\n\r\n\r\nRBI (Remote Browser Isolation): RBI is an isolation solution that can isolate all malware, including zero-day attacks that result from browsing and web activity, away from your end users and your network. Natively integrated with Prisma Access, RBI allows you to easily apply isolation profiles to existing security policies. With isolation profiles, you can control what browser actions are permitted for your users.\r\n\r\nAll traffic in isolation undergoes analysis and threat prevention provided by Cloud-Delivered Security Services such as Advanced Threat Prevention, Advanced WildFire, Advanced URL Filtering, DNS Security, and SaaS Security.\nApp Services (Hub, API Gateway, Visualization & Reporting, Prisma Access Insights)\n●        API Gateway supports unified access to the open APIs of PANW SASE applications. Currently, API Gateway is used by Cloud Management      Prisma Access, SD-WAN, Cortex Data Lake (CDL), and Prisma Access Insights customers. Working in conjunction with PANW Global IdP (Identity Provider), which provides authentication services, API Gateway provides authorization services for RESTful API and routing those APIs to multiple applications and regions.\n●        Prisma Access Insights is a comprehensive platform for global visibility and monitoring for the Prisma Access service. It continuously monitors the health and performance of your Prisma Access environment with Insights in the Prisma Access app.\n●        Visualization & Reporting is the security visualization and reporting product for network security use cases. It provides dashboards to end users to monitor and understand the security of their networks and how different security subscriptions from Palo Alto Networks are performing.\n\nCortex\n\nPalo Alto Networks offers the industry’s most comprehensive product portfolio for security operations, empowering organizations and agencies with best-in-class detection, investigation, automation, and response capabilities.\n\nCortex XDR - a cloud-based service providing a prevention, detection and response platform that integrates network, endpoint, and cloud data to stop sophisticated attacks. Cortex XDR leverages logs, alerts, and information from Palo Alto Networks and third-party security products. It also enforces security policies on endpoints, preventing malware and data loss. Cortex XDR correlates security alerts and network logs with the endpoint processes that generated the alerts, allowing customers to investigate security alerts, as well as search for and remotely respond to threats.\n\nCortex Xpanse - an active attack surface management solution that helps your organization discover, understand and respond to unknown risks in all internet-connected systems and services. Xpanse scans the entire internet automatically and continuously, discovering and indexing previously unknown risks, using supervised ML models to continuously map your attack surface and prioritize remediation efforts, while reducing MTTR with the help of built-in automated playbooks.\n\nCortex XSIAM - a cloud-delivered, integrated SOC platform that unifies key functions, including EDR, XDR, SOAR, ASM, UEBA, TIP, and SIEM, consolidating multiple products into a single, integrated platform. XSIAM delivers an intelligent data foundation by integrating telemetry from any source, providing unified security operations across any hybrid IT architecture.\n\nCortex XSOAR - a comprehensive security orchestration, automation, and response (SOAR) platform that unifies case management, automation, real-time collaboration, and threat intelligence management to serve security teams across the incident lifecycle.\n\nCortex Cloud - a unified security platform that enhances application security, cloud posture management and runtime protection. It integrates AppSec, identity, data, cloud infrastructure, and workload security while providing a code-to-cloud-to-runtime-to-SOC approach. With a strong shift-left strategy, it enables proactive remediation using both in-house and third-party tools. The Cloud Detection and Response (CDR) capabilities leverage multiple data sources to deliver real-time threat detection, protection and automated response. \n\nPrisma Cloud Enterprise (SaaS) - We secure applications from code to cloud, enabling security and DevOps teams to collaborate effectively and accelerate secure cloud-native application development and deployment.\n\n\n\nPrisma Cloud - a cloud-native security platform that consistently provides comprehensive visibility into misconfiguration and over-permissive roles, with threat detection and compliance assurance across multi-cloud environments.\n●        CSPM\n●        Agentless Workload Security\n●        CIEM\n●        API Visibility\n●        Secret Security\n●        SCA\n●        IaC Security\n\nPrisma Cloud Compute (Delivered via Prisma Cloud) - a cloud-native platform that delivers cloud workload protection. Prisma Cloud Compute provides holistic protection across hosts, containers, and serverless deployments in any cloud, throughout the software lifecycle. Prisma Cloud Compute protects all workloads regardless of their underlying compute technology or the cloud in which they run. In addition, it provides Web Application and API Security (WAAS) for any cloud native architecture.\n●        Cloud Workload Protection\n●        Web Application API Security",
-    "certificationType": "Rev5",
-    "website": "https://www.paloaltonetworks.com/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Palo%20Alto%20Logo.png",
-    "ueiNumber": "KXQCTZ1GS851"
+    "serviceAcronym": "GCS-MOD",
+    "serviceDescription": "The GCS boundary encompasses Palo Alto Networks’ cloud-delivered network security, operations, and cloud protection portfolio:\nStrata & Network Security: Strata Cloud Manager (SCM), Strata Logging Service (SLS), and cloud-delivered security services (CDSS) including Advanced WildFire, Advanced Threat Prevention (ATP), Advanced URL Filtering (AURL), Advanced DNS Security, Enterprise DLP, IoT/Device Security, and Quantum-Safe Security.\n\nPrisma SASE: Prisma Access (SSE/ZTNA), Prisma SD-WAN, Autonomous Digital Experience Management (ADEM), and Prisma Access Browser, providing secure connectivity for federal branches and mobile users.\n\nCortex Security Operations: Cortex XSIAM, Cortex XDR, Cortex XSOAR, and Cortex Xpanse, providing centralized logging, threat detection, investigation, attack surface discovery, and SOAR capabilities.\n\nPrisma Cloud: Cloud Security Posture Management (CSPM), Cloud Workload Protection (CWPP), and code-to-cloud infrastructure security.  \n\nPlatform Services & Integrations: Palo Alto Networks Hub, unified API Gateway, and Cloud Identity Engine (CIE).",
+    "certificationType": "20x",
+    "website": "https://www.paloaltonetworks.com/security-for/government/fedramp",
+    "logo": "https://www.paloaltonetworks.com/content/dam/pan/en_US/images/logos/brand/primary-company-logo/PANW_Parent_Brand_Primary_Logo_RGB.png"
   },
   "serviceProperties": {
     "serviceType": [
       "SaaS"
     ],
-    "deploymentModel": "Government Community Cloud"
+    "deploymentModel": "Government Community Cloud",
+    "businessCategory": [
+      "Network Management",
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://fedramp.trust.paloaltonetworks.com/",
+      "repositoryDescription": "FedRAMP Trust Center",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Email fedramp@paloaltonetworks.com",
+      "sharingDecisionPolicy": "Access may be given to Federal Agencies or Commercial Entities needing FedRAMP Certified Products. Commercial Entities must be under NDA."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scg.json",
+      "repositoryDescription": "Secure Configuration Guidance",
+      "authenticationRequired": false,
+      "usageInstructions": "Fetch the machine-readable guide from this URL (no authentication required); a human-readable rendering is served alongside it at /api/v1/fedramp/20x/systems/panw-gcs-moderate/scg.md. Each section carries the setting, its hardened value, and verification steps — apply the settings for your deployment model and re-check after provider releases, which are versioned and announced through the published release history."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Availability"
+        ],
+        "url": "https://status.paloaltonetworks.com",
+        "repositoryDescription": "Current and 30-day historical availability of core services (CDS-CSO-AVR).",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Minimum Assessment Scope"
+        ],
+        "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/mas.json",
+        "repositoryDescription": "Minimum Assessment Scope: in-scope information resources, information flows and security categories, third-party resources, and supplemental materials (MAS-CSO-IIR/FLO/TPR/SUP).",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email fedramp@paloaltonetworks.com"
+      },
+      {
+        "repositoryType": [
+          "Cryptographic Module Inventory"
+        ],
+        "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/manifest.json",
+        "repositoryDescription": "Cryptographic module inventory (CMU-CSO-CMD): modules, CMVP validation status, requirement levels and risk decisions — the `crypto` section of the public manifest.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2026-12-16",
+    "significantChangeNotificationMechanism": {
+      "description": "Significant changes are evaluated against the CR26 change types, approved in-app, and notified to each recorded recipient (FedRAMP, agencies) with per-recipient delivery state. Every CR26 notification window is tracked as a business-day obligation with automated reminders; late notices are permanently flagged in the history and audit feeds.",
+      "historyFeed": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scn.json",
+      "auditRecords": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scn-audit.json"
+    },
+    "specificServicesNarrative": "None",
+    "perServiceMaterialsExplanation": "https://www.paloaltonetworks.com/security-for/government/fedramp",
+    "agencyUseCases": {
+      "useCases": [
+        {
+          "kind": "direct",
+          "definition": "Direct Use: the product is used directly by agency customers for integration into a federal information system and will receive an agency Authorization to Operate."
+        },
+        {
+          "kind": "indirect",
+          "definition": "Indirect Use: the product is included as a third-party information resource in other cloud service offerings that are directly used by agency customers."
+        }
+      ],
+      "narrative": "Agencies may use services listed with on-prem solutions (ex NGFW devices or on-prem tools and data source) or indirect uses, such as SASE solutions."
+    }
   },
   "contactInformation": [
     {
-      "contactType": "Security",
-      "contactEmail": "FedRAMP@paloaltonetworks.com"
+      "contactType": "Sales",
+      "contactName": "Palo Alto Networks FedRAMP Sales",
+      "contactEmail": "FedRAMPSales@paloaltonetworks.com"
     },
     {
-      "contactType": "Sales",
-      "contactEmail": "FedRAMPSales@paloaltonetworks.com"
+      "contactType": "Security",
+      "contactName": "Palo Alto Networks GRCP Team",
+      "contactEmail": "FedRAMP@paloaltonetworks.com"
     }
   ],
   "assessor": {
     "name": "Fortreum, LLC",
     "assessorID": "201664"
   },
+  "certifiedServices": [
+    {
+      "serviceName": "Advanced WildFire (AWF)",
+      "dateAvailable": "2018-03-01",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-based malware analysis engine that uses machine learning and dynamic sandboxing to detect and prevent zero-day exploits and evasive threats."
+    },
+    {
+      "serviceName": "Advanced Threat Prevention (ATP)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An inline intrusion prevention system (IPS) that utilizes deep learning to stop known and unknown network exploits, malware, and command-and-control (C2) activity."
+    },
+    {
+      "serviceName": "Advanced URL Filtering (AURL)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A real-time, ML-powered web security service that prevents access to malicious sites, phishing pages, and inappropriate content."
+    },
+    {
+      "serviceName": "Advanced DNS Security (ADNS)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A predictive threat intelligence service that disrupts attacks leveraging DNS for command-and-control, data theft, and malware delivery."
+    },
+    {
+      "serviceName": "Next-Gen CASB (SaaS Security)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An integrated Cloud Access Security Broker (CASB) that provides visibility, compliance control, and threat prevention for sanctioned and unsanctioned SaaS applications."
+    },
+    {
+      "serviceName": "Enterprise DLP (DLP)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive Data Loss Prevention service that identifies, monitors, and protects sensitive information across networks, clouds, and endpoints."
+    },
+    {
+      "serviceName": "IoT Security (IOT)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An ML-based discovery and security service that identifies unmanaged IoT and OT devices, enforcing granular policies to prevent associated network threats."
+    },
+    {
+      "serviceName": "App-ID Cloud Engine (ACE)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-delivered service that provides continuous, real-time application identification and control capabilities for network traffic."
+    },
+    {
+      "serviceName": "Strata Logging Service (SLS)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A centralized, scalable cloud-based logging and data storage repository that collects logs across an organization's Palo Alto Networks infrastructure."
+    },
+    {
+      "serviceName": "Prisma Access",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-delivered security service edge (SSE) that securely connects and protects mobile users, remote networks, and branch offices leveraging Zero Trust Network Access (ZTNA)."
+    },
+    {
+      "serviceName": "Prisma SD-WAN (SDWAN)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An application-defined, next-generation SD-WAN solution that simplifies branch networking and optimizes application routing performance."
+    },
+    {
+      "serviceName": "Autonomous Digital Experience Management (ADEM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A native SASE monitoring tool that provides end-to-end visibility into endpoint, network, and application performance to ensure user productivity."
+    },
+    {
+      "serviceName": "Strata Cloud Manager (SCM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A unified network security management platform providing centralized configuration, visibility, and AIOps across firewalls and SASE deployments."
+    },
+    {
+      "serviceName": "Quantum Safe Security",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Cryptographic security enhancements designed to protect VPNs and encrypted traffic against decryption attacks from future quantum computers."
+    },
+    {
+      "serviceName": "SASE Addons",
+      "materialsUrl": "https://docs.paloaltonetworks.com/fedramp/prisma-sase/fedramp-moderate-and-high-requirements/fedramp-moderate-and-high-support",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Supplementary licensing and capability modules that extend the core network and security functionalities of the Prisma SASE architecture.",
+      "materialsDescription": "SASE Addons"
+    },
+    {
+      "serviceName": "Prisma Browser",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A secure enterprise browser that provides built-in Zero Trust access, web security, and native data protection for users accessing SaaS and internal web applications."
+    },
+    {
+      "serviceName": "Cortex XDR",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An extended detection and response platform that integrates endpoint, network, and cloud data to hunt, investigate, and stop advanced cyberattacks."
+    },
+    {
+      "serviceName": "Cortex XSOAR",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive security orchestration, automation, and response (SOAR) platform that standardizes and automates incident response processes and threat intelligence management."
+    },
+    {
+      "serviceName": "Cortex Xpanse",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An active attack surface management (ASM) solution that continuously discovers, evaluates, and mitigates risks across an organization's internet-facing assets."
+    },
+    {
+      "serviceName": "Cortex XSIAM",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An AI-driven security operations center (SOC) platform that converges SIEM, XDR, SOAR, and ASM into a unified, automation-first threat detection and response engine."
+    },
+    {
+      "serviceName": "Cortex Cloud",
+      "securityCategory": "Moderate",
+      "serviceDescription": "The foundational cloud infrastructure and scalable data lake that powers Cortex analytics, machine learning, and security operations data storage."
+    },
+    {
+      "serviceName": "Prisma Cloud",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive Cloud Native Application Protection Platform (CNAPP) that secures infrastructure, workloads, and applications across multicloud environments."
+    },
+    {
+      "serviceName": "Cloud Identity Engine (CIE)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "The Cloud Identity Engine provides a centralized, cloud-native source of truth for user identity and authentication, enabling your organization to move toward a Zero Trust security posture. By aggregating and normalizing identity data from on-premises, cloud-based, and hybrid infrastructures, the service allows you to enforce consistent security policies based on users and groups rather than IP addresses,. This ensures that security decisions remain accurate and effective across data centers, campuses, public clouds, and remote user environments."
+    },
+    {
+      "serviceName": "Prisma Cloud Compute (PCC)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Cloud workload protection engine securing hosts, containers, and serverless runtimes within the FedRAMP authorization boundary."
+    },
+    {
+      "serviceName": "Unit 42 Managed Detection and Response (MDR)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed Detection and Response (MDR) is a 24/7 managed security service built on Cortex XDR and Cortex XSIAM, leveraging Palo Alto Networks technology, Unit 42 expertise, and threat intelligence to detect, investigate, hunt, and respond to cyber threats across endpoint, network, cloud, and identity environments."
+    },
+    {
+      "serviceName": "Unit 42 Managed XSIAM (MSIAM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed XSIAM is a 24/7 managed SOC service built on Cortex XSIAM. Unit 42 experts deploy, operate, and continuously optimize the platform, providing security monitoring, threat detection, investigation, proactive threat hunting, response, and continuous SOC engineering across the organization’s attack surface."
+    },
+    {
+      "serviceName": "Unit 42 Managed Threat Hunting (MTH)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed Threat Hunting is a 24/7 expert-led service that proactively identifies active, hidden, and emerging threats across an organization’s environment. Powered by Cortex XDR analytics and Palo Alto Networks threat intelligence, Unit 42 threat hunters investigate security data across endpoint, network, and cloud environments to uncover advanced threats and provide actionable findings."
+    }
+  ],
+  "servicesNotIncluded": [
+    {
+      "serviceName": "Palo Alto Networks Customer Support Portal (CSP)",
+      "serviceDescription": "CSP is the customer support portal where users set up initial accounts."
+    }
+  ],
   "thirdPartyInformationResources": {
     "certified": [
       {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2125059322",
-        "useCase": ""
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class D (High) IaaS/PaaS provider hosting compute, storage, databases, and KMS for processing and storing federal security telemetry, logs, and configuration data."
       },
       {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2328145448",
-        "useCase": ""
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class C (Moderate) IaaS/PaaS provider hosting compute, object storage, and networking components for Moderate-impact telemetry, threat intelligence, and cloud services."
       },
       {
-        "fedRampCertifiedThirdPartyInformationResource": "F1308202329",
-        "useCase": ""
+        "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class D (High) IaaS/PaaS provider hosting Kubernetes clusters, global backbone routing, storage, and analytics for inline SASE, CDSS, and cloud management."
       },
       {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2411959145",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1718334757",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2029331613",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2406453618",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2129953050",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2225648574",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2332364851",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2224739070",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2234256499",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2002367706",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2134635186",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2334748657",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2421252644",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1509237360",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2103344623",
-        "useCase": ""
+        "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class C (Moderate) SaaS identity provider (IdP) for centralized SSO and phishing-resistant MFA authentication of privileged boundary administrators; no customer data stored."
       }
     ]
+  },
+  "packageMetadata": {
+    "accountableOfficial": {
+      "name": "Palo Alto Networks GRCP Team",
+      "title": "Palo Alto Networks GRCP Team",
+      "email": "FedRAMP@paloaltonetworks.com"
+    },
+    "version": 32,
+    "lastUpdated": "2026-11-25T19:14:51.577665+00:00",
+    "sourceOfUpdate": "csp:cpo"
+  },
+  "assessmentSummary": {
+    "summary": "Fortreum recommends this system for continued authorization.",
+    "source": "Rev 5 assessment overall conclusion"
   },
   "ZD_frid_retro": "FR1913470600",
   "id_matches_expected": true

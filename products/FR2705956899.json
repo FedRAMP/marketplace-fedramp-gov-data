@@ -1,0 +1,116 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Lumen Technologies Government Solutions - StratGov Digital (SGD)",
+    "ueiNumber": "LL22S1ELLY93",
+    "providerName": "Lumen Technologies Government Solutions, Inc.",
+    "serviceName": "StratGov Digital",
+    "serviceAcronym": "SGD",
+    "serviceDescription": "StratGov Digital is Lumen's cloud-based managed network and security operations platform for U.S. federal civilian agencies, delivered from AWS GovCloud (US). It modernizes Lumen's existing on-premises FISMA High StratGov environment, which supports federal managed network and security services for Federal Civilian and Department of War customers, into a secure, scalable, cloud-based Network Operations Center (NOC) and Security Operations Center (SOC) ecosystem.\n\nStratGov Digital is pursuing a **FedRAMP Rev5 Class D (formerly High baseline)** certification through the Agency Certification path. Security controls are implemented as code so that compliance evidence is produced automatically and continuously, and the platform is designed to carry forward to FedRAMP 20x Class D with minimal rework.\n\n**Included in the Minimum Assessment Scope:** the managed services listed in the Certified Services section, the StratGov Digital AWS GovCloud (US) landing zone, and the tooling Lumen operates to deliver those services.\n\n**Not included:** Lumen commercial (non-government) services; agency-owned networks, devices and customer premises equipment; transport circuits; and Lumen corporate identity services, which are documented as external services StratGov Digital depends on.",
+    "certificationType": "Rev5",
+    "website": "https://www.lumen.com/",
+    "logo": "https://www.lumen.com/content/dam/lumen/logo/Lumen-logo-R.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Network Management",
+      "Cybersecurity & Risk Management",
+      "Operations Management",
+      "System Administration"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center",
+        "Certification Package",
+        "Assessment Reports",
+        "Ongoing Certification Reports"
+      ],
+      "url": "https://trust.lumen.com/stratgov-digital/",
+      "repositoryDescription": "StratGov Digital FedRAMP-compatible trust center. Public landing page with access instructions; authenticated area holds the full FedRAMP Certification Package (SSP and attachments, assessment plan and report, POA&M, policies and procedures, Ongoing Certification Reports, historical snapshots and per-service materials) in human-readable and machine-readable formats, with documented API access. In progress development - ETA 1 Dec go-live.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "1. Federal agency staff and their support contractors request access at https://trust.lumen.com/stratgov-digital/ (select **Request Access**) using a .gov or .mil email address, or by completing the FedRAMP Package Access Request Form and citing this offering's FedRAMP ID.\n2. Access is provisioned just-in-time once the requester's agency affiliation is verified; no per-document approval is required after access is granted.\n3. Programmatic (API) access is available to approved users; API documentation is in the trust center.\n4. Questions: contact the StratGov Digital Security contact listed on this page. Lumen notifies FedRAMP within 5 business days of any denied agency access request."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.lumen.com/stratgov-digital/secure-configuration-guide/",
+      "repositoryDescription": "StratGov Digital Secure Configuration Guide: recommended secure settings for agency administrators and users of the customer portal, account and role management, multi-factor authentication, notification and integration settings, and agency responsibilities under the shared responsibility model. In progress development - ETA 1 Dec go-live.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Policies and Procedures"
+        ],
+        "url": "https://trust.lumen.com/stratgov-digital/policies/",
+        "repositoryDescription": "Inventory of all StratGov Digital security policies and procedures with name, file, summary, word count, current version, last update date and related FedRAMP practices (CDS-CSO-IRP), in human-readable and JSON formats. In progress development - ETA 1 Dec go-live.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Same process as the StratGov Digital trust center: request access at https://trust.lumen.com/stratgov-digital/."
+      },
+      {
+        "repositoryType": [
+          "Service Availability"
+        ],
+        "url": "https://status.lumen.com/stratgov-digital/",
+        "repositoryDescription": "Current and 30-day historical availability of StratGov Digital core services, including availability incidents, in human-readable and machine-readable formats (CDS-CSO-AVR). Hosted independently of the primary service.",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Lumen StratGov Digital Information Security",
+      "contactEmail": "SGDSecurity@lumen.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Lumen Public Sector Sales - StratGov Digital",
+      "contactEmail": "LumenSGDSales@lumen.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Managed Network Services (NOC)",
+      "serviceDescription": "24x7 monitoring, fault, performance and configuration management of agency network services delivered under EIS, operated from the StratGov Digital NOC. **Security category: High (FIPS 199) - FedRAMP Class D.**"
+    },
+    {
+      "serviceName": "Managed Security Services (SOC)",
+      "serviceDescription": "24x7 security monitoring, event correlation, threat detection, and incident response support for agency managed network and security services, operated from the StratGov Digital SOC. **Security category: High (FIPS 199) - FedRAMP Class D.**"
+    },
+    {
+      "serviceName": "Managed Firewall and Network Security Services",
+      "serviceDescription": "Lumen-managed next-generation firewall and network security policy management, change control and monitoring for agency environments. **Security category: High (FIPS 199) - FedRAMP Class D.**"
+    },
+    {
+      "serviceName": "Network Performance Monitoring and Reporting",
+      "serviceDescription": "Collection, analysis and reporting of availability and performance data for managed agency network services, including agency-facing service reports. **Security category: High (FIPS 199) - FedRAMP Class D.**"
+    },
+    {
+      "serviceName": "Customer Service Portal and Ticketing",
+      "serviceDescription": "Agency-facing portal for incident, service request and change management for StratGov Digital managed services. **Security category: High (FIPS 199) - FedRAMP Class D.**"
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "AWS GovCloud (US) - infrastructure and platform services hosting the StratGov Digital landing zone; StratGov Digital inherits applicable controls."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1305072116",
+        "useCase": "ServiceNow Government Community Cloud - IT service management platform supporting the Customer Service Portal and Ticketing service."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1807853629A",
+        "useCase": "Crowdstrike Falcon Platform for Government - Next-Gen SIEM - Logging and analysis capabilities to collect, correlate, and analyze security events and logs."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2705956899",
+  "id_matches_expected": false
+}

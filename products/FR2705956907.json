@@ -1,0 +1,80 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Act Security (ACT)",
+    "providerName": "Act Security Inc.",
+    "serviceName": "Act Security Platform",
+    "serviceAcronym": "ACT",
+    "serviceDescription": "Act Security Platform is a software-as-a-service offering that maps access paths across an organization's cloud accounts and shows configured access next to observed access, so security teams can find and remove excess access. Act reads cloud configuration, identity and audit log data from the customer accounts it is connected to.\n\nAct Security Platform for US customers runs on commercial AWS in the US East (N. Virginia) region, and some of its data stores are third-party cloud services. Outside the planned FedRAMP scope: customer tenants hosted in the EU region, optional AI-assisted analysis features, and integrations a customer enables with its own third-party tools (for example ticketing or chat).\n\nAct Security is working toward FedRAMP 20x Certification (Program path, Class A first) and Act Security Platform is not FedRAMP Certified yet. Progress is published at https://trust-fedramp.act.security/progress.",
+    "certificationType": "20x",
+    "website": "https://act.security",
+    "logo": "https://trust-fedramp.act.security/act-security-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.act.security",
+      "repositoryDescription": "Act Security trust center. Holds the SOC 2 Type II report, security policies and subprocessor details behind an access request.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Open https://trust.act.security and select Request access. Enter your work email and organization and accept the click-through NDA, and Act Security reviews the request and replies by email. Federal agency staff who can't accept a commercial NDA, and FedRAMP, can write to fedramp-security@act.security instead."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "FedRAMP Information"
+        ],
+        "url": "https://trust-fedramp.act.security",
+        "repositoryDescription": "Public FedRAMP page for Act Security: listing status, intended agency use, service scope, contacts and how to request documents.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Progress Reports"
+        ],
+        "url": "https://trust-fedramp.act.security/progress",
+        "repositoryDescription": "Goals, milestones and current status toward FedRAMP Certification, updated at least once a quarter (MKT-IIP-DCP).",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Act Security FedRAMP security team",
+      "contactEmail": "fedramp-security@act.security"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Act Security sales team",
+      "contactEmail": "sales@act.security"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Act Security Platform web application (US region)",
+      "serviceDescription": "Planned FedRAMP scope, not certified. Security category: Moderate. The browser application for access path mapping, findings and reporting, for customers hosted in the US region."
+    },
+    {
+      "serviceName": "Act Security Platform API (US region)",
+      "serviceDescription": "Planned FedRAMP scope, not certified. Security category: Moderate. The programmatic interface to the same data, for customers hosted in the US region."
+    },
+    {
+      "serviceName": "Act Security Platform MCP server (US region)",
+      "serviceDescription": "Planned FedRAMP scope, not certified. Security category: Moderate. Model Context Protocol access to the same data for the customer's own AI tools, for customers hosted in the US region."
+    },
+    {
+      "serviceName": "Act Security Platform cloud account connectors (US region)",
+      "serviceDescription": "Planned FedRAMP scope, not certified. Security category: Moderate. The connectors that read configuration, identity and audit log data from the customer's cloud accounts."
+    }
+  ],
+  "ZD_frid_retro": "FR2705956907",
+  "id_matches_expected": false
+}
