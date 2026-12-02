@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-02T15:42:08.086Z",
-    "total_entries": 2506,
+    "export_timestamp": "2026-12-02T20:59:31.678Z",
+    "total_entries": 2508,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -575,7 +575,7 @@
         "cert_class": "Class C",
         "from_status": "FedRAMP In Process",
         "to_status": "FedRAMP Certified",
-        "transition_date": "2013-09-16T04:00:00.000Z",
+        "transition_date": "2013-09-16T05:00:00.000Z",
         "recorded_date": "2026-04-22T18:26:43.597Z"
       },
       {
@@ -1994,7 +1994,7 @@
         "cert_class": "Class C",
         "from_status": "FedRAMP In Process",
         "to_status": "FedRAMP Certified",
-        "transition_date": "2014-05-06T04:00:00.000Z",
+        "transition_date": "2014-05-06T05:00:00.000Z",
         "recorded_date": "2026-04-22T18:26:43.605Z"
       },
       {
@@ -2060,7 +2060,7 @@
         "cert_class": "Class B LI-SaaS",
         "from_status": "FedRAMP In Process",
         "to_status": "FedRAMP Certified",
-        "transition_date": "2018-05-14T04:00:00.000Z",
+        "transition_date": "2018-05-14T05:00:00.000Z",
         "recorded_date": "2026-04-22T18:26:43.605Z"
       },
       {
@@ -23334,7 +23334,7 @@
         "cert_class": "Class C",
         "from_status": "FedRAMP In Process",
         "to_status": "FedRAMP Certified",
-        "transition_date": "2026-08-12T04:00:00.000Z",
+        "transition_date": "2026-08-12T05:00:00.000Z",
         "recorded_date": "2026-09-17T04:00:00.000Z"
       },
       {
@@ -24095,17 +24095,6 @@
         "to_status": "Agency Authorization In Process",
         "transition_date": "2026-10-19T04:00:00.000Z",
         "recorded_date": "2026-10-19T12:50:47.000Z"
-      },
-      {
-        "unique_id": "e910545e",
-        "product_id": "MSO365MTA",
-        "cert_type": "Rev5",
-        "cert_path": "Agency",
-        "cert_class": "Class D",
-        "from_status": "FedRAMP In Process",
-        "to_status": "FedRAMP In Process",
-        "transition_date": "2026-10-19T04:00:00.000Z",
-        "recorded_date": "2026-10-19T17:43:30.000Z"
       },
       {
         "unique_id": "c1067648",
@@ -27571,6 +27560,39 @@
         "to_status": "Initial Implementation",
         "transition_date": "2026-12-02T15:27:31.000Z",
         "recorded_date": "2026-12-02T15:34:17.212Z"
+      },
+      {
+        "unique_id": "5C0F3C00-A4F2-424C-988A-CED5840901D3",
+        "product_id": "FR2628345439",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class D",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2026-12-02T05:00:00.000Z",
+        "recorded_date": "2026-12-02T19:17:36.000Z"
+      },
+      {
+        "unique_id": "C1B9B9E0-7290-4D63-B0CE-9EE7E96384E5",
+        "product_id": "FR2316433331",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class D",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2025-08-18T13:18:00.000Z",
+        "recorded_date": "2026-12-02T16:25:36.000Z"
+      },
+      {
+        "unique_id": "B6E672E1-8CBB-4F3C-BB40-D3E608BE4C34",
+        "product_id": "FR2316433331",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class D",
+        "from_status": "FedRAMP Certified",
+        "to_status": "No Status Found (Delisted)",
+        "transition_date": "2026-03-20T18:47:00.000Z",
+        "recorded_date": "2026-12-02T16:28:07.000Z"
       }
     ]
   }
