@@ -1,0 +1,48 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2706060010",
+    "providerName": "3apart Inc.",
+    "serviceName": "Kosmos",
+    "serviceAcronym": "KOSMOS",
+    "serviceDescription": "Kosmos is a software-as-a-service analytics platform that represents large, layered datasets as geometry over time and compares the patterns it finds against those seen before past outcomes. Agencies use it to explore, monitor and analyze complex data in a browser.\n\nKosmos runs in AWS GovCloud (US) and is built to NIST SP 800-53 Rev 5 at the High baseline, with FIPS 140-3 validated cryptography, named users with phishing-resistant MFA through an identity provider, and a tamper-evident audit log. 3apart is pursuing FedRAMP 20x Class C certification, then Class D.",
+    "certificationType": "20x",
+    "website": "https://3apart.ai",
+    "logo": "https://fedramp.3apart.ai/3apart-logo.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Analytics",
+      "Data Management",
+      "Artificial Intelligence (AI)",
+      "Research"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://fedramp.3apart.ai/",
+      "repositoryDescription": "3apart's FedRAMP progress page: goals, milestones and quarterly updates toward FedRAMP Certification for Kosmos.",
+      "authenticationRequired": false
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Mike Lu, Founder & CEO",
+      "contactEmail": "mlu@3apart.ai",
+      "contactPhone": "+1 415-314-9079"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Mike Lu, Founder & CEO",
+      "contactEmail": "mlu@3apart.ai",
+      "contactPhone": "+1 415-314-9079"
+    }
+  ],
+  "ZD_frid_retro": "FR2706060010",
+  "id_matches_expected": true
+}

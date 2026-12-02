@@ -1,0 +1,71 @@
+{
+  "$schema": "https://www.fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "id": "efb1e09a-5c00-4d4e-a7e4-e143941c6c85",
+  "schemaVersion": "2026-06-24",
+  "serviceIdentification": {
+    "fedRampPackageId": "",
+    "ueiNumber": "N/A",
+    "providerName": "Ivanti Inc MDM",
+    "serviceName": "Ivanti Inc. MDM",
+    "serviceAcronym": "MDM & A",
+    "serviceDescription": "**Ivanti MDM with Access**\n\nThe Ivanti Mobile Device Management (MDM) application helps IT administrators to manage their company owned IT assets with:\n\n- Centralized Device Management: Provides centralized control over endpoints, including laptops and mobile devices. Users can enroll devices which will be managed by IT Admins.\n- Policy Enforcement: Automatically applies policies for device usage, security configurations, and compliance.\n- Multi-Platform Support: Supports diverse operating systems such as Windows, macOS, Linux, Android, and iOS.\n- Automated Compliance Checks: Ensures that enrolled devices meet organizational security standards.\n- Remote Troubleshooting: Empowers IT teams with tools to diagnose and resolve device issues without physical access.\n\nIvanti Access allows access to enterprise cloud resources based on user and device posture, and whether apps are managed or not. Non-AppConnect managed apps and AppConnect apps are supported. In addition, conditional rules can be configured to allow access for unmanaged applications, as well as, manage access from mobile devices, laptops, and desktops.\n\nIvanti ZSO – a component of the Ivanti Access platform – replaces passwords with mobile devices as the user’s identity and primary factor for authentication. ZSO eliminates the need for passwords through its use of strong FIDO2 authentication protocols.",
+    "certificationType": "Rev5",
+    "website": "https://www.ivanti.com/",
+    "logo": "https://static.ivanti.com/sites/marketing/media/images/logos/ivanti-logo-red.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Community Cloud",
+    "digitalIdentityLevel": "AAL/IAL3",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Fleet Management",
+      "Operations Management",
+      "System Administration"
+    ],
+    "nextOngoingCertificationReportDate": "2027-03-07"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "NIkolaus Brosovich",
+      "contactEmail": "nikolaus.brosovich@us.projecthosts.com",
+      "contactPhone": "814-325-9131"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Security Compliance",
+      "contactEmail": "securitycompliance@projecthosts.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Ivanti Sales",
+      "contactEmail": "sales@ivanti.com"
+    }
+  ],
+  "assessor": {
+    "name": "Lunarline, Inc.",
+    "assessorID": "137004"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Mobile Device Management (MDM)",
+      "serviceDescription": "",
+      "dateAvailable": "2026-12-01"
+    },
+    {
+      "serviceName": "Ivanti Access",
+      "serviceDescription": "",
+      "dateAvailable": "2026-12-01"
+    },
+    {
+      "serviceName": "Ivanti ZSO",
+      "serviceDescription": "",
+      "dateAvailable": "2026-12-01"
+    }
+  ],
+  "ZD_frid_retro": "FR2706060016",
+  "id_matches_expected": null
+}

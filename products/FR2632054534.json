@@ -1,4 +1,9 @@
 {
+  "certificationClass": "c",
+  "assessor": {
+    "name": "A-LIGN Compliance and Security, Inc. dba A-LIGN",
+    "assessorID": "138665"
+  },
   "serviceIdentification": {
     "fedRampPackageId": "FR2632054534",
     "ueiNumber": "WYQBSZKWUMM5",
@@ -8,7 +13,7 @@
     "certificationType": "20x",
     "website": "https://www.threadai.com",
     "logo": "https://www.threadai.com/Thread-Wordmark.svg",
-    "serviceDescription": "Lemma is Thread AI's AI workflow orchestration platform, deployed in AWS GovCloud (US) for federal customers and the contractors that support them."
+    "serviceDescription": "Thread AI builds Lemma, a platform for building, running and governing AI workflows and agents in core business and mission operations. Teams connect Lemma to the systems they already use, define workflows that combine AI steps with human review where the work needs judgment, and run them with every step logged for audit.\n\nThis offering is Lemma deployed in AWS GovCloud (US) for federal agencies and the contractors that support them. It is the same platform Thread AI operates commercially, run in a separate government environment."
   },
   "serviceProperties": {
     "serviceType": [
@@ -24,22 +29,30 @@
         "Trust Center"
       ],
       "url": "https://trust.threadai.com",
-      "repositoryDescription": "Thread AI trust center hosting security documentation and compliance reports. FedRAMP Certification Data is published separately at the certification package overview URI and needs no access request.",
+      "repositoryDescription": "Thread AI trust center hosting the FedRAMP Certification Data for Lemma (GovCloud), alongside security documentation and compliance reports.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "FedRAMP Certification Data is public and requires no access request. Gated materials (the SOC 2 Type II report and the certification package) are available by submitting an access request on the trust center page; requests are reviewed and granted by the security team."
+      "accessRequestInstructions": "The Certification Package Overview and the progress summary are public. Other FedRAMP materials are listed by name and open after one access request on the trust center page, reviewed by the Security Officer. Approved access persists, so later visits need no new request. FedRAMP and agency requests take priority and can cover the full certification package in one request. The SOC 2 report is also available on request."
     },
     "additionalRepositories": [
       {
         "repositoryType": [
-          "Assessment Reports",
           "Certification Package"
         ],
         "url": "https://trust.threadai.com",
-        "repositoryDescription": "Certification package documents and the SOC 2 Type II report.",
         "authenticationRequired": true,
-        "accessRequestInstructions": "Submit an access request on the trust center page. Requests are reviewed and granted by the Thread AI security team."
+        "accessRequestInstructions": "Submit one access request on the trust center page; approved access persists.",
+        "repositoryDescription": "Certification Package documents: Certification Package Overview and supplement, Security Decision Record, information resource inventory and its generator code, information flow matrix, Ongoing Certification Report, monthly vulnerability detection and response reports with accepted-vulnerability and historical activity data, incident report samples and incident evaluation log, sample Significant Change Notification and change evaluation examples, policy and procedure register with the policies it lists, and progress summary. Each is supplied in human-readable form and, where one exists, JSON. The Secure Configuration Guide is available on request from the FedRAMP Security Inbox."
       }
     ],
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "mailto:fedramp-security@threadai.com",
+      "repositoryDescription": "Secure Configuration Guide for Lemma (GovCloud): how to securely access, configure, operate and decommission the top-level administrative accounts, and the security settings only those accounts can change.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Available on request from fedramp-security@threadai.com. Shared with agency customers, prospective agency customers and FedRAMP."
+    },
     "nextOngoingCertificationReportDate": "2026-11-30"
   },
   "contactInformation": [
@@ -61,8 +74,8 @@
   ],
   "certifiedServices": [
     {
-      "serviceName": "Lemma",
-      "serviceDescription": "Lemma is offered as a single service comprising the orchestration runtime, workflow builder, SDK, API, and Lemma Workers; all are included and none is separately licensed or deployed.\n\nSecurity category: Low (FIPS 199).\n\nNot included: Thread AI's commercial service, which runs in a separate environment, and any deployment into customer-controlled infrastructure such as a customer VPC or an on-premises installation.",
+      "serviceName": "Lemma (GovCloud)",
+      "serviceDescription": "Lemma is offered as a single service comprising the orchestration runtime, workflow builder, SDK, API, and Lemma Workers; all are included and none is separately licensed or deployed. This offering is that service deployed in AWS GovCloud (US) for federal customers in a dedicated government partition. Security category: Low (FIPS 199). Not included: Thread AI's commercial service, which runs in a separate environment, and any deployment into customer-controlled infrastructure such as a customer VPC or an on-premises installation.",
       "dateAvailable": "2026-09-15"
     }
   ],
@@ -74,7 +87,57 @@
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
-        "useCase": "Okta IDaaS Regulated Cloud is the workforce identity provider for the boundary; it federates administrative and operator access into AWS IAM Identity Center via SCIM."
+        "useCase": "Okta US Workforce Identity Cloud for Government is the workforce identity provider for the boundary; it federates administrative and operator access into AWS IAM Identity Center via SCIM."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "website": "https://github.com",
+        "useCase": "Source control and CI for infrastructure-as-code and application code. Holds no federal customer data. Atlantis applies reviewed Terraform changes through deployment roles in every account. Argo CD syncs the development cluster only. Both run in the shared cluster and pull the repository. The product repository's CI pushes product container images to the in-boundary registry through push-only roles."
+      },
+      {
+        "name": "Thread AI commercial engineering",
+        "provider": "Thread AI, Inc.",
+        "website": "https://www.threadai.com",
+        "useCase": "The engineers in Thread AI's commercial organization write, review and merge the product source code the offering runs, in a repository shared with the commercial offering. Holds no federal customer data. Their work reaches the boundary only as container images built from the reviewed main branch and deployed by a reviewed infrastructure change."
+      },
+      {
+        "name": "Vanta",
+        "provider": "Vanta, Inc.",
+        "website": "https://www.vanta.com",
+        "useCase": "Compliance platform for the FedRAMP program and host of the trust center that shares FedRAMP Certification Data. Reads configuration metadata in each account through a read-only audit role. Holds no federal customer data."
+      },
+      {
+        "name": "Drata",
+        "provider": "Drata, Inc.",
+        "website": "https://drata.com",
+        "useCase": "Compliance platform holding personnel training records used as indicator evidence. Reads configuration metadata in the management account through a read-only audit role. Holds no federal customer data."
+      },
+      {
+        "name": "PagerDuty",
+        "provider": "PagerDuty, Inc.",
+        "website": "https://www.pagerduty.com",
+        "useCase": "Out-of-boundary alert routing service. Delivery of boundary detection findings to this service is not evidenced. Dispositioned outside the authorization boundary; alert payloads are restricted by written rule to resource identifiers and finding metadata and carry no federal customer data."
+      },
+      {
+        "name": "Slack",
+        "provider": "Slack Technologies, LLC",
+        "website": "https://slack.com",
+        "useCase": "Out-of-boundary alert notification service. The platform alert manager in the shared cluster posts alerts to one on-call channel. Dispositioned outside the authorization boundary; alert payloads carry alert names, labels and annotations and no federal customer data."
+      },
+      {
+        "name": "1Password",
+        "provider": "AgileBits, Inc.",
+        "website": "https://1password.com",
+        "useCase": "Storage for break-glass credentials used only when the federated access path is unavailable. Every break-glass sign-in raises an alarm."
+      },
+      {
+        "name": "Renovate",
+        "provider": "Mend.io",
+        "website": "https://www.mend.io/renovate",
+        "useCase": "Dependency update proposals subject to pull request review under the SCRM and Acquisition Policy. Current in-boundary operation is not verified. Dispositioned outside the authorization boundary; its changes reach the boundary only as pull requests through the same reviewed path as any other change."
       }
     ]
   },

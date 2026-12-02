@@ -1,20 +1,24 @@
 {
+  "$schema": "https://www.fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "id": "40a1ecbf-2673-4909-b785-4ef19391351a",
+  "schemaVersion": "2026-06-24",
   "serviceIdentification": {
     "fedRampPackageId": "FR2618123124",
-    "providerName": "BlueVoyant Government Services",
-    "serviceName": "Supply Chain Command",
-    "serviceAcronym": "Supply Chain Command",
-    "serviceDescription": "Supply Chain Command (SCC) is a web based end-to-end, comprehensive solution that delivers quantifiable risk reduction across your entire third-party ecosystem, higher levels of efficiency to risk management processes, and greater visibility across your supply chain.\nSCC drives cyber risk reduction at every stage of the third-party lifecycle, from sourcing & selection, on through ongoing monitoring and reassessment. The highly configurable solution set includes multiple levels of continuous monitoring based on vendor risk levels, and point-in-time risk assessments to support procurement and M&A decision making.\n\nSCC provides visibility and prioritization for the entire third-party ecosystem via validated mappings of externally facing digital infrastructure and provides continuous monitoring of third parties with identification and notification of zero-day vulnerabilities in as little as 90 minutes following disclosure. SCC further provides on demand easy to understand snapshots of acquisition or procurement targets’ cyber risk posture.",
+    "ueiNumber": "",
+    "providerName": "BlueVoyant Government Solutions",
+    "serviceName": "Blue Voyant Supply Chain Command",
+    "serviceAcronym": "SCC",
+    "serviceDescription": "BlueVoyant Supply Chain Command (SCC) is the secure, web-based user portal for BlueVoyant C-SCRM, a fully managed cyber supply chain risk management solution supported by expert analysts in BlueVoyant’s US-based Risk Operations Center (ROC). SCC gives acquisition program management, cybersecurity, and risk and compliance teams a single place to see and act on supply chain risks that threaten mission-critical government programs and services.\n\nWithin the SCC portal, agency users receive mission-relevant risk alerts from open-source, commercial, and proprietary datasets only after BlueVoyant ROC analysts validate and prioritize AI-generated findings for accuracy. Risk alerts include original source information, mission context, and recommended mitigation plans, enabling agencies to manage mitigation workflows in the portal or optionally leverage ROC analysts to coordinate with suppliers directly and verify successful outcomes. SCC also provides supply chain network visualizations and fourth-party dependency analytics, so agencies can understand risk exposure beyond their direct supplier relationships.\n\nKey SCC features include:\n\n- Mission-Specific Risk Alerting, Triage, and Reporting Feeds\n- Supply Chain Network Data Explorer and Fourth-Party Dependency Analytics\n- Configurable Dashboards and Supplier Portfolio Management\n- Self-Service Supply Chain Risk Report Generator",
     "certificationType": "Rev5",
     "website": "https://www.bluevoyantgov.com/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/BlueVoyant%20Logo.png",
-    "ueiNumber": "FPQ6XDL31YX5"
+    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/BlueVoyant Logo.png"
   },
   "serviceProperties": {
     "serviceType": [
       "SaaS"
     ],
-    "deploymentModel": "Hybrid Cloud",
+    "deploymentModel": "Community Cloud",
+    "digitalIdentityLevel": "AAL/IAL2",
     "businessCategory": [
       "Analytics",
       "Cybersecurity & Risk Management",
@@ -22,22 +26,42 @@
       "Development Tools",
       "Governance, Risk, and Compliance (GRC)",
       "Research"
-    ]
+    ],
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "FedRAMP Marketplace"
+        ],
+        "url": "https://www.fedramp.gov/marketplace/products/FR2618123124/",
+        "repositoryDescription": "FedRAMP Marketplace listing for the cloud service offering.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-03-16"
   },
   "contactInformation": [
     {
       "contactType": "Security",
+      "contactName": "Security Compliance",
       "contactEmail": "securitycompliance@projecthosts.com"
     },
     {
       "contactType": "Sales",
+      "contactName": "BVGS Sales",
       "contactEmail": "sales@bluevoyantgov.com"
     }
   ],
   "assessor": {
-    "name": "Lunarline, Inc.",
+    "name": "Lunarline Inc.",
     "assessorID": "137004"
   },
+  "certifiedServices": [
+    {
+      "serviceName": "Blue Voyant Supply Chain Command",
+      "serviceDescription": "BlueVoyant Supply Chain Command (SCC) is the secure, web-based user portal for BlueVoyant C-SCRM, a fully managed cyber supply chain risk management solution supported by expert analysts in BlueVoyant’s US-based Risk Operations Center (ROC). SCC gives acquisition program management, cybersecurity, and risk and compliance teams a single place to see and act on supply chain risks that threaten mission-critical government programs and services.\n\nWithin the SCC portal, agency users receive mission-relevant risk alerts from open-source, commercial, and proprietary datasets only after BlueVoyant ROC analysts validate and prioritize AI-generated findings for accuracy. Risk alerts include original source information, mission context, and recommended mitigation plans, enabling agencies to manage mitigation workflows in the portal or optionally leverage ROC analysts to coordinate with suppliers directly and verify successful outcomes. SCC also provides supply chain network visualizations and fourth-party dependency analytics, so agencies can understand risk exposure beyond their direct supplier relationships.\n\nKey SCC features include:\n- Mission-Specific Risk Alerting, Triage, and Reporting Feeds\n- Supply Chain Network Data Explorer and Fourth-Party Dependency Analytics\n- Configurable Dashboards and Supplier Portfolio Management\n- Self-Service Supply Chain Risk Report Generator",
+      "dateAvailable": "2026-11-23"
+    }
+  ],
   "ZD_frid_retro": "FR2618123124",
   "id_matches_expected": true
 }
