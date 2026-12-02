@@ -108,9 +108,9 @@
         "title": "Chief Information Security Officer, Vulcan Technologies, Inc.",
         "email": "jonah@vulcan.ai"
       },
-      "version": "2026-12-01.v61",
-      "lastUpdated": "2026-12-01T21:00:00Z",
-      "updateSource": "Response to FedRAMP’s review feedback of December 1: fuller statements under seven rules, the two AWS GovCloud regions and their uses, and corrected dates. Measurements and the vulnerability register are those of November 30."
+      "version": "2026-12-02.v62",
+      "lastUpdated": "2026-12-02T14:53:33Z",
+      "updateSource": "Signed provenance for the daily KSI results: since December 2 the job signs each run and the checks run under a role that can read configuration and cannot change it, one signed statement covers the results files stored before then, and the public key, the statements and a script that checks them are published with a guide. Measurements and the vulnerability register are those of November 30."
     },
     "independentAssessmentSummary": {
       "summary": "A-LIGN (FedRAMP Recognized independent assessor; lead assessor Dennis Coats) completed the initial FedRAMP 20x Class C (Moderate) assessment on September 11, 2026. It assessed 203 practices: 46 KSIs and 157 rules. Its recorded results were 202 implemented and one gap: FRC-APP-AFC, the application form, which had not been filed by the assessment date. Vulcan filed the application on September 14, 2026; the filing receipt accompanies the dated assessment results. A-LIGN determined all 46 KSIs implemented, with at least two automated validation methods per KSI. Daily validation history continues to accumulate under SDR-CSX-KMT. The assessment report and control-testing export are available in the Trust Center.",

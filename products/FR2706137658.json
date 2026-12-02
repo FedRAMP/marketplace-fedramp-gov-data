@@ -1,0 +1,96 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "providerName": "The Kiwi Group, Inc.",
+    "serviceName": "Kiwi Group Platform",
+    "serviceAcronym": "KGP",
+    "serviceDescription": "The Kiwi Group Platform (Kiwi Platform) is AI-native software for corrections: tools for smarter investigations, stronger security and better-run prisons. It is three products held to one standard, with one security program and one production environment. Agencies use it in a browser as software as a service; the KiwiChat mobile applications that connect to it are delivered separately.\n\n- **KiwiChat**: a communications platform that connects people in custody with their friends and family and gives agencies oversight of those communications.\n- **GOinbox**: secure email for people in custody and the corrections agencies that hold them, run on the provider's own multi-tenant email platform.\n- **Hotshot AI**: an investigative intelligence platform that ingests correctional data sources approved for each customer and supports analysis by authorized investigators.\n\nAll three run in provider-managed cloud environments in the United States. All AI processing takes place inside the provider's own cloud accounts.",
+    "certificationType": "20x",
+    "fedRampPackageId": "The Kiwi Group, Inc. KGP",
+    "ueiNumber": "VSNZC2W3CL55",
+    "website": "https://www.thekiwigroup.com",
+    "logo": "https://www.thekiwigroup.com/assets/brand/kiwi-group-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Communication",
+      "Law Enforcement",
+      "Artificial Intelligence (AI)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.thekiwigroup.com/",
+      "authenticationRequired": true,
+      "repositoryDescription": "Public FedRAMP information. Certification data is shared with approved parties.",
+      "accessRequestInstructions": "FedRAMP, federal agencies and their assessors request access at https://trust.thekiwigroup.com/#request with a work email address. Approved parties receive sign-in instructions by email."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.thekiwigroup.com/restricted/secure-configuration.html",
+      "authenticationRequired": true,
+      "repositoryDescription": "Secure Configuration Guide. Shared with approved parties.",
+      "accessRequestInstructions": "Request access through the trust center."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "FedRAMP Security Inbox",
+      "contactEmail": "fedramp-security@thekiwigroup.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Lee Posner, The Kiwi Group",
+      "contactEmail": "lee@thekiwigroup.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "KiwiChat",
+      "serviceDescription": "Corrections communications platform: backend services and APIs, and a staff administration portal. The iOS and Android applications that connect to these services are delivered separately and are not included. Covers user registration and provisioning, authentication, role-based authorization scoped to organization and facility, real-time and asynchronous messaging, AI moderation of text, images, audio and video, staff administration and search, roster ingestion, processing of in-app purchases, and activity and audit logging.",
+      "minimumAssessmentScope": "Included",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "GOinbox",
+      "serviceDescription": "Secure multi-tenant email: inbound and outbound exchange with external mail systems, tenant-specific mailboxes with per-tenant data isolation, policy-based filtering, quarantine, archival and staff review, attorney and clinician mail held under stricter access, spam filtering and antivirus scanning, file sharing (Drive), webmail and administrative interfaces, and tenant and user audit logs. Optional email summarization is disabled by default and enabled per tenant.",
+      "minimumAssessmentScope": "Included",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "Hotshot AI",
+      "serviceDescription": "Investigative intelligence platform: ingestion of phone-call and video-visit recordings, messages, metadata and related correctional records; transcription, speaker separation and translation; entity extraction, identity resolution and relationship analysis; search; network graph exploration; AI-assisted chat and agent workflows over tenant-scoped data; tenant-scoped role-based access, export controls, usage tracking and audit logging.",
+      "minimumAssessmentScope": "Included",
+      "securityCategory": "Moderate"
+    }
+  ],
+  "federalUseCase": {
+    "type": "Direct Use",
+    "rule": "MKT-IIP-AGU",
+    "description": "Kiwi Platform is intended for Direct Use by federal agencies that hold people in custody. Agency staff would administer it as part of an agency information system within the scope of 44 USC § 3506, covered by an agency Authorization to Operate. The agency decides what information the service holds and authorizes its use. No federal agency uses the offering yet.",
+    "byService": [
+      {
+        "serviceName": "KiwiChat",
+        "use": "Agency custody and communications staff moderate, search and audit messaging between people in custody and their friends and family."
+      },
+      {
+        "serviceName": "GOinbox",
+        "use": "Agency staff manage email for people in custody, with filtering, quarantine, archival and review; attorney and clinician mail is held under stricter access."
+      },
+      {
+        "serviceName": "Hotshot AI",
+        "use": "Authorized agency investigators analyze call and video-visit recordings, messages and related records from sources the agency approves."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706137658",
+  "id_matches_expected": false
+}
