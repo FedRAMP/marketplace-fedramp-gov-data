@@ -62,14 +62,8 @@
       "contactType": "Responsible Official"
     }
   ],
-  "deferredItems": [
-    {
-      "itemId": "overall_summary_of_assessment",
-      "reason": "The independent assessor, A-LIGN (FedRAMP assessor ID 138665), starts the assessment on 2026-10-26 and supplies this summary per IVV-IAS-OSA when it completes, so it does not exist yet.",
-      "reviewBy": "2026-12-31"
-    }
-  ],
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-12-02",
+  "overallSummaryOfAssessment": "A-LIGN performed the FedRAMP 20x Class C independent assessment of 38North Security's Northwatch hosted service offering (FR2701557058) from 10/26/2026 through 11/20/2026, including a remediation period from 11/10/2026 through 11/17/2026. The assessment covered 203 requirements: the 46 Class C Key Security Indicators and 157 applicable FedRAMP rules. A-LIGN Assessors evaluated the automated KSI validation evidence across the nine in-scope AWS accounts, the Security Decision Record, the policies and procedures in the certification package, the vulnerability detection and response records, the corrective action plan and supporting tickets, records and screenshots.\n\nOf the 203 requirements, 189 were met and 14 were not met. Of the 46 KSIs, 39 were met and 7 were not met; of the 157 FedRAMP rules, 150 were met and 7 were not met. Northwatch demonstrated mature automated validation, with two automated methods for most KSIs, daily scans, signed and versioned certification data, a functioning FedRAMP Security Inbox, persistent vulnerability tracking against the Class C remediation timeframes, and a published corrective action plan. Northwatch has no agency customers at this time, and no FedRAMP Reportable Incidents were identified.\n\nThe 14 requirements not met are each recorded in 38North's Corrective Action Plan with an owner, tracking reference and target date:\n\nIdentity and access: KSI-IAM-JIT, standing administrative access (12/31/2026); KSI-MLA-ALA, shared administrator credential for the SIEM dashboards (12/19/2026).\n\nMonitoring: KSI-MLA-OSM, identity provider sign-in and admin events not fully monitored (12/19/2026).\n\nConfiguration and vulnerability management: KSI-CNA-IBP, open Security Hub best practice findings (12/31/2026); VDR-CSO-FAV, late remediations not recorded as process failures (12/19/2026).\n\nChange management: KSI-CMT-RVP, review requirement on development branches (12/31/2026).\n\nCryptography: KSI-SVC-SIN, two internal load balancer paths not encrypted (01/22/2027); CMU-CSO-UVM, validated cryptographic modules not yet used on all paths (03/31/2027).\n\nIncident response: IEC-CSO-EFR, reportability evaluations not performed at the time findings met the trigger (12/19/2026).\n\nData handling: KSI-SVC-RUD, agency data deletion procedure and tested deletion (12/19/2026).\n\nCertification program: FRC-APP-AFC, certification application to be filed (11/30/2026); CDS-TRC-HMR, human-readable SDR in the Trust Center (11/30/2026); FRC-CSX-VVK, second automated validation method for three KSIs (12/19/2026); FRC-CSX-VVR, rule-level verification records for remaining rules (01/22/2027).\n\nProgress against these items will be reported through the Ongoing Certification Report and Quarterly Review cycle, with the first report on 01/22/2027 and the first review on 01/29/2027.\n",
   "serviceIdentification": {
     "certificationType": "20x",
     "fedRampPackageId": "FR2701557058",
@@ -121,8 +115,8 @@
       "url": "https://dashboard.northwatch.io/trust/northwatch"
     }
   },
-  "updateSource": "Version 1.6 is an editorial revision of these version notes. Version 1.5 moves the next Ongoing Certification Report date to 2027-01-22, the first release of the cycle the Quarterly Review and Ongoing Certification Report Plan version 6 sets: reports on the 22nd of January, April, July and October, moved off quarter-end. Version 1.4 corrects the service name to NorthWatch and revises the service description wording and module order. Version 1.3 replaces the service description. Version 1.2 names the independent assessor, A-LIGN Compliance and Security, Inc. dba A-LIGN (FedRAMP assessor ID 138665), engaged for the initial assessment that starts 2026-10-26, and removes the deferral that said no assessor was engaged. The overall summary of assessment stays deferred until the assessor supplies it. Version 1.1 corrected the FedRAMP ID to FR2701557058.",
-  "version": "1.6",
+  "updateSource": "Version 1.7 adds the overall summary of assessment that A-LIGN supplied per IVV-IAS-OSA on 2026-11-24, unchanged, and removes its deferral. Version 1.6 is an editorial revision of these version notes. Version 1.5 moves the next Ongoing Certification Report date to 2027-01-22, the first release of the cycle the Quarterly Review and Ongoing Certification Report Plan version 6 sets: reports on the 22nd of January, April, July and October, moved off quarter-end. Version 1.4 corrects the service name to NorthWatch and revises the service description wording and module order. Version 1.3 replaces the service description. Version 1.2 names the independent assessor, A-LIGN Compliance and Security, Inc. dba A-LIGN (FedRAMP assessor ID 138665), engaged for the initial assessment that starts 2026-10-26, and removes the deferral that said no assessor was engaged. The overall summary of assessment stays deferred until the assessor supplies it. Version 1.1 corrected the FedRAMP ID to FR2701557058.",
+  "version": "1.7",
   "ZD_frid_retro": "FR2701557058",
   "id_matches_expected": true
 }
