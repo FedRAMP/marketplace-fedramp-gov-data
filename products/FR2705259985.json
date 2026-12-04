@@ -4,8 +4,10 @@
     "providerName": "Artemis Global Technologies, Inc.",
     "serviceName": "Artemis Platform",
     "serviceAcronym": "Artemis",
-    "serviceDescription": "Artemis Platform detects important threats and provides the context SOC teams need to respond. It streams only detection-critical logs and retrieves the rest on demand through a federated approach. Customers may optionally install a customer-managed endpoint agent that sends data to Artemis. Outside the FedRAMP Class A boundary: the Slack and Microsoft Teams integrations, the Artemis mobile app, and Apollo MDR.\n\n**Intended use (MKT-IIP-AGU): Indirect Use.** Artemis Platform is intended to be used as a third-party security operations resource in cloud offerings used directly by U.S. federal agencies. Providers would use Artemis in place of Splunk for selected threat detection and investigation workflows in the environment supporting the federal offering.",
+    "serviceDescription": "Artemis Platform detects important threats and provides the context SOC teams need to respond. It streams only detection-critical logs and retrieves the rest on demand through a federated approach. Customers may optionally install a customer-managed endpoint agent that sends data to Artemis. Outside the FedRAMP Class A boundary: the Slack and Microsoft Teams integrations, the Artemis mobile app, and Apollo MDR.\n\n**Intended use (MKT-IIP-AGU): Indirect Use.** Artemis Platform is intended to be used as a third-party security operations resource in cloud offerings used directly by U.S. federal agencies. Providers would use Artemis in place of Splunk for selected threat detection and investigation workflows in the environment supporting the federal offering.\n\n**Certification sought:** FedRAMP 20x Program Certification, Class A.",
     "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
     "website": "https://artemissecurity.com",
     "logo": "https://artemissecurity.com/logo.png",
     "ueiNumber": "X9KKJ1L97Z96"
@@ -25,7 +27,7 @@
         "FedRAMP Certification Data"
       ],
       "url": "https://trust.artemissecurity.com",
-      "repositoryDescription": "Through this Trust Center, with approved access: the complete SOC 2 Type II report; the signed bridge letter, which states the expected date of the next report; the signed audit engagement letter; supplemental compliance evidence (ISO certificates and reports); the signed FedRAMP certification type election; the draft Security Decision Record (human-readable and JSON) and the draft Certification Package Overview (human-readable; this public information is its JSON version); and sample Ongoing Certification and Incident Reports (human-readable and JSON). Ongoing Certification Reports will be added once Artemis is certified.",
+      "repositoryDescription": "Artemis Vanta Trust Center. Holds the FedRAMP Certification Data: the Certification Package (human-readable and JSON), the SOC 2 Type II report, bridge letter, engagement documentation and report schedule, and sample Ongoing Certification and Final Incident Reports. Ongoing Certification Reports will be added once Artemis is certified.",
       "authenticationRequired": true,
       "accessRequestInstructions": "Select \"Request access\" and use your official agency email address. Requests from .mil addresses, from FedRAMP and GSA (fedramp.gov, gsa.gov), and from the main email domains of the 24 CFO Act agencies, the Executive Office of the President and CISA are approved automatically and give standing access to Artemis's FedRAMP materials. Artemis reviews other .gov requests and grants access once federal agency affiliation is verified. If Artemis denies an agency access request, Artemis notifies FedRAMP within 5 business days. Questions: fedramp@artemissecurity.com."
     },
@@ -38,17 +40,17 @@
       "authenticationRequired": false,
       "accessRequestInstructions": "Open the link, or open Resources on the Trust Center and select View on \"Artemis Platform Secure Configuration Guide (FedRAMP 20x)\". No access request is needed."
     },
+    "nextOngoingCertificationReportDate": "2027-02-25",
     "additionalRepositories": [
       {
         "repositoryType": [
           "FedRAMP Certification Progress"
         ],
         "url": "https://trust.artemissecurity.com/updates",
-        "repositoryDescription": "Progress toward FedRAMP 20x Class A Certification (MKT-IIP-DCP): goals and milestones in the \"FedRAMP 20x progress update\" post, updated at least quarterly. The Class A application is targeted for 2026-11-25, after the FedRAMP Marketplace listing (FRC-APP-MLF).",
+        "repositoryDescription": "Progress toward FedRAMP 20x Class A Certification (MKT-IIP-DCP): goals and milestones in the \"FedRAMP 20x progress update\" post, updated at least quarterly.",
         "authenticationRequired": false
       }
-    ],
-    "nextOngoingCertificationReportDate": "2027-02-25"
+    ]
   },
   "contactInformation": [
     {
@@ -60,6 +62,15 @@
       "contactType": "Sales",
       "contactName": "Artemis Sales",
       "contactEmail": "contact@artemissecurity.com"
+    },
+    {
+      "contactType": "Primary",
+      "contactName": "Edward Vaisman, Founding Builder and Data Protection Officer (accountable official)"
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Workstreet"
     }
   ],
   "certifiedServices": [
@@ -84,7 +95,7 @@
       "serviceDescription": "A live model of every user, account, device and AI agent that finds exposure and waste continuously. Security category: Moderate."
     },
     {
-      "serviceName": "Search (ingested and federated, including Log Explorer)",
+      "serviceName": "Search",
       "serviceDescription": "Agentic search over data ingested into Artemis and data left in the customer's SIEM, EDR or data lake (federated), including SQL search in Log Explorer. Security category: Moderate."
     },
     {
@@ -96,7 +107,7 @@
       "serviceDescription": "Connect AI tools to Artemis over MCP, or call Artemis from scripts and CI through the API. Security category: Moderate."
     },
     {
-      "serviceName": "Connectors (Artemis side; customer tools remain outside the boundary)",
+      "serviceName": "Connectors",
       "serviceDescription": "300+ connectors; hot-path data is ingested and high-volume data is queried where it lives. The customer's own tools stay outside the boundary. Security category: Moderate."
     },
     {
@@ -104,7 +115,7 @@
       "serviceDescription": "Runbooks saved as reusable skills for the agents. Security category: Moderate."
     },
     {
-      "serviceName": "Endpoint agent (optional; customer-managed, data it sends is included)",
+      "serviceName": "Endpoint agent (optional)",
       "serviceDescription": "Customer-installed, customer-managed agent that sends data to Artemis. The agent is customer-managed; the data it sends is in scope. Security category: Moderate."
     },
     {
@@ -112,6 +123,25 @@
       "serviceDescription": "Customer user interface with sign-in through Descope; single sign-on enforced in the FedRAMP tenant. Security category: Moderate."
     }
   ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "AWS US East/West (FedRAMP Certified, Class C (Moderate)). Hosts all compute, storage and networking for the offering in the dedicated FedRAMP workload account, in US regions, including the self-hosted ClickHouse database used only for FedRAMP organizations. Self-hosted open-source PostHog also runs in the dedicated FedRAMP workload account, inside the boundary; it is not a third-party or cloud service. A separate AWS account holds the shared commercial PostHog analytics stack (self-hosted PostHog and its ClickHouse); that account serves commercial customers only, is not used for FedRAMP organizations and is outside the minimum assessment scope. Sole cloud hosting provider. Federal customer data is processed, stored and transmitted in US regions only. Mitigations: private encrypted RDS with TLS verification, dedicated Redis over TLS, AWS Network Firewall default drop with a TLS SNI allowlist, FIPS endpoints for the application task, administrative access through AWS IAM Identity Center limited to three administrators with no IAM users."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Amazon Bedrock, listed as a service of AWS US East/West (AGENCYAMAZONEW) on the FedRAMP Marketplace; authorization status can vary by foundation model. Runs the generative AI models used for agentic investigation; the only model route for FedRAMP organizations, called through Bedrock runtime endpoints on the outbound allowlist. Investigation prompts and context are processed in US regions only and do not leave AWS for a model provider's own service. AWS states Bedrock does not use prompts and completions to train AWS models or share them with third parties."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Descope",
+        "provider": "Descope",
+        "useCase": "Customer user authentication for the web portal. The FedRAMP deployment uses a dedicated Descope project and tenant, separate from commercial customers, with single sign-on enforced and no exclusions. Not FedRAMP authorized."
+      }
+    ]
+  },
   "ZD_frid_retro": "FR2705259985",
   "id_matches_expected": true
 }
