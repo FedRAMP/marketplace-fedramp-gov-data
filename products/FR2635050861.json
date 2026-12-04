@@ -8,7 +8,7 @@
   "certification_status": "FedRAMP 20x Class C, Initial Implementation Phase",
   "certification_path": "Program (no agency sponsor)",
   "agency_use_case": "Direct Use",
-  "agency_use_case_detail": "VirtualDojo AI CRM targets two federal markets and is intended for direct\nuse by federal agencies (MKT-IIP-AGU Direct Use).\n\nFederal agencies: the platform is designed for direct agency adoption to\nmanage customer-relationship, procurement, and contract workflows and the\nControlled Unclassified Information (CUI) involved integrated into a federal\ninformation system under 44 U.S.C. 3506 and receiving an agency Authorization\nto Operate once FedRAMP Certification is achieved.\n\nFederal contractors: contractors performing on federal contract vehicles\n(e.g., GSA Schedules, NASA SEWP VI, Army ITES) must, under DFARS 252.204-7012\nand CMMC, host the CUI generated in contract performance in a cloud service\nmeeting the FedRAMP Moderate baseline. VirtualDojo AI CRM is built to satisfy\nthat requirement, maintaining federal CUI generated on behalf of those\nagencies through their contractors.\n\nStatus: VirtualDojo is pursuing FedRAMP 20x Certification (Class C, Program\npath) at the Moderate impact level and is in the Initial Implementation\nPhase. Its independent assessment by Anthony Timbers LLC (FedRAMP Recognized\nAssessor) is complete: fieldwork 2026-09-28 to 2026-10-02, KSI examination\nreport dated 2026-10-05, received 2026-10-06. It holds no agency ATO yet;\nthis listing will be updated as agency adoption is confirmed.",
+  "agency_use_case_detail": "VirtualDojo AI CRM targets two federal markets and is intended for direct\nuse by federal agencies (MKT-IIP-AGU Direct Use).\n\nFederal agencies: the platform is designed for direct agency adoption to\nmanage customer-relationship, procurement, and contract workflows and the\nControlled Unclassified Information (CUI) involved integrated into a federal\ninformation system under 44 U.S.C. 3506 and receiving an agency Authorization\nto Operate once FedRAMP Certification is achieved.\n\nFederal contractors: contractors performing on federal contract vehicles\n(e.g., GSA Schedules, NASA SEWP VI, Army ITES) must, under DFARS 252.204-7012\nand CMMC, host the CUI generated in contract performance in a cloud service\nmeeting the FedRAMP Moderate baseline. VirtualDojo AI CRM is built to satisfy\nthat requirement, maintaining federal CUI generated on behalf of those\nagencies through their contractors.\n\nStatus: VirtualDojo is pursuing FedRAMP 20x Certification (Class C, Program\npath) at the Moderate impact level and is in the Initial Implementation\nPhase. Its independent assessment by Anthony Timbers LLC (FedRAMP Recognized\nAssessor) is complete: fieldwork 2026-09-28 to 2026-12-03, final report\ndated 2026-12-03, with all 46 Key Security Indicators met. It holds no agency\nATO yet;\nthis listing will be updated as agency adoption is confirmed.",
   "provider": {
     "name": "VirtualDojo Inc.",
     "uei": "JZCAH18DEDC8",
@@ -100,7 +100,7 @@
   ],
   "scope_statement": "The services marked in scope above constitute the FedRAMP Minimum Assessment Scope for VirtualDojo AI CRM. The production service is delivered exclusively at app.virtualdojo.com. The surfaces marked out of scope are the only other customer-reachable services VirtualDojo operates; they are not FedRAMP Certified and must not be used to handle federal customer data. Anything not listed above is not part of this cloud service offering.",
   "assessment_conducted": true,
-  "assessment_date": "2026-10-02",
+  "assessment_date": "2026-12-03",
   "assessment_state": "conducted",
   "contacts": {
     "security": {
@@ -613,12 +613,12 @@
       }
     ]
   },
-  "next_certification_report_date": "2026-12-03",
+  "next_certification_report_date": "2027-03-04",
   "continuous_progress": {
     "statement": "VirtualDojo is pursuing FedRAMP 20x Certification Class C for VirtualDojo AI CRM by the Program path. Progress below is measured against dated milestones and refreshed at least quarterly. Milestones that are not yet met say so.",
     "review_cadence": "quarterly",
     "next_review_date": "2027-03-01",
-    "last_updated": "2026-12-04T04:13:32Z",
+    "last_updated": "2026-12-04T20:54:11Z",
     "goals": [
       {
         "id": "G1",
@@ -646,11 +646,11 @@
         "detail": "Cloud Scheduler triggers a Cloud Run job every 4 hours (0 */4 * * * UTC) under a dedicated service account. The first scheduled firing was 2026-07-04 at 04:00 UTC; per-indicator results are retained for every day since. The job was created on 2026-07-03 and the runs that day were started by hand, so 2026-07-03 is reported as manual and is not counted as persistent validation.\n",
         "measure": "consecutive_days_of_validation",
         "measured": {
-          "value": 93,
+          "value": 94,
           "unit": "days",
           "window": {
             "from": "2026-09-02",
-            "to": "2026-12-03"
+            "to": "2026-12-04"
           },
           "source": "retained per-day validation results"
         }
@@ -702,8 +702,8 @@
         "goal": "G3",
         "title": "Independent assessment conducted",
         "status": "met",
-        "date_met": "2026-10-02",
-        "detail": "Independent assessment by a FedRAMP Recognized assessment service (Anthony Timbers LLC, Marketplace assessor id 203181). Assessment date 2026-10-02 as supplied by the assessor; KSI examination report dated 2026-10-05 and received 2026-10-06, which completes the assessment (38 of 46 indicators met, 8 partially met, remediation in progress). The assessment must be less than three months old at application (FRC-APP-FIA), so the application window runs to 2027-01-02.\n",
+        "date_met": "2026-12-03",
+        "detail": "Independent assessment by a FedRAMP Recognized assessment service (Anthony Timbers LLC, Marketplace assessor id 203181). Fieldwork 2026-09-28 to 2026-12-03; the first KSI examination report (2026-10-05) found 38 of 46 indicators met and 8 partially met, and the final report dated 2026-12-03 found all 46 indicators met and every applicable rule met or not applicable under CR26.v33, with no failures or areas of dispute open. The assessment must be less than three months old at application (FRC-APP-FIA), so the application window runs to 2027-03-03.\n",
         "measure": "manual"
       },
       {
@@ -711,8 +711,8 @@
         "goal": "G3",
         "title": "Application for FedRAMP Certification submitted",
         "status": "in_progress",
-        "target_date": "2026-12-03",
-        "detail": "Both prerequisites are met: the Marketplace listing (2026-09-22, FRC-APP-MLF) and the independent assessment (assessment date 2026-10-02, assessor report received 2026-10-06, FRC-APP-FIA). The Certification Package submission was targeted for the week of 2026-10-12. The package must be verified and validated within the 7 days before submission (FRC-APP-FCP), so the final regeneration happens in that week. The original 2026-10-16 target was missed while assessor findings were remediated; the target is now 2026-12-03. The submission is not yet recorded as complete. The FRC-APP-FIA application window runs to 2027-01-02.\n",
+        "target_date": "2026-12-04",
+        "detail": "Both prerequisites are met: the Marketplace listing (2026-09-22, FRC-APP-MLF) and the independent assessment (final report dated 2026-12-03, FRC-APP-FIA). The package must be verified and validated within the 7 days before submission (FRC-APP-FCP), so it is regenerated on the day of submission. Earlier targets of 2026-10-16 and 2026-12-03 passed while assessor findings were remediated and the assessor's final review completed; the target is now 2026-12-04. The submission is not yet recorded as complete. The FRC-APP-FIA application window runs to 2027-03-03.\n",
         "measure": "manual"
       }
     ],
@@ -2027,19 +2027,19 @@
       },
       {
         "date": "2026-12-04",
-        "class": "manual"
+        "class": "scheduled"
       }
     ],
     "scheduled": {
-      "days": 152,
+      "days": 153,
       "from": "2026-07-04",
-      "to": "2026-12-03",
+      "to": "2026-12-04",
       "meaning": "The scheduled validation job ran unattended on this date at its documented 04:00 UTC cycle and produced per-indicator results. This is the only class that counts as persistent validation."
     },
     "manual": {
-      "days": 2,
+      "days": 1,
       "from": "2026-07-03",
-      "to": "2026-12-04",
+      "to": "2026-07-03",
       "meaning": "Validation ran on this date but was started by hand, outside the scheduled cycle. Not counted as persistent validation."
     },
     "reconstructed": {
@@ -2053,7 +2053,7 @@
   },
   "certification_data_access": {
     "agency_inventory": "CDS-TRC-AAI. The inventory of federal agency users and systems holding\naccess to FedRAMP Certification Data is the membership of the Microsoft\nEntra group VDJ-TrustCenter-Agencies, which is the group the self-service\nprovisioning flow grants into. The history of that access is retained\nseparately from current membership: every grant, denial and access event\nis written to Cloud Logging with the principal, the resource and the\noutcome, on buckets whose 400-day retention is locked, so a record\nsurvives the removal of a user from the group.\n\nFedRAMP may obtain either by emailing security@virtualdojo.com. The\ncurrent inventory is supplied as a group membership export and the\nhistory as the corresponding access records for the requested period,\nwithin 5 business days of the request.",
-    "historical_snapshots": "CDS-CSO-HAD. Snapshots of FedRAMP Certification Data are aligned to\nOngoing Certification Reports and retained for the duration of the\ncertification. Each Ongoing Certification Report is published with the\nCertification Package as it stood at that report, reachable through the\nauthenticated trust center under /reports and programmatically under\n/api/certification-package, and the underlying validation run for each\nreport is retained in the append-only evidence bucket.\n\nAll necessary parties obtain a snapshot by selecting the corresponding\nreport in the trust center, or by requesting a specific period from\nsecurity@virtualdojo.com.\n\nNo Ongoing Certification Report has been issued yet: this offering is not\nyet certified and its first report is targeted for 2026-12-03 (moved\nfrom 2026-11-20). Per the note on\nCDS-CSO-HAD, snapshots are not reconstructed for periods before the first\nOngoing Certification Report, so none is outstanding. The retention\nmechanism above is in place ahead of that first report."
+    "historical_snapshots": "CDS-CSO-HAD. Snapshots of FedRAMP Certification Data are aligned to\nOngoing Certification Reports and retained for the duration of the\ncertification. Each Ongoing Certification Report is published with the\nCertification Package as it stood at that report, reachable through the\nauthenticated trust center under /reports and programmatically under\n/api/certification-package, and the underlying validation run for each\nreport is retained in the append-only evidence bucket.\n\nAll necessary parties obtain a snapshot by selecting the corresponding\nreport in the trust center, or by requesting a specific period from\nsecurity@virtualdojo.com.\n\nNo Ongoing Certification Report has been issued yet: this offering is not\nyet certified, and the first report is owed once it is. The published\ntarget is 2027-03-04 (earlier targets 2026-11-20 and 2026-12-03 passed\nwith only a sample report published). Per the note on\nCDS-CSO-HAD, snapshots are not reconstructed for periods before the first\nOngoing Certification Report, so none is outstanding. The retention\nmechanism above is in place ahead of that first report."
   },
   "secure_configuration_release_history": {
     "current_version": "2.1",
@@ -2113,7 +2113,7 @@
   "live_monitoring": {
     "controls_monitored": 46,
     "controls_passing": 46,
-    "last_validated": "2026-12-04T04:07:22.983286Z"
+    "last_validated": "2026-12-04T20:48:15.148365Z"
   },
   "metadata": {
     "responsibleOfficial": {
@@ -2121,8 +2121,8 @@
       "title": "ISSO / CEO",
       "email": "security@virtualdojo.com"
     },
-    "version": "1.1",
-    "lastUpdated": "2026-12-04T04:13:33.699503+00:00",
+    "version": "1.2",
+    "lastUpdated": "2026-12-04T20:54:13.405277+00:00",
     "updateSource": "Generated by fedramp-ksi-validator export.certification_package from package.yaml and the automated KSI/FRR validation results."
   },
   "serviceIdentification": {
@@ -2162,7 +2162,7 @@
       "repositoryDescription": "Secure Configuration Guide for federal agency customers.",
       "authenticationRequired": false
     },
-    "nextOngoingCertificationReportDate": "2026-12-03"
+    "nextOngoingCertificationReportDate": "2027-03-04"
   },
   "contactInformation": [
     {
@@ -2180,8 +2180,16 @@
     "name": "Anthony Timbers LLC",
     "assessorID": "203181",
     "id": "203181",
-    "assessmentStatus": "CONDUCTED - assessor results not yet transcribed",
-    "assessmentTiming": "Independent assessment conducted on 2026-10-02 by Anthony Timbers LLC (FedRAMP Marketplace assessor id 203181). Assessor examination report dated 2026-10-05. The assessor's per-indicator results have not yet been transcribed into this document's assessment arrays."
+    "assessmentStatus": "CONDUCTED - assessor results transcribed",
+    "assessmentTiming": "Independent assessment conducted on 2026-12-03 by Anthony Timbers LLC (FedRAMP Marketplace assessor id 203181). Assessor examination report dated 2026-12-03.",
+    "overallAssessmentSummary": "Assessment approach\n\nAnthony Timbers LLC assessed the applicable FedRAMP 20x Class C practices by reviewing the underlying technical measures, configuration, code, and operational evidence used to implement each rule. The assessment emphasized source-of-truth artifacts and live or retained validation outputs rather than screenshots or summary statements alone.\n\nFor machine-verifiable practices, Anthony Timbers LLC reviewed the validator’s automated outputs, including current check results, evidence payloads, and retained run artifacts where applicable. For non-machine or process-based practices, Anthony Timbers LLC reviewed the governing procedures, recorded decisions, and supporting implementation artifacts that describe the operating process and its cadence. Where a practice relied on both technical implementation and ongoing review, Anthony Timbers LLC checked both the implemented control and the current review cycle.\n\nScope and methods used\n\nAnthony Timbers LLC used a mix of:\n\n•  review of code and configuration in the application, infrastructure, and policy repositories\n\n•  review of published controlled documents and their recorded revision/review status\n\n•  review of validator outputs and evidence artifacts from the current assessment run\n\n•  review of retained operational records where the rule required persistence over time\n\n•  targeted sampling where the control was process-based or where the evidence set was too large to examine exhaustively\n\nAnthony Timbers LLC did not treat narrative descriptions, screenshots, or unsupported claims as sufficient by themselves when the rule required technical validation.\n\nSampling\n\nSampling was used only where the evidence base was operationally broad and a full manual review of every item was not practical. In those cases, Anthony Timbers LLC relied on the validator’s automated population coverage and, where appropriate, spot-checked representative items for consistency with the implemented control. For controls with a complete automated check, Anthony Timbers LLC treated the automated result as the primary evidence and then reviewed the surrounding implementation artifacts for plausibility and alignment.\n\nFieldwork dates\n\nFieldwork for this assessment was conducted between 2026-09-28 and 2026-12-03, with supporting validation artifacts captured from the automated assessment run dated 2026-11-30. The evidence reviewed in the workbook reflects the state as captured by that run, while the narrative notes and implementation artifacts were examined across the fieldwork window.\n\nHigh-level findings\n\nOverall, Anthony Timbers LLC found that:\n\nMajority of controls were fully evidenced by technical implementation and current validation outputs\n\nSome controls were initially marked as partially met because a required outcome was not yet satisfied, even though implementation and review processes were in place\n\nA small number of practices were initially blocked by explicit current failures in the validator output, most notably endpoint compliance drift and residual secret material remaining after change\n\nThese practices were later shown as remediated and checks were confirmed passing (verified/validated by assessor) in the final analyzed run data 11-30-2026\n\nSome documentation-focused or process-focused practices were met through recorded human review and maintained governance artifacts rather than direct system telemetry\n\nAssessor note\n\nThis summary reflects technical review of the implemented measures and validation evidence. It is not based on screenshots or declarative statements alone. The detailed findings for each KSI and FRR rule are recorded in the corresponding workbook sheets. No failures or areas of dispute remain open at the close of fieldwork.",
+    "overallAssessmentSummarySource": {
+      "reportDate": "2026-12-03",
+      "file": "Summary of Assessment Process and Findings-2.docx",
+      "received": "2026-12-03",
+      "note": "Assessor's overall summary (IVV-IAS-OSA), dated 2026-12-03.",
+      "sha256": "b73207b94fe326e8a8025325b25c5a79eb266396b4540c8ff8050954866890a6"
+    }
   },
   "certifiedServices": [
     {
