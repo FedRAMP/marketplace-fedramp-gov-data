@@ -327,20 +327,12 @@
         "useCase": "Google Workspace — provider identity (Cloud Identity) for staff access to production through Identity-Aware Proxy, with security-key or passkey 2-Step Verification enforced for all staff; staff email including the FedRAMP Security Inbox. No customer data."
       },
       {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
-        "useCase": "GitHub Enterprise Cloud — source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data."
-      },
-      {
         "fedRampCertifiedThirdPartyInformationResource": "FR2525556241",
         "useCase": "Vanta Trust Management Platform — continuous configuration monitoring of the production cloud accounts (read-only metadata), compliance evidence and policies, and the Specset Trust Center at trust.specset.com. Since 2026-10-29 its scanner holds, on the boundary project, custom roles with the permissions of Google's Security Reviewer role except those that list log entries, Data Access audit-log entries and bucket objects. Until then it held that role, which also let it read the boundary project's Data Access audit-log entries and list object names, both of which identify customer documents; whether Vanta read them is not known."
       },
       {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1823447014",
-        "useCase": "Slack — operational alerting and change-notification channel for the provider (infrastructure change notifications, security alerts), and delivery of prospect inquiries from the public website's contact form. Resource metadata and prospect contact details only; no customer content or customer-user data."
-      },
-      {
         "fedRampCertifiedThirdPartyInformationResource": "FR2604643715",
-        "useCase": "Perplexity Enterprise and API Platform (FedRAMP Certified, Class B) — web search for AI features of organizations not in CUI mode. Receives model-generated search queries; customer documents are not sent. Never called for organizations in CUI mode: their web lookups run on Vertex AI Web Grounding for Enterprise inside the Google Cloud Assured Workloads project."
+        "useCase": "Perplexity Enterprise and API Platform (FedRAMP Certified, Class C) — web search for AI features of organizations not in CUI mode. Receives model-generated search queries; customer documents are not sent. Never called for organizations in CUI mode: their web lookups run on Vertex AI Web Grounding for Enterprise inside the Google Cloud Assured Workloads project."
       }
     ],
     "nonCertified": [
@@ -411,8 +403,20 @@
         "website": "https://cursor.com"
       },
       {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "useCase": "Source control and CI/CD for the application and infrastructure-as-code. Dependabot security alerts and CodeQL code scanning run on the application and infrastructure repositories, with Dependabot version updates on the infrastructure repository. Deploys to production through OpenID Connect workload identity federation. GitHub also hosts the marketing website repository, whose continuous integration publishes the website and the public copy of this document; Dependabot runs on it, and the website publisher can write only the website bucket. No customer data. Specset's organization is on the GitHub Team plan; GitHub's FedRAMP listing (FR1812058188) covers GitHub Enterprise Cloud, which Specset does not use. Deployment uses no static keys: the infrastructure-plan identity is read-only, and the identities that deploy the application and www.specset.com have separately scoped write permissions and trust only each repository's main branch. Terraform changes to production are applied by a founder outside GitHub, and each apply is recorded in a log committed to the infrastructure repository.",
+        "website": "https://github.com"
+      },
+      {
+        "name": "Slack",
+        "provider": "Slack Technologies, LLC (Salesforce)",
+        "useCase": "Operational alerting and change-notification channel for the provider (infrastructure change notifications, security alerts), and delivery of prospect inquiries from the public website's contact form. Resource metadata and prospect contact details only; no customer content or customer-user data. Specset's workspace is on the Slack Pro plan; Slack offers the coverage of its FedRAMP listing (FR1823447014) on its Enterprise plans, which Specset does not use. Each Terraform apply it announces is also recorded in a log committed to the infrastructure repository, and the alerts that page also reach both founders by SMS.",
+        "website": "https://slack.com"
+      },
+      {
         "name": "Firecrawl",
-        "provider": "Mendable Labs, Inc.",
+        "provider": "SideGuide Technologies Inc. d/b/a Firecrawl",
         "useCase": "Two dependencies on one vendor. The hosted scraper reads public bid-portal pages for specification research and receives the page URL together with the extraction instructions the assistant's model wrote, which may derive from a user's conversation; no document, embedding or database row is sent. The vendor's PDF parser is a pinned software dependency that runs inside the boundary on customer PDFs, so no customer document reaches the vendor through it. Since 2026-10-21 the hosted scraper refuses an organization in CUI mode; until then such an organization could reach it.",
         "website": "https://www.firecrawl.dev"
       },
@@ -525,9 +529,9 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.02",
-    "lastUpdated": "2026-12-02T02:00:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.02 follows version 2026.12.01. Since 2026.12.01: the third-party information resources, the information flows and cryptographic module 12 describe the United States route an organization with US data residency takes (Vertex AI at location us in specbook-production, Amazon Bedrock's United States inference profiles with Bedrock's data retention set to none, and Azure OpenAI's US Data Zone deployments), and that such an organization gets no web search, hosted scraping service or support chat; Intercom's entry names the page address and title it receives. The Class A Security Decision Record is at version 2026.09.14.25. Earlier versions are in this repository's history."
+    "version": "2026.12.03",
+    "lastUpdated": "2026-12-03T20:09:00Z",
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.03 follows version 2026.12.02. Since 2026.12.02: the Perplexity entry gives the class at which FedRAMP's Marketplace has listed it since 2026-10-28, Class C; GitHub and Slack are listed with the resources that are not FedRAMP certified, because Specset's plans (GitHub Team and Slack Pro) are not the offerings their FedRAMP listings cover; and Firecrawl's provider is given by its legal name, SideGuide Technologies Inc. d/b/a Firecrawl. The Class A Security Decision Record is at version 2026.09.14.26. Earlier versions are in this repository's history."
   },
   "documentation": [
     {

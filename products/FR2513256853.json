@@ -3,10 +3,10 @@
   "packageMetadata": {
     "cloudServiceOffering": "The Armory",
     "provider": "stackArmor",
-    "preparedDate": "2026-11-18",
-    "version": "2026.11.1",
-    "lastUpdated": "2026-11-18",
-    "sourceOfUpdate": "CDS monthly artifact refresh for the 2026-11 review cycle, ISSM-reviewed source documents, and configured public CPO endpoint maintenance.",
+    "preparedDate": "2026-12-03",
+    "version": "2026.12.1",
+    "lastUpdated": "2026-12-03",
+    "sourceOfUpdate": "CDS monthly artifact refresh for the 2026-12 review cycle, ISSM-reviewed source documents, and configured public CPO endpoint maintenance.",
     "accountableOfficial": {
       "name": "Johann Dettweiler",
       "title": "Information System Security Manager (ISSM)",
@@ -35,9 +35,9 @@
       "The 2026-06-24 schema requires assessor.id while defining assessorID as the named property; this package includes both id and assessorID with the same provider-supplied assessor ID.",
       "The provider-supplied logo value pointed to the product page; the package uses the Armory logo image URL identified from the product page metadata to satisfy the schema image URL pattern."
     ],
-    "artifactVersion": "2026.11.1",
-    "lastReviewedAt": "2026-11-18",
-    "cdsReviewMonth": "2026-11"
+    "artifactVersion": "2026.12.1",
+    "lastReviewedAt": "2026-12-03",
+    "cdsReviewMonth": "2026-12"
   },
   "serviceIdentification": {
     "fedRampPackageId": "FR2513256853",
@@ -213,22 +213,22 @@
     {
       "contactType": "Security",
       "contactName": "Rene-Claude Tshiteya",
-      "contactEmail": "rctshiteya@stackarmor.com"
+      "contactEmail": "issm@stackarmor.com"
     },
     {
       "contactType": "Security",
       "contactName": "Johann Dettweiler",
-      "contactEmail": "jdettweiler@stackarmor.com"
+      "contactEmail": "issm@stackarmor.com"
     },
     {
       "contactType": "Security",
       "contactName": "Matt Venne",
-      "contactEmail": "mvenne@stackarmor.com"
+      "contactEmail": "issm@stackarmor.com"
     },
     {
       "contactType": "Sales",
-      "contactName": "Gaurav Pal",
-      "contactEmail": "gpal@stackarmor.com"
+      "contactName": "Paul Cimino",
+      "contactEmail": "PCimino@stackarmor.com"
     }
   ],
   "assessor": {
@@ -456,14 +456,12 @@
       }
     ],
     "continuousProgress": {
-      "artifactAudience": "Public",
-      "sourceOfTruth": "Generated MKT quarterly continuous-progress artifacts approved through GitLab source review and post-MR Box publication.",
+      "artifactAudience": "Internal",
+      "sourceOfTruth": "Quarterly Marketplace Listing progress reports are retained in access-controlled repositories.",
       "updateCadence": "Quarterly",
       "rolloutCoverageSource": "Latest Box-published supplemental rule coverage JSON files.",
-      "lastReviewed": "2026-10-06",
-      "status": "Phase: Ongoing Certification<br/>Status: FedRAMP Certified<br/>Authorizations: 2<br/>Certification Profile: Type: Rev 5, Path: Agency, Class: Class D (High)<br/>Certified Since: 8/21/2026",
-      "latestProgressMarkdown": "2026-Q4-Armory-mkt-continuous-progress.md",
-      "latestProgressJson": "2026-Q4-Armory-mkt-continuous-progress.json"
+      "lastReviewed": "2026-12-03",
+      "status": "Phase: Ongoing Certification<br/>Status: FedRAMP Certified<br/>Authorizations: 2<br/>Certification Profile: Type: Rev 5, Path: Agency, Class: Class D (High)<br/>Certified Since: 8/21/2026"
     }
   },
   "ZD_frid_retro": "FR2513256853",

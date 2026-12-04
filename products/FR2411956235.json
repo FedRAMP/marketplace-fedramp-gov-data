@@ -1,14 +1,16 @@
 {
   "serviceIdentification": {
     "fedRampPackageId": "FR2411956235",
+    "ueiNumber": "MSFQLTACVNZ5",
     "providerName": "HB Healthcare Safety, SBC",
     "serviceName": "Healthcare Safeware",
-    "serviceAcronym": "Healthcare Safeware",
-    "serviceDescription": "Healthcare Safeware® is delivered as a SaaS offering using a multi-tenant Government-only community cloud computing environment. It is available to any agency in the federal government.  Safeware® manages the workflow for healthcare clinical case reviews, captures quality, safety, and patient experience data, analyzes the data, and provides prioritization for needed process improvements that will improve healthcare outcomes for veterans and federal employees.",
+    "serviceAcronym": "Safeware",
+    "serviceDescription": "Healthcare Safeware® is delivered as a SaaS offering using a multi-tenant Government-only community cloud computing environment. It is available to any agency in the federal government. Safeware® manages the workflow for healthcare clinical case reviews, captures quality, safety, and patient experience data, analyzes the data, and provides prioritization for needed process improvements that will improve healthcare outcomes for veterans and federal employees.",
     "certificationType": "Rev5",
-    "website": "https://hbhealthcaresafety.org/healthcare-safeware/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/HB%20Logo.png",
-    "ueiNumber": "MSFQLTACVNZ5"
+    "certificationPath": "Agency",
+    "certificationClass": "C",
+    "website": "https://hbhealthcaresafety.org/software/",
+    "logo": "https://hbhealthcaresafety.org/wp-content/uploads/2026/04/HBHealthcareSafety_Logo-Stacked-FullColor-1-300x300.png"
   },
   "serviceProperties": {
     "serviceType": [
@@ -26,11 +28,15 @@
   "contactInformation": [
     {
       "contactType": "Security",
-      "contactEmail": "huddleston@hbhealthcaresafety.org"
+      "contactName": "Jeanne Huddleston, CISO (FedRAMP Security Inbox, monitored by the ISST)",
+      "contactEmail": "fedramp_security@hbhealthcaresafety.atlassian.net",
+      "contactPhone": "507-316-1118"
     },
     {
       "contactType": "Sales",
-      "contactEmail": "huddleston@hbhealthcaresafety.org"
+      "contactName": "Jeanne Huddleston",
+      "contactEmail": "huddleston@hbhealthcaresafety.org",
+      "contactPhone": "507-316-1118"
     }
   ],
   "assessor": {

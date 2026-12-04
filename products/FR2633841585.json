@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "8fcb6736ff",
-    "lastUpdated": "2026-12-02T18:44:30.000Z",
+    "version": "35999210d9",
+    "lastUpdated": "2026-12-03T18:53:06.000Z",
     "updateSource": "Automated release pipeline",
     "responsibleOfficial": {
       "pointOfContactName": "Brent Shulman",
@@ -17,6 +17,8 @@
     "serviceAcronym": "Silkline",
     "serviceDescription": "Silkline is a supply chain and procurement platform that enables collaboration on quotes, orders, parts management, and production workflows. Every certified service is in the FedRAMP offering, and each one names the capabilities FedRAMP-enabled organizations do not get. All services share Tags, Configurable Fields, Custom Branding, Multi-Currency, Custom Email Domain, and Activity Feed & Collaboration.",
     "certificationType": "20x",
+    "certificationClass": "C",
+    "certificationPath": "Program",
     "website": "https://silkline.ai",
     "logo": "https://app.silkline.ai/silkline_logo_full_navy.png"
   },
@@ -148,6 +150,15 @@
         "repositoryDescription": "Silkline's progress toward FedRAMP certification against its documented goals and milestones, with planned and actual dates. Reviewed at least every 3 months; next review by 2027-03-01.",
         "authenticationRequired": false,
         "accessRequestInstructions": "Open the URL without signing in. The same record is available as JSON at https://app.silkline.ai/.well-known/fedramp/certification-progress."
+      },
+      {
+        "repositoryType": [
+          "Incident Report Samples (IEC-CSO-IIR, IEC-CSO-OIR, IEC-CSO-FIR)"
+        ],
+        "url": "https://app.silkline.ai/.well-known/fedramp/incident-report-samples/final/view",
+        "repositoryDescription": "Initial, Ongoing and Final Incident Reports for one simulated incident, in the FedRAMP Incident Report schema. No real incident is described.",
+        "authenticationRequired": false,
+        "accessRequestInstructions": "Open the URL without signing in. Each report is available as JSON at https://app.silkline.ai/.well-known/fedramp/incident-report-samples/initial, /ongoing and /final, and as HTML at the same URLs followed by /view."
       }
     ],
     "nextOngoingCertificationReportDate": "2026-12-15"
