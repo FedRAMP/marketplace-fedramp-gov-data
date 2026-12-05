@@ -308,11 +308,11 @@
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
-        "useCase": "Google Cloud Platform (Google Services) — primary hosting of all production infrastructure in project specset-prod-assured (Assured Workloads): GKE Autopilot, Cloud SQL, Cloud Storage, Memorystore, Cloud KMS, Cloud Load Balancing and Cloud Armor, Cloud Logging and Monitoring, Secret Manager, Artifact Registry, and Vertex AI (Gemini) model inference, embeddings and Web Grounding for Enterprise. Organizations in CUI mode use Vertex AI in the Assured Workloads project at location us only; other organizations use Vertex AI at location global (not US-only) in a peer Google Cloud project, specbook-production, outside Assured Workloads, with location us in the same project as the fallback for their embeddings; an organization with US data residency uses that project at location us only. Stores and processes customer data. A third Google Cloud project, specbook-development, holds the development user-content buckets, development service identity and development vendor-key secrets; it sits outside Assured Workloads and inside the assessment scope because it shares integration credentials and software delivery with production. It does not handle federal customer data. A founder-run project-clone tool is built to copy a production project into the founder's local development environment on their laptop for debugging, not into this project (a full clone does not check that its object store is local), so a founder's laptop may hold customer content of organizations not in CUI mode. Specset enables CUI mode on any tenant provisioned for a federal customer before federal content is uploaded; the clone tool refuses any organization in CUI mode, for a full clone since 2026-10-12 and for a re-copy of an already-cloned project's files since 2026-10-13, and no organization now in CUI mode has been cloned. Two further Google Cloud projects are inside the assessment scope and hold no customer content: specset-dataroom, an investor data room with no connection to the offering, and vanta-scanner, which holds the compliance scanner's federated identity and read-only custom roles outside the boundary project."
+        "useCase": "Google Cloud Platform (Google Services) — primary hosting of all production infrastructure in project specset-prod-assured (Assured Workloads): GKE Autopilot, Cloud SQL, Cloud Storage, Memorystore, Cloud KMS, Cloud Load Balancing and Cloud Armor, Cloud Logging and Monitoring, Secret Manager, Artifact Registry, and Vertex AI (Gemini) model inference, embeddings and Web Grounding for Enterprise. Organizations in CUI mode use Vertex AI in the Assured Workloads project at location us only; other organizations use Vertex AI at location global (not US-only) in a peer Google Cloud project, specbook-production, outside Assured Workloads, with location us in the same project as the fallback for their embeddings; an organization with US data residency uses that project at location us only. By design: Generation and embeddings of an organization neither in CUI mode nor with US data residency run in specbook-production at location global, which may process requests outside the United States. US data residency, which a Specset administrator sets for an organization, keeps them at location us in specbook-production, and CUI mode keeps them on the assured route at location us. Wes Hather, CPO, decided on 2026-10-15 that commercial organizations' models use global endpoints while organizations in CUI mode stay in the United States, and Gordon Hempton, CEO, approved the change on 2026-10-16; he approved the US data residency setting on 2026-11-20. Google logs the prompts and responses of its Frontier Models (Gemini 4 Neon, Gemini 4 Carbon and their variants) for up to 30 days whether or not a request is flagged, and an organization not in CUI mode reaches them when Gemini 4 Neon annotates one of its oversized submittal slices or when a Specset platform administrator routes its work to one, by selecting one or by turning off Anthropic's models for the organization, which moves its Claude Opus calls to Gemini 4 Neon. Only CUI mode avoids this logging, because the assured route serves only Gemini 3.8 Flash and 3.5 Flash-Lite; US data residency does not, because such an organization's oversized slices go to Gemini 4 Neon at location us. Stores and processes customer data. A third Google Cloud project, specbook-development, holds the development user-content buckets, development service identity and development vendor-key secrets; it sits outside Assured Workloads and inside the assessment scope because it shares integration credentials and software delivery with production. It does not handle federal customer data. A project-clone tool is built to copy a production project into the local development environment on a founder's or developer's laptop for debugging, not into this project (a full clone refuses an object store that is not local), so a founder's or developer's laptop may hold customer content of organizations not in CUI mode; a developer's clone copies the project's database records but not its original files or its search vectors, which the local stack rebuilds. Specset enables CUI mode on any tenant provisioned for a federal customer before federal content is uploaded; the clone tool refuses any organization in CUI mode, for a full clone since 2026-10-12 and for a re-copy of an already-cloned project's files since 2026-10-13, and any organization with US data residency since 2026-11-21; no organization now in CUI mode has been cloned. Each laptop Vanta monitors, the technical founders' among them, passed Vanta's full-disk-encryption check on 2026-11-30. Two further Google Cloud projects are inside the assessment scope and hold no customer content: specset-dataroom, an investor data room with no connection to the offering, and vanta-scanner, which holds the compliance scanner's federated identity and read-only custom roles outside the boundary project."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "AWS US East/West — supporting services: Amazon SES (outbound transactional email and, since 2026-10-29, email received for project addresses), Route 53 (DNS), S3 (CI build cache, CloudTrail audit logs, and received email), SQS (received-email notifications), GuardDuty (threat detection), and Amazon Bedrock (Claude model inference entered in us-west-2 through global cross-Region inference profiles, which may process requests in any AWS commercial Region, or, for an organization with US data residency, through United States inference profiles served from us-east-1, us-east-2 or us-west-2, where Bedrock's data retention is set to none; for organizations not in CUI mode only; prompts may include customer document text). For an organization not in CUI mode, notification bodies may carry project content, and a submittal-review notification attaches the marked-up review PDF (on unless the project turns it off) and the review spreadsheet (off unless the project turns it on). Since 2026-10-21 05:32 UTC an organization in CUI mode receives, in place of each notification that can carry project content, a notice with a link and no project content or attachment; the link resolves only for an authenticated member of the organization. Since 2026-10-29 Amazon SES also receives email for project addresses (projects.specset.com): SES accepts the message outside the boundary, scans it, writes it to a KMS-encrypted S3 bucket in the same account and notifies an encrypted SQS queue, and the workers read the queue and the object and delete them. Project addresses are only for organizations with the project email feature and never for organizations in CUI mode; no organization has the feature as of 2026-10-30, and the bucket deletes a message after four days."
+        "useCase": "AWS US East/West — supporting services: Amazon SES (outbound transactional email and, since 2026-10-29, email received for project addresses), Route 53 (DNS), S3 (CI build cache, CloudTrail audit logs, and received email), SQS (received-email notifications), GuardDuty (threat detection), and Amazon Bedrock (Claude model inference entered in us-west-2, for organizations not in CUI mode only, with Bedrock's data retention set to none in us-west-2, us-east-1 and us-east-2; prompts may include customer document text). By design: A Claude call of an organization neither in CUI mode nor with US data residency goes through the model's global cross-Region inference profile, which may serve it from any AWS commercial Region. US data residency, which a Specset administrator sets for an organization, limits its calls to the United States profiles, which serve a request from us-east-1, us-east-2 or us-west-2, and CUI mode keeps an organization off this route. Wes Hather, CPO, decided on 2026-10-15 that commercial organizations' models use global endpoints while organizations in CUI mode stay in the United States, and Gordon Hempton, CEO, approved the change on 2026-10-16; he approved the US data residency setting on 2026-11-20. For an organization not in CUI mode, notification bodies may carry project content, and a submittal-review notification attaches the marked-up review PDF (on unless the project turns it off) and the review spreadsheet (off unless the project turns it on). Since 2026-10-21 05:32 UTC an organization in CUI mode receives, in place of each notification that can carry project content, a notice with a link and no project content or attachment; the link resolves only for an authenticated member of the organization. Since 2026-10-29 Amazon SES also receives email for project addresses (projects.specset.com): SES accepts the message outside the boundary, scans it, writes it to a KMS-encrypted S3 bucket in the same account and notifies an encrypted SQS queue, and the workers read the queue and the object and delete them. Project addresses are only for organizations with the project email feature and never for organizations in CUI mode; no organization has the feature as of 2026-10-30, and the bucket deletes a message after four days."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
@@ -320,7 +320,7 @@
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
-        "useCase": "Azure Commercial Cloud — Azure OpenAI (GPT model inference for organizations not in CUI mode, through the US Data Zone deployments only for an organization with US data residency; prompts may include customer document text. A route for organizations in CUI mode, to the US Data Zone deployments only, is provisioned and not enabled: the setting that turns it on is off, so no organization in CUI mode uses Azure OpenAI. By Microsoft's default, prompts and completions are stored for abuse monitoring in the account's US geography, and content the monitoring flags can be reviewed by authorized Microsoft employees; Specset plans to apply modified abuse monitoring to the deployments organizations in CUI mode would use by 2026-12-31, or to keep them off Azure OpenAI until it is applied), Microsoft Entra ID application registrations for customer 'Sign in with Microsoft' single sign-on, and a Windows evaluation lab in the same subscription, whose runbook allows public or synthetic files only (not technically enforced)."
+        "useCase": "Azure Commercial Cloud — Azure OpenAI (GPT model inference for organizations not in CUI mode; prompts may include customer document text. By design: A GPT call of an organization neither in CUI mode nor with US data residency uses a Global Standard deployment, which may process prompts and responses in any Azure geography. US data residency, which a Specset administrator sets for an organization, limits its calls to the US Data Zone deployments, which process within the United States data zone, and CUI mode keeps an organization off Global Standard deployments. Wes Hather, CPO, decided on 2026-10-15 that commercial organizations' models use global endpoints while organizations in CUI mode stay in the United States, and Gordon Hempton, CEO, approved the change on 2026-10-16; he approved the US data residency setting on 2026-11-20. A route for organizations in CUI mode, to the US Data Zone deployments only, is provisioned and not enabled: the setting that turns it on is off, so no organization in CUI mode uses Azure OpenAI. By Microsoft's default, prompts and completions are stored for abuse monitoring in the account's US geography, and content the monitoring flags can be reviewed by authorized Microsoft employees. While the CUI route is not enabled, that covers only the calls of organizations not in CUI mode; an organization with US data residency reaches only the US Data Zone deployments, and its calls refuse stored responses (the Responses API's own storage, which is separate from abuse monitoring). On 2026-11-06 Specset asked its Microsoft account contacts about eligibility for modified abuse monitoring, which stops the storage and the human review, and for help applying, and has not applied yet. Specset plans to apply modified abuse monitoring to the deployments organizations in CUI mode would use by 2026-12-31, or to keep them off Azure OpenAI until it is applied), Microsoft Entra ID application registrations for customer 'Sign in with Microsoft' single sign-on, and a Windows evaluation lab in the same subscription, whose runbook allows public or synthetic files only (not technically enforced)."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
@@ -332,7 +332,7 @@
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2604643715",
-        "useCase": "Perplexity Enterprise and API Platform (FedRAMP Certified, Class C) — web search for AI features of organizations not in CUI mode. Receives model-generated search queries; customer documents are not sent. Never called for organizations in CUI mode: their web lookups run on Vertex AI Web Grounding for Enterprise inside the Google Cloud Assured Workloads project."
+        "useCase": "Perplexity Enterprise and API Platform (FedRAMP Certified, Class C) — web search for AI features of organizations neither in CUI mode nor with US data residency. Receives model-generated search queries and the text a user types into a product-documentation lookup; customer documents are not sent. By design: Web searches and web-grounded product-documentation lookups of an organization neither in CUI mode nor with US data residency are answered by Perplexity's Agent API, which keeps responses server-side; no zero-data-retention agreement is in place, so personal information in those queries is kept until 30 days after the service ends. US data residency, which a Specset administrator sets for an organization, turns its web search and web-grounded product-documentation lookups off, and CUI mode sends them to Vertex AI Web Grounding for Enterprise, requested through the Assured Workloads project, instead. Gordon Hempton, CEO, decided on 2026-12-04."
       }
     ],
     "nonCertified": [
@@ -351,7 +351,7 @@
       {
         "name": "Cloudflare Workers AI",
         "provider": "Cloudflare, Inc.",
-        "useCase": "Cloudflare AI Gateway and Workers AI for experimental open-model inference selectable by organizations not in CUI mode. Prompts may include customer document text, and inference runs in Cloudflare data centers worldwide. The gateway does not store prompt or completion payloads, and the per-organization CUI mode excludes it. Cloudflare also supplies the edge fronting for the Trust Center custom hostname (trust.specset.com) as part of Vanta's Trust Center service; that use carries no customer data. The Cloudflare for Government offering is not used.",
+        "useCase": "Cloudflare AI Gateway and Workers AI for experimental open-model inference. Prompts may include customer document text. By design: Inference on Cloudflare Workers AI's experimental open models runs in Cloudflare data centers worldwide, not only in the United States, for the work of an organization neither in CUI mode nor with US data residency that a Specset platform administrator puts on one of them. The models are opt-in, since none is a default and only a Specset platform administrator can select one for an organization's work; US data residency, which a Specset administrator sets for an organization, and CUI mode each give such a request Gemini 3.8 Flash on Vertex AI at location us instead. Gordon Hempton, CEO, decided on 2026-12-04. The gateway does not store prompt or completion payloads. Cloudflare also supplies the edge fronting for the Trust Center custom hostname (trust.specset.com) as part of Vanta's Trust Center service; that use carries no customer data. The Cloudflare for Government offering is not used.",
         "website": "https://www.cloudflare.com"
       },
       {
@@ -381,7 +381,7 @@
       {
         "name": "Claude Code (Anthropic) — engineering assistant",
         "provider": "Anthropic, PBC",
-        "useCase": "Coding assistant run on operator laptops by the two technical founders and, since 2026-10-23, a developer. It is in the assessment scope because what it reads is sent to the model provider and can include federal customer data. It acts with the operator's own access, and the operator is responsible for what it reads; as a developer, a person may mint only the read-only service account's tokens and holds no other Google Cloud access to production. Specset's rule since 2026-10-09 is that data of organizations in CUI mode must not reach an engineering assistant, and the tooling keeps its default reads inside that rule. Infrastructure reads go through a dedicated read-only service account with reader roles only, no secret values and no write permission on production; since 2026-10-10 it cannot read the database rows of organizations in CUI mode, credential tables or Data Access audit logs, and it sees those organizations' application log entries only as sanitized copies. Database rows are read through a time-limited tunnel whose start the person running the assistant approves each session, the same founder or developer, not a second person, with Cloud SQL IAM authentication and SELECT-only grants. Every tunnel start is recorded as an Admin Activity audit entry, and an alert fires if the account ever appears as the principal of a write.",
+        "useCase": "Coding assistant run on operator laptops by the two technical founders and, since 2026-10-23, a developer. It is in the assessment scope because what it reads is sent to the model provider and can include federal customer data. It acts with the operator's own access, and the operator is responsible for what it reads; as a developer, a person may mint only the read-only service account's tokens and holds no other Google Cloud access to production. Specset's rule since 2026-10-09 is that data of organizations in CUI mode must not reach an engineering assistant, and the tooling keeps its default reads inside that rule. Infrastructure reads go through a dedicated read-only service account with reader roles only, no secret values and no write permission on production; since 2026-10-10 it cannot read the database rows of organizations in CUI mode, credential tables or Data Access audit logs, and it sees those organizations' application log entries only as sanitized copies; since 2026-11-21 the same holds for organizations with US data residency. Database rows are read through a time-limited tunnel whose start the person running the assistant approves each session, the same founder or developer, not a second person, with Cloud SQL IAM authentication and SELECT-only grants. Every tunnel start is recorded as an Admin Activity audit entry, and an alert fires if the account ever appears as the principal of a write.",
         "website": "https://www.anthropic.com"
       },
       {
@@ -393,7 +393,7 @@
       {
         "name": "Google Antigravity — engineering assistant",
         "provider": "Google LLC",
-        "useCase": "Coding assistant run on operator laptops, in the assessment scope on the same terms as Claude Code and OpenAI Codex; before 2026-11-10, one technical founder had used it, on code and documentation only. It acts with the operator's own access, under the operator's responsibility for what it reads and the rule that data of organizations in CUI mode must not reach an engineering assistant. A repository hook runs every shell command as the same read-only service account, which has no write permission on production, and refuses what the other assistants' guard refuses. It reads database rows through the same SELECT-only, time-limited tunnel once the person running it has started the tunnel from their own terminal or approved its start in Claude Code; the hook refuses tunnel starts in Antigravity, as Codex's does. Every tunnel start is recorded as an Admin Activity audit entry, and an alert fires on any write by that account. What it reads is sent to Google.",
+        "useCase": "Coding assistant run on operator laptops, in the assessment scope because its edits affect software integrity; before 2026-11-10, one technical founder had used it, on code and documentation only. It acts with the operator's own access, under the operator's responsibility for what it reads and the rule that data of organizations in CUI mode must not reach an engineering assistant. A repository hook runs every shell command as the same read-only service account, which has no write permission on production, and refuses what the other assistants' guard refuses. Since 2026-11-17 it is approved for Specset's own information only, and since 2026-11-18 the hook refuses it production tools and the database tunnel. What it reads is sent to Google.",
         "website": "https://antigravity.google"
       },
       {
@@ -510,15 +510,15 @@
         "from": "Specset's two founders",
         "to": "Cluster and administrative interfaces",
         "path": "Identity-Aware Proxy (Google Workspace sign-in with security keys) for the workflow console; Connect Gateway to the private cluster control plane; per-task administrative access through Privileged Access Manager",
-        "data": "Operational metadata; customer data through the founders' read identities (stored files through the gcs-reader service account; database rows of organizations not in CUI mode through the read-only inspection tunnel, approved per session) and through per-task administrative access under Privileged Access Manager",
+        "data": "Operational metadata; customer data through the founders' read identities (stored files through the gcs-reader service account; database rows of organizations neither in CUI mode nor with US data residency through the read-only inspection tunnel, approved per session) and through per-task administrative access under Privileged Access Manager",
         "securityCategory": "Moderate"
       },
       {
         "name": "Engineering assistants",
         "from": "Claude Code, OpenAI Codex, Google Antigravity and Cursor on operator laptops (the two technical founders and, since 2026-10-23, a developer)",
         "to": "Anthropic, OpenAI, Google and Anysphere (Cursor) model inference (Anthropic's and OpenAI's APIs offer no processing-region selection; the processing regions of the Google Antigravity and Cursor services are not verified)",
-        "path": "What the assistant reads with the operator's own access is sent to its provider. In Claude Code, Codex and Antigravity, repository settings and hooks run infrastructure reads as the read-only service account, and database rows come through the SELECT-only, time-limited tunnel. The operator approves its start in Claude Code or starts it from their own terminal; the Codex and Antigravity hooks refuse the start. In Cursor, a fail-closed repository hook refuses the known paths to production, customer data (local copies included) and credentials. The hooks read command text, so Google Cloud IAM and the application's recorded, alerted CUI opt-in bound what a script using the operator's credentials can reach",
-        "data": "Source code, operational data and, in Claude Code, Codex and Antigravity, what the operator has the assistant read, which can include customer data of organizations not in CUI mode; Cursor is held to source code by rule and hook. Data of organizations in CUI mode must not reach an engineering assistant: the read-only service account cannot read their database rows, customer documents or secret values, and sees their application log entries only as sanitized copies",
+        "path": "What the assistant reads with the operator's own access is sent to its provider. In Claude Code and Codex, repository settings and hooks run infrastructure reads as the read-only service account, and database rows come through the SELECT-only, time-limited tunnel, which the guard refuses to a session on any subscription but Specset's Claude Team organization and ChatGPT Business workspace. The operator approves its start in Claude Code or starts it from their own terminal; the Codex hook refuses the start. Since 2026-11-18 the hook in Antigravity refuses production tools and the tunnel. In Cursor, a fail-closed repository hook refuses the known paths to production, customer data (local copies included) and credentials. The hooks read command text, so Google Cloud IAM and the application's recorded, alerted CUI opt-in bound what a script using the operator's credentials can reach",
+        "data": "Source code, operational data and, in Claude Code and Codex, what the operator has the assistant read, which can include customer data of organizations not in CUI mode (database rows only of organizations neither in CUI mode nor with US data residency), and the content of a customer project (specification text, drawing images, tool results) that the application's local runner (specset agent serve) sends to the operator's sign-in. Only a Specset platform administrator can register a local runner, Specset's rule lets one run a customer project only when every sign-in it serves is on a subscription under a commercial agreement Specset holds, and the application refuses local runs for organizations in CUI mode or with US data residency; Antigravity is held to Specset's own information and Cursor to source code, each by rule and hook. Data of organizations in CUI mode must not reach an engineering assistant: the read-only service account cannot read their database rows, customer documents or secret values. The application labels each log entry of an organization in CUI mode or with US data residency cui=\"true\": its full entries go only to a log bucket the founders read, and its security events also to the locked audit bucket, which the read-only service account's view of that bucket leaves out; the read-only service account sees sanitized copies, and a critical alert fires if a full entry is stored where that account reads. Gap: a log entry written without an organization carries no such label, so the read-only service account sees it in full, and it can still carry customer text, such as an error's message. In place: log messages are fixed text, which a test enforces; the logger removes model request bodies, provider error bodies and unparsed model output from every logged error, except that a failed model call's log entry keeps up to 500 characters of the provider's error body, from its start and end, which can repeat the request; and the read-only service account's log view leaves out database, load-balancer request and Data Access audit logs. Plan: remove customer text from log entries written without an organization by 2027-01-31 (owner Gordon Hempton, CEO)",
         "securityCategory": "Moderate"
       }
     ]
@@ -529,9 +529,9 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.04",
-    "lastUpdated": "2026-12-04T16:44:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.04 follows version 2026.12.03. Since 2026.12.03: the Class A Security Decision Record is at version 2026.09.14.27. Earlier versions are in this repository's history."
+    "version": "2026.12.04.2",
+    "lastUpdated": "2026-12-04T23:21:27Z",
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.04.2 follows version 2026.12.04. Since 2026.12.04: each route limit that Specset decided on record and that a setting or an opt-in avoids is stated as 'By design: …', with what avoids it and who decided it when: Amazon Bedrock's global inference profiles, Azure OpenAI's Global Standard deployments, Vertex AI's location global, Cloudflare Workers AI's worldwide inference and Perplexity's retention of personal information in search queries; the Google Cloud entry adds Google's 30-day logging of its Frontier Models, which only CUI mode avoids; the Azure OpenAI, Perplexity and Cloudflare Workers AI entries say which organizations reach each limit, and the Azure entry gives Specset's 2026-11-06 inquiry to Microsoft; the Google Cloud entry gives the clone tool's refusal of organizations with US data residency and of an object store that is not local, that a developer's clone copies the project's database records but not its original files or its search vectors, and the monitored laptops' disk-encryption check; the Google Antigravity entry and the engineering-assistant flow say that Antigravity has been refused production tools since 2026-11-18; the engineering-assistant and administration flows say that the inspection tunnel reads no rows of organizations with US data residency; and the engineering-assistant flow says that the read-only service account sees the log entries of organizations in CUI mode or with US data residency only as sanitized copies, with a gap and its plan for log entries written without an organization, the 500-character excerpt of a provider's error body, from its start and end, that a failed model call's log entry keeps, the local runner's flow to an operator's Claude Code or Codex sign-in, and that the security events of those organizations also go to the locked audit bucket; the Google Cloud entry adds that turning off Anthropic's models for an organization not in CUI mode moves its Claude Opus calls to Gemini 4 Neon; and the Perplexity entry adds the text a user types into a product-documentation lookup. The Class A Security Decision Record is at version 2026.09.14.28. Earlier versions are in this repository's history."
   },
   "documentation": [
     {
@@ -673,9 +673,9 @@
       "type": "Procedure",
       "file": "incident-response.pdf",
       "summary": "Incident detection, triage, FedRAMP reportability evaluation, initial, ongoing and final incident reports, the FedRAMP Security Inbox procedure and the quarterly review.",
-      "wordCount": 4029,
-      "currentVersion": "2026-11-19",
-      "lastUpdated": "2026-11-19",
+      "wordCount": 4321,
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "IEC-CSO-EFR",
         "IEC-CSO-EFI",
@@ -704,9 +704,9 @@
       "type": "Procedure",
       "file": "vulnerability-management.pdf",
       "summary": "Persistent vulnerability detection, PAIN-based evaluation, response timeframes, exceptions and risk acceptance, and the monthly vulnerability activity report.",
-      "wordCount": 5792,
-      "currentVersion": "2026-11-25",
-      "lastUpdated": "2026-11-25",
+      "wordCount": 6044,
+      "currentVersion": "2026-12-04.2",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "VDR (all rules)",
         "VER (all rules)"
@@ -718,9 +718,9 @@
       "type": "Plan",
       "file": "12-recovery-and-backup-configuration.pdf",
       "summary": "Service recovery objectives, backup configuration by datastore, recovery procedures and the recovery testing cadence.",
-      "wordCount": 1340,
-      "currentVersion": "2026-10-20",
-      "lastUpdated": "2026-10-20",
+      "wordCount": 2072,
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "KSI-RPL-ARP",
         "KSI-RPL-RRO",
@@ -734,9 +734,9 @@
       "type": "Procedure",
       "file": "https://docs.specset.com/docs/secure-configuration",
       "summary": "For the administrators of a customer organization: the accounts that control an organization, the recommended security settings for one holding federal information or CUI, and how account access is requested and recovered.",
-      "wordCount": 2044,
+      "wordCount": 2109,
       "currentVersion": "2026.11.20.1",
-      "lastUpdated": "2026-11-21",
+      "lastUpdated": "2026-12-01",
       "relatedFedRampPractices": [
         "SCG-CSO-RSC",
         "SCG-CSO-PUB",
@@ -750,9 +750,9 @@
       "type": "Procedure",
       "file": "ccm-procedure.pdf",
       "summary": "How the quarterly Ongoing Certification Report is assembled, checked for sensitive information and published, how questions about it are answered, the reviews held in the same quarterly slot and the Class C Quarterly Review.",
-      "wordCount": 1417,
-      "currentVersion": "2026-11-12",
-      "lastUpdated": "2026-11-12",
+      "wordCount": 1401,
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "CCM-OCR-AVL",
         "CCM-OCR-NRD",
@@ -783,9 +783,9 @@
       "type": "Procedure",
       "file": "scn-procedure.pdf",
       "summary": "How each production change is evaluated for significance, confirmed by an operator, recorded and, when significant, notified.",
-      "wordCount": 3331,
-      "currentVersion": "2026-11-25",
-      "lastUpdated": "2026-11-25",
+      "wordCount": 3397,
+      "currentVersion": "2026-12-04",
+      "lastUpdated": "2026-12-04",
       "relatedFedRampPractices": [
         "SCN (all rules)",
         "KSI-CMT-LMC"
@@ -811,9 +811,9 @@
       "type": "Procedure",
       "file": "privileged-access.md",
       "summary": "How the founders obtain administrative access to production per task, with a reason and for a limited time, through Privileged Access Manager, and the last-resort path.",
-      "wordCount": 4398,
-      "currentVersion": "edition 2026-11-25",
-      "lastUpdated": "2026-11-25",
+      "wordCount": 4422,
+      "currentVersion": "edition 2026-12-03",
+      "lastUpdated": "2026-12-03",
       "relatedFedRampPractices": [
         "KSI-IAM-JIT",
         "KSI-IAM-ELP"
