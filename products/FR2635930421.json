@@ -1,53 +1,219 @@
 {
+  "certifiedServices": [
+    {
+      "assessmentScope": {
+        "environmentDescription": "Each subscriber receives separate production and sandbox instances. The sandbox is a customer evaluation environment, not a production clone, and may contain customer data including PII; it is included in the assessment scope on that basis.",
+        "excluded": [
+          "Internal development environments"
+        ],
+        "included": [
+          "All FORGE production instances",
+          "All FORGE sandbox instances"
+        ]
+      },
+      "fips199SecurityCategorization": {
+        "assessmentBasis": "The FORGE Information Type Survey marks the PII information type as applicable and assigns it Moderate impact for confidentiality, integrity, and availability; the system summary rolls up to Moderate for all three objectives.",
+        "availability": "Moderate",
+        "confidentiality": "Moderate",
+        "integrity": "Moderate",
+        "overallImpact": "Moderate"
+      },
+      "privacyImpact": {
+        "assessmentBasis": "The Privacy Impact Assessment states that FORGE is willing to host PII and assesses potential harm to individuals from disclosure as Moderate.",
+        "impactLevel": "Moderate",
+        "piiHandling": "FORGE supports processing customer-provided PII in production and sandbox instances. Sandbox instances are separate customer evaluation environments, not production clones, and may contain customer data including PII. A federal agency's use of the service for federal information remains subject to the agency's system authorization, selected configuration, and applicable requirements."
+      },
+      "serviceDescription": "Integrated SaaS capabilities for workflow automation, structured document and data management, team collaboration, workforce assessment, reporting and analytics, and audit, compliance, and operational-readiness workflows.",
+      "serviceName": "FORGE"
+    }
+  ],
+  "contactInformation": [
+    {
+      "contactEmail": "fedramp@sofwarellc.com",
+      "contactName": "SOFware FedRAMP Security Inbox",
+      "contactType": "Security"
+    },
+    {
+      "contactEmail": "sales@sofwarellc.com",
+      "contactName": "SOFware Sales",
+      "contactType": "Sales"
+    }
+  ],
+  "fedRampPackageMetadata": {
+    "accountableOfficial": {
+      "contact": "fedramp@sofwarellc.com",
+      "name": "Joe Driscoll",
+      "title": "Director of Operations"
+    },
+    "lastUpdated": "2026-12-05T00:00:00+00:00",
+    "sourceOfUpdate": "Public-facing updates approved 2026-12-05 by Erik B. Cass (registered approver) - trust center access instructions, email-use wording, repository links and descriptions, and configuration guide access and sharing wording.",
+    "version": "0.1.13"
+  },
+  "informationResourceAndFlowSummary": {
+    "categorizationBasis": "The FORGE system-level FIPS 199 categorization is Moderate for confidentiality, integrity, and availability (M/M/M). This summary does not assign an independent security category to each resource or flow.",
+    "flows": [
+      {
+        "destination": "FORGE application",
+        "information": "Requests and responses may contain customer records and PII.",
+        "name": "User access",
+        "purpose": "Application access over HTTPS.",
+        "source": "Customer users"
+      },
+      {
+        "destination": "FORGE database and object storage",
+        "information": "Customer records, uploaded files, generated artifacts, and associated metadata.",
+        "name": "Application persistence",
+        "purpose": "Store and retrieve application records, uploaded files, and generated artifacts.",
+        "source": "FORGE application and background processing"
+      },
+      {
+        "destination": "FORGE identity service and application",
+        "information": "Certificate-derived identity material and authentication or session data.",
+        "name": "CAC-based authentication",
+        "purpose": "Authenticate the user and provide the resulting identity assertion to the application.",
+        "source": "Customer user with CAC"
+      },
+      {
+        "destination": "Configured email delivery provider and intended recipients",
+        "information": "Recipient name and address, sign-in links, and survey notification content from fixed templates. Application records and uploaded files are not sent by email.",
+        "name": "Application email",
+        "purpose": "Deliver sign-in messages and, where enabled, application survey/grading invitations, reminders and result-availability notifications.",
+        "source": "FORGE application"
+      },
+      {
+        "destination": "FORGE logging and monitoring services",
+        "information": "Logs, metrics, request metadata, diagnostics, and failed-event metadata.",
+        "name": "Operational telemetry",
+        "purpose": "Operational monitoring, troubleshooting, and security oversight.",
+        "source": "FORGE application and supporting components"
+      },
+      {
+        "destination": "AWS ECR/S3 artifacts and CloudFormation-managed application infrastructure",
+        "information": "Source/deployment code, image and artifact references, deployment configuration and management-plane activity.",
+        "name": "Deployment and release control plane",
+        "purpose": "Validate and deliver controlled release artifacts and deployment configuration.",
+        "source": "AWS CodeCommit, CodeBuild and CodePipeline"
+      }
+    ],
+    "resourceGroups": [
+      {
+        "description": "FORGE application and background-processing components receive and process customer requests within the assessed service boundary.",
+        "name": "FORGE application and background processing"
+      },
+      {
+        "description": "Relational database and object-storage services retain application records, uploaded files, and generated artifacts for production and sandbox instances.",
+        "name": "FORGE application data stores"
+      },
+      {
+        "description": "The CAC-based OIDC identity service is within the FORGE boundary and supports authentication to the application.",
+        "name": "FORGE identity and access services"
+      },
+      {
+        "description": "Cloud-hosted logging, monitoring, secrets, cryptographic, and network services support operation and security of the assessed service.",
+        "name": "FORGE operational support services"
+      }
+    ]
+  },
   "serviceIdentification": {
-    "fedRampPackageId": "SOFware LLC - FORGE",
-    "ueiNumber": "LEBYGUQX4297",
-    "providerName": "SOFware LLC",
-    "serviceName": "FORGE",
-    "serviceAcronym": "FORGE",
-    "serviceDescription": "FORGE is a software-as-a-service platform deployed in AWS GovCloud (US) that supports workforce assessment, talent development, and organizational decision-making for U.S. government customers.",
     "certificationType": "20x",
-    "website": "https://sofwarellc.com/forge.html",
-    "logo": "https://trust.sofwarellc.com/fedramp/forge/forge-logo/forge.png"
+    "fedRampPackageId": "FR2635930421",
+    "logo": "https://trust.sofwarellc.com/fedramp/forge/forge-logo/forge.png",
+    "providerName": "SOFware LLC",
+    "serviceAcronym": "FORGE",
+    "serviceDescription": "FORGE is a software-as-a-service platform deployed in AWS GovCloud (US) that provides workflow automation, workforce assessment, talent development, document management, and organizational coordination for U.S. government customers. Each subscriber receives separate production and sandbox instances: production supports operational use, while sandbox provides a customer evaluation environment and is not a clone of production. Sandbox instances may nevertheless contain customer data, including PII. Users access the application over HTTPS. CAC-based OIDC authentication is provided by an identity service within the FORGE boundary; customer credentials or other configured identity providers may also be used. Application and background-processing services run on Amazon ECS with AWS Fargate. FORGE stores application records in Amazon RDS for PostgreSQL and uploaded files and generated artifacts in Amazon S3. Amazon CloudWatch collects operational logs and metrics used for monitoring. FORGE uses Mailgun to deliver transactional email: authentication sign-in links and system-generated survey notifications sent from fixed templates. Application records and uploaded files are not sent by email. Customer data may include personally identifiable information, controlled unclassified information, and mission or operational records, depending on the customer's use and handling requirements.",
+    "serviceName": "FORGE",
+    "ueiNumber": "LEBYGUQX4297",
+    "website": "https://sofwarellc.com/forge.html"
   },
   "serviceProperties": {
-    "serviceType": [
-      "SaaS"
+    "additionalRepositories": [
+      {
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "authenticationRequired": true,
+        "repositoryDescription": "The FORGE Policy Library: 26 security and operational policies, 2 procedures and the Application Security Configuration Settings guide, each with title, summary, version, last-updated date and word count, plus a machine-readable manifest.",
+        "repositoryType": [
+          "Policies and Procedures"
+        ],
+        "url": "https://trust.sofwarellc.com/"
+      },
+      {
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "authenticationRequired": true,
+        "repositoryDescription": "Ongoing Certification Reports. Until the first report (due January 31, 2027), an example report shows the format.",
+        "repositoryType": [
+          "Ongoing Certification Reports",
+          "Example Reports"
+        ],
+        "url": "https://trust.sofwarellc.com/"
+      },
+      {
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "authenticationRequired": true,
+        "repositoryDescription": "Cryptographic module documentation for FORGE.",
+        "repositoryType": [
+          "Cryptographic Module Documentation"
+        ],
+        "url": "https://trust.sofwarellc.com/"
+      },
+      {
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "authenticationRequired": true,
+        "repositoryDescription": "Vulnerability detection and response reports and machine-readable vulnerability history.",
+        "repositoryType": [
+          "Vulnerability Detection and Response Reports",
+          "Machine-Readable Vulnerability History"
+        ],
+        "url": "https://trust.sofwarellc.com/"
+      }
     ],
-    "deploymentModel": "Government-Only Cloud",
     "businessCategory": [
       "Talent Development",
       "Talent Management",
       "Education & Training",
       "Analytics"
     ],
+    "deploymentModel": "Government-Only Cloud",
+    "nextOngoingCertificationReportDate": "2027-01-31",
+    "secureConfigurationGuide": {
+      "accessInstructions": "Request access by emailing fedramp@sofwarellc.com; once granted, the guide is in the FORGE Trust Center under Policies.",
+      "documentId": "application-security-configuration-settings",
+      "documentSha256": "05a98fc613b1748416e8741e595bcc9d3fe59f6b5d4e3f5db871ba63b18f2dc4",
+      "humanReadablePath": "/trust-center/policies/application-security-configuration-settings",
+      "manifestPath": "trust-data/documents/manifest.json",
+      "reviewStatus": "source-reviewed",
+      "sharingPolicy": "Restricted to authorized customers, prospective customers and reviewers because the guide contains operational and security configuration details not intended for unrestricted public disclosure. Obtain access through the Trust Center or contact fedramp@sofwarellc.com.",
+      "title": "Application Security Configuration Settings",
+      "usageInstructions": "Confirm the instance, application version and enabled settings; read account lifecycle and security-setting implications; use approved changes and verify results in a suitable test instance before production use.",
+      "version": "1.1"
+    },
+    "serviceType": [
+      "SaaS"
+    ],
     "trustCenter": {
+      "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+      "authenticationRequired": true,
+      "repositoryDescription": "The FORGE Trust Center provides the Certification Package Overview and Security Decision Record in human-readable and JSON formats, plus a Policy Library with human-readable security and operational policies and the Application Security Configuration Settings guide, with a machine-readable manifest.",
       "repositoryType": [
         "Trust Center"
       ],
-      "url": "https://trust.sofwarellc.com/",
-      "repositoryDescription": "Public FedRAMP certification information, progress, and documentation for FORGE.",
-      "authenticationRequired": false
+      "url": "https://trust.sofwarellc.com/"
     }
   },
-  "contactInformation": [
-    {
-      "contactType": "Security",
-      "contactName": "SOFware Security",
-      "contactEmail": "security@sofwarellc.com"
-    },
-    {
-      "contactType": "Sales",
-      "contactName": "SOFware Sales",
-      "contactEmail": "sales@sofwarellc.com"
-    }
-  ],
-  "certifiedServices": [
-    {
-      "serviceName": "FORGE",
-      "serviceDescription": "Cloud-hosted workforce assessment, talent development, and organizational decision-support capabilities."
-    }
-  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "AWS GovCloud (US) hosts FORGE production and sandbox infrastructure using applicable AWS compute, database, storage, networking, cryptographic, logging, monitoring, and management services."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Mailgun",
+        "provider": "Mailgun Technologies",
+        "useCase": "Delivers FORGE's transactional email: authentication sign-in links and system-generated survey notifications sent from fixed templates. Application records and uploaded files are not sent by email."
+      }
+    ]
+  },
   "ZD_frid_retro": "FR2635930421",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

@@ -8,8 +8,8 @@
       "title": "Chief Technology Officer, VisualVault LLC",
       "email": "fedramp-security@visualvault.com"
     },
-    "version": "1.21",
-    "lastUpdated": "2026-12-01T18:43:39.682Z",
+    "version": "1.22",
+    "lastUpdated": "2026-12-05T19:44:09.872Z",
     "updateSource": "VisualVault Trust Center CPO generator (scheduled refresh)",
     "machineReadableUri": "http://localhost:3002/api/documents/5f626271-cd0d-43c3-85fd-4e4f88b15fe0.json",
     "humanReadableUri": "http://localhost:3002/api/documents/ab1e5360-1a6e-4451-ac60-65f33f9393ac.pdf"
@@ -153,9 +153,9 @@
     "source": {
       "evidenceName": "Generating Inventories - AWS GovCloud Asset Inventory",
       "evidenceReference": "EVD-AWS-GOVCLOUD-INVENTORY",
-      "artifactId": "da919abd-e3a3-4d1c-a21e-019b1558f217",
+      "artifactId": "9d682517-83de-40c8-af08-8396c3e0e78b",
       "fileName": "aws_govcloud_asset_inventory.json",
-      "collectedAt": "2026-12-01T04:01:04Z",
+      "collectedAt": "2026-12-05T04:00:59Z",
       "generator": "aws_govcloud_asset_inventory.py 2.0.0",
       "collectionMethod": "automated",
       "collectionResult": "SUCCESS",
@@ -164,13 +164,13 @@
         "us-gov-east-1",
         "us-gov-west-1"
       ],
-      "totalResources": 988,
-      "inventorySha256": "80a770065cf197c6bf2cdcc3d26f756e4385d2c9fd609b2f16ea7f42b9b5f07b"
+      "totalResources": 992,
+      "inventorySha256": "59981ad5c446effbfa9a7df3f35381729aa179ed4dd0efdce0f8028ce94f1e34"
     },
     "boundary": {
       "mode": "account",
       "taggedResources": 0,
-      "inventoriedResources": 988
+      "inventoriedResources": 992
     },
     "services": [
       {
@@ -215,11 +215,11 @@
       },
       {
         "service": "DynamoDB",
-        "count": 26,
+        "count": 28,
         "resourceTypes": [
           {
             "type": "AWS::DynamoDB::Table",
-            "count": 26
+            "count": 28
           }
         ]
       },
@@ -301,11 +301,11 @@
       },
       {
         "service": "Lambda",
-        "count": 36,
+        "count": 38,
         "resourceTypes": [
           {
             "type": "AWS::Lambda::Function",
-            "count": 36
+            "count": 38
           }
         ]
       },
@@ -384,7 +384,7 @@
         ]
       }
     ],
-    "derivation": "This list is generated automatically, not maintained by hand. aws_govcloud_asset_inventory.py 2.0.0 runs on a schedule with read-only AWS API calls across us-gov-east-1, us-gov-west-1 (and global services such as IAM, S3 and Route 53) and records every resource found in a machine-readable inventory, stored with its SHA-256 integrity hash as evidence \"Generating Inventories - AWS GovCloud Asset Inventory\" (EVD-AWS-GOVCLOUD-INVENTORY) in VisualVault's FedRAMP evidence repository. Each refresh of this Certification Package Overview reads the newest inventory and summarizes it by AWS service and resource type. No inventoried resource carries a FedRAMPBoundary tag, so every resource in the inventoried AWS account is treated as part of the cloud service offering (988 resources). Resource names, network addresses and identifiers are deliberately not reproduced here; the complete inventory and the code that produces it are available to assessors."
+    "derivation": "This list is generated automatically, not maintained by hand. aws_govcloud_asset_inventory.py 2.0.0 runs on a schedule with read-only AWS API calls across us-gov-east-1, us-gov-west-1 (and global services such as IAM, S3 and Route 53) and records every resource found in a machine-readable inventory, stored with its SHA-256 integrity hash as evidence \"Generating Inventories - AWS GovCloud Asset Inventory\" (EVD-AWS-GOVCLOUD-INVENTORY) in VisualVault's FedRAMP evidence repository. Each refresh of this Certification Package Overview reads the newest inventory and summarizes it by AWS service and resource type. No inventoried resource carries a FedRAMPBoundary tag, so every resource in the inventoried AWS account is treated as part of the cloud service offering (992 resources). Resource names, network addresses and identifiers are deliberately not reproduced here; the complete inventory and the code that produces it are available to assessors."
   },
   "informationResources": [
     {

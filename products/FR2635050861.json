@@ -8,7 +8,7 @@
   "certification_status": "FedRAMP 20x Class C, Initial Implementation Phase",
   "certification_path": "Program (no agency sponsor)",
   "agency_use_case": "Direct Use",
-  "agency_use_case_detail": "VirtualDojo AI CRM targets two federal markets and is intended for direct\nuse by federal agencies (MKT-IIP-AGU Direct Use).\n\nFederal agencies: the platform is designed for direct agency adoption to\nmanage customer-relationship, procurement, and contract workflows and the\nControlled Unclassified Information (CUI) involved integrated into a federal\ninformation system under 44 U.S.C. 3506 and receiving an agency Authorization\nto Operate once FedRAMP Certification is achieved.\n\nFederal contractors: contractors performing on federal contract vehicles\n(e.g., GSA Schedules, NASA SEWP VI, Army ITES) must, under DFARS 252.204-7012\nand CMMC, host the CUI generated in contract performance in a cloud service\nmeeting the FedRAMP Moderate baseline. VirtualDojo AI CRM is built to satisfy\nthat requirement, maintaining federal CUI generated on behalf of those\nagencies through their contractors.\n\nStatus: VirtualDojo is pursuing FedRAMP 20x Certification (Class C, Program\npath) at the Moderate impact level and is in the Initial Implementation\nPhase. Its independent assessment by Anthony Timbers LLC (FedRAMP Recognized\nAssessor) is complete: fieldwork 2026-09-28 to 2026-12-03, final report\ndated 2026-12-03, with all 46 Key Security Indicators met. It holds no agency\nATO yet;\nthis listing will be updated as agency adoption is confirmed.",
+  "agency_use_case_detail": "VirtualDojo AI CRM targets two federal markets and is intended for direct\nuse by federal agencies (MKT-IIP-AGU Direct Use).\n\nFederal agencies: the platform is designed for direct agency adoption to\nmanage customer-relationship, procurement, and contract workflows and the\nControlled Unclassified Information (CUI) involved integrated into a federal\ninformation system under 44 U.S.C. 3506 and receiving an agency Authorization\nto Operate once FedRAMP Certification is achieved.\n\nFederal contractors: contractors performing on federal contract vehicles\n(e.g., GSA Schedules, NASA SEWP VI, Army ITES) must, under DFARS 252.204-7012\nand CMMC, host the CUI generated in contract performance in a cloud service\nmeeting the FedRAMP Moderate baseline. VirtualDojo AI CRM is built to satisfy\nthat requirement, maintaining federal CUI generated on behalf of those\nagencies through their contractors.\n\nStatus: VirtualDojo is pursuing FedRAMP 20x Certification (Class C, Program\npath) at the Moderate impact level and is in the Initial Implementation\nPhase. Its independent assessment by Anthony Timbers LLC (FedRAMP Recognized\nAssessor) is complete: fieldwork 2026-09-28 to 2026-12-03, final report\ndated 2026-12-03, with all 46 Key Security Indicators met. The application\nfor FedRAMP Certification was submitted to FedRAMP on 2026-12-04 and is\npending FedRAMP review. It holds no agency ATO yet; this listing will be\nupdated as agency adoption is confirmed.",
   "provider": {
     "name": "VirtualDojo Inc.",
     "uei": "JZCAH18DEDC8",
@@ -463,10 +463,6 @@
       "window_days": 30,
       "daily_history": [
         {
-          "date": "2026-11-05",
-          "availability_percent": 100
-        },
-        {
           "date": "2026-11-06",
           "availability_percent": 100
         },
@@ -581,6 +577,10 @@
         {
           "date": "2026-12-04",
           "availability_percent": 100
+        },
+        {
+          "date": "2026-12-05",
+          "availability_percent": 100
         }
       ]
     },
@@ -618,7 +618,7 @@
     "statement": "VirtualDojo is pursuing FedRAMP 20x Certification Class C for VirtualDojo AI CRM by the Program path. Progress below is measured against dated milestones and refreshed at least quarterly. Milestones that are not yet met say so.",
     "review_cadence": "quarterly",
     "next_review_date": "2027-03-01",
-    "last_updated": "2026-12-05T04:12:06Z",
+    "last_updated": "2026-12-06T04:13:03Z",
     "goals": [
       {
         "id": "G1",
@@ -646,11 +646,11 @@
         "detail": "Cloud Scheduler triggers a Cloud Run job every 4 hours (0 */4 * * * UTC) under a dedicated service account. The first scheduled firing was 2026-07-04 at 04:00 UTC; per-indicator results are retained for every day since. The job was created on 2026-07-03 and the runs that day were started by hand, so 2026-07-03 is reported as manual and is not counted as persistent validation.\n",
         "measure": "consecutive_days_of_validation",
         "measured": {
-          "value": 94,
+          "value": 95,
           "unit": "days",
           "window": {
             "from": "2026-09-02",
-            "to": "2026-12-04"
+            "to": "2026-12-05"
           },
           "source": "retained per-day validation results"
         }
@@ -710,16 +710,16 @@
         "id": "M7",
         "goal": "G3",
         "title": "Application for FedRAMP Certification submitted",
-        "status": "in_progress",
-        "target_date": "2026-12-04",
-        "detail": "Both prerequisites are met: the Marketplace listing (2026-09-22, FRC-APP-MLF) and the independent assessment (final report dated 2026-12-03, FRC-APP-FIA). The package must be verified and validated within the 7 days before submission (FRC-APP-FCP), so it is regenerated on the day of submission. Earlier targets of 2026-10-16 and 2026-12-03 passed while assessor findings were remediated and the assessor's final review completed; the target is now 2026-12-04. The submission is not yet recorded as complete. The FRC-APP-FIA application window runs to 2027-03-03.\n",
+        "status": "met",
+        "date_met": "2026-12-04",
+        "detail": "The application for FedRAMP 20x Certification Class C was submitted to FedRAMP by the provider on 2026-12-04 through the FedRAMP Certification request form (FRC-APP-AFC, FRC-APP-NTP), and FedRAMP acknowledged receipt the same day. Both prerequisites were met: the Marketplace listing (2026-09-22, FRC-APP-MLF) and the independent assessment (final report dated 2026-12-03, FRC-APP-FIA). The Certification Package was regenerated and validated on the day of submission (FRC-APP-FCP). FedRAMP review of the application is pending.\n",
         "measure": "manual"
       }
     ],
     "summary": {
       "milestones_total": 7,
-      "milestones_met": 6,
-      "milestones_in_progress": 1,
+      "milestones_met": 7,
+      "milestones_in_progress": 0,
       "milestones_not_started": 0
     }
   },
@@ -2031,19 +2031,23 @@
       },
       {
         "date": "2026-12-05",
+        "class": "scheduled"
+      },
+      {
+        "date": "2026-12-06",
         "class": "manual"
       }
     ],
     "scheduled": {
-      "days": 153,
+      "days": 154,
       "from": "2026-07-04",
-      "to": "2026-12-04",
+      "to": "2026-12-05",
       "meaning": "The scheduled validation job ran unattended on this date at its documented 04:00 UTC cycle and produced per-indicator results. This is the only class that counts as persistent validation."
     },
     "manual": {
       "days": 2,
       "from": "2026-07-03",
-      "to": "2026-12-05",
+      "to": "2026-12-06",
       "meaning": "Validation ran on this date but was started by hand, outside the scheduled cycle. Not counted as persistent validation."
     },
     "reconstructed": {
@@ -2052,7 +2056,7 @@
       "to": "2026-07-02",
       "meaning": "Status derived after the fact from retained audit evidence. Not the output of validation performed on this date."
     },
-    "total_days_with_evidence": 326,
+    "total_days_with_evidence": 327,
     "gaps": 1
   },
   "certification_data_access": {
@@ -2117,7 +2121,7 @@
   "live_monitoring": {
     "controls_monitored": 46,
     "controls_passing": 46,
-    "last_validated": "2026-12-05T04:05:56.568938Z"
+    "last_validated": "2026-12-06T04:07:34.498613Z"
   },
   "metadata": {
     "responsibleOfficial": {
@@ -2126,7 +2130,7 @@
       "email": "security@virtualdojo.com"
     },
     "version": "1.2",
-    "lastUpdated": "2026-12-05T04:12:08.092871+00:00",
+    "lastUpdated": "2026-12-06T04:13:05.682630+00:00",
     "updateSource": "Generated by fedramp-ksi-validator export.certification_package from package.yaml and the automated KSI/FRR validation results."
   },
   "serviceIdentification": {
