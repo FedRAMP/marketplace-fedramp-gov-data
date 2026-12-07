@@ -8,8 +8,8 @@
       "title": "Chief Technology Officer, VisualVault LLC",
       "email": "fedramp-security@visualvault.com"
     },
-    "version": "1.22",
-    "lastUpdated": "2026-12-05T19:44:09.872Z",
+    "version": "1.23",
+    "lastUpdated": "2026-12-06T19:58:41.338Z",
     "updateSource": "VisualVault Trust Center CPO generator (scheduled refresh)",
     "machineReadableUri": "http://localhost:3002/api/documents/5f626271-cd0d-43c3-85fd-4e4f88b15fe0.json",
     "humanReadableUri": "http://localhost:3002/api/documents/ab1e5360-1a6e-4451-ac60-65f33f9393ac.pdf"
@@ -153,9 +153,9 @@
     "source": {
       "evidenceName": "Generating Inventories - AWS GovCloud Asset Inventory",
       "evidenceReference": "EVD-AWS-GOVCLOUD-INVENTORY",
-      "artifactId": "9d682517-83de-40c8-af08-8396c3e0e78b",
+      "artifactId": "ef8f9bdb-9d6b-45c5-b277-0251f1b8249d",
       "fileName": "aws_govcloud_asset_inventory.json",
-      "collectedAt": "2026-12-05T04:00:59Z",
+      "collectedAt": "2026-12-06T04:00:58Z",
       "generator": "aws_govcloud_asset_inventory.py 2.0.0",
       "collectionMethod": "automated",
       "collectionResult": "SUCCESS",
@@ -164,13 +164,13 @@
         "us-gov-east-1",
         "us-gov-west-1"
       ],
-      "totalResources": 992,
-      "inventorySha256": "59981ad5c446effbfa9a7df3f35381729aa179ed4dd0efdce0f8028ce94f1e34"
+      "totalResources": 995,
+      "inventorySha256": "53c8b871339adc7a9c1b097a475207edd5c3ceaab9da6a2f70cfb64e15640b51"
     },
     "boundary": {
       "mode": "account",
       "taggedResources": 0,
-      "inventoriedResources": 992
+      "inventoriedResources": 995
     },
     "services": [
       {
@@ -225,7 +225,7 @@
       },
       {
         "service": "EC2",
-        "count": 522,
+        "count": 525,
         "resourceTypes": [
           {
             "type": "AWS::EC2::Instance",
@@ -233,7 +233,7 @@
           },
           {
             "type": "AWS::EC2::Snapshot",
-            "count": 391
+            "count": 394
           },
           {
             "type": "AWS::EC2::Volume",
@@ -384,7 +384,7 @@
         ]
       }
     ],
-    "derivation": "This list is generated automatically, not maintained by hand. aws_govcloud_asset_inventory.py 2.0.0 runs on a schedule with read-only AWS API calls across us-gov-east-1, us-gov-west-1 (and global services such as IAM, S3 and Route 53) and records every resource found in a machine-readable inventory, stored with its SHA-256 integrity hash as evidence \"Generating Inventories - AWS GovCloud Asset Inventory\" (EVD-AWS-GOVCLOUD-INVENTORY) in VisualVault's FedRAMP evidence repository. Each refresh of this Certification Package Overview reads the newest inventory and summarizes it by AWS service and resource type. No inventoried resource carries a FedRAMPBoundary tag, so every resource in the inventoried AWS account is treated as part of the cloud service offering (992 resources). Resource names, network addresses and identifiers are deliberately not reproduced here; the complete inventory and the code that produces it are available to assessors."
+    "derivation": "This list is generated automatically, not maintained by hand. aws_govcloud_asset_inventory.py 2.0.0 runs on a schedule with read-only AWS API calls across us-gov-east-1, us-gov-west-1 (and global services such as IAM, S3 and Route 53) and records every resource found in a machine-readable inventory, stored with its SHA-256 integrity hash as evidence \"Generating Inventories - AWS GovCloud Asset Inventory\" (EVD-AWS-GOVCLOUD-INVENTORY) in VisualVault's FedRAMP evidence repository. Each refresh of this Certification Package Overview reads the newest inventory and summarizes it by AWS service and resource type. No inventoried resource carries a FedRAMPBoundary tag, so every resource in the inventoried AWS account is treated as part of the cloud service offering (995 resources). Resource names, network addresses and identifiers are deliberately not reproduced here; the complete inventory and the code that produces it are available to assessors."
   },
   "informationResources": [
     {
@@ -834,12 +834,12 @@
       "url": "http://localhost:3002/api/documents/9a893998-6c67-473f-89ee-0bd589da2d36.json"
     },
     {
-      "name": "EXAMPLE: Significant Change Notification - VisualVault Cloud",
-      "description": "EXAMPLE: This is a fictitious example Significant Change Notification for VisualVault Cloud's FedRAMP 20x Class B package, describing an adaptive change (database engine upgrade from SQL Server 2019 to 2022) and its customer impact, risk analysis, timeline, and approval. It also documents which FedRAMP SCN rule requirements (SCN-CSO-INF, SCN-ADP-NTF) are satisfied and where.",
+      "name": "EXAMPLE: Vulnerability Detail Report (EXAMPLE)",
+      "description": "EXAMPLE: This example report illustrates the human-readable edition of VisualVault Cloud's FedRAMP 20x Class B Vulnerability Detail Report, covering vulnerability detection and response activity for a monthly period. It lists individual vulnerabilities with internet-reachability, exploitability, Potential Agency Impact (PAIN) ratings, mitigation timeframes, and final dispositions, along with PAIN rating definitions and rule coverage mapping.",
       "version": "1.1",
-      "lastUpdated": "2026-10-20",
+      "lastUpdated": "2026-10-26",
       "access": "Requires a trust center access grant",
-      "url": "http://localhost:3002/api/documents/7cb1d4df-11da-45fa-a60f-f8f45aeb0fdc.pdf"
+      "url": "http://localhost:3002/api/documents/a4357f59-df1a-4b17-bda7-02a803e97755.pdf"
     },
     {
       "name": "EXAMPLE: Ongoing Incident Report (VV-INC-2026-0007)",
@@ -850,12 +850,12 @@
       "url": "http://localhost:3002/api/documents/f61d0867-eb52-4c91-ac24-88da1db92731.pdf"
     },
     {
-      "name": "EXAMPLE: Vulnerability Detail Report (EXAMPLE)",
-      "description": "EXAMPLE: This example report illustrates the human-readable edition of VisualVault Cloud's FedRAMP 20x Class B Vulnerability Detail Report, covering vulnerability detection and response activity for a monthly period. It lists individual vulnerabilities with internet-reachability, exploitability, Potential Agency Impact (PAIN) ratings, mitigation timeframes, and final dispositions, along with PAIN rating definitions and rule coverage mapping.",
+      "name": "EXAMPLE: Significant Change Notification - VisualVault Cloud",
+      "description": "EXAMPLE: This is a fictitious example Significant Change Notification for VisualVault Cloud's FedRAMP 20x Class B package, describing an adaptive change (database engine upgrade from SQL Server 2019 to 2022) and its customer impact, risk analysis, timeline, and approval. It also documents which FedRAMP SCN rule requirements (SCN-CSO-INF, SCN-ADP-NTF) are satisfied and where.",
       "version": "1.1",
-      "lastUpdated": "2026-10-26",
+      "lastUpdated": "2026-10-20",
       "access": "Requires a trust center access grant",
-      "url": "http://localhost:3002/api/documents/a4357f59-df1a-4b17-bda7-02a803e97755.pdf"
+      "url": "http://localhost:3002/api/documents/7cb1d4df-11da-45fa-a60f-f8f45aeb0fdc.pdf"
     },
     {
       "name": "EXAMPLE: Historical Vulnerability Evaluation and Reporting Activity (EXAMPLE)",

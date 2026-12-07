@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "0.1.5",
-    "lastUpdated": "2026-11-18T21:59:24Z",
+    "version": "0.1.6",
+    "lastUpdated": "2026-12-07T03:22:58Z",
     "updateSource": "Defense Unicorns"
   },
   "serviceIdentification": {
@@ -30,9 +30,17 @@
         "Trust Center"
       ],
       "url": "https://trust.paramify.com/defense-unicorns",
-      "repositoryDescription": "Working documentation covers offering scope and included services, Azure Government architecture and system boundaries, platform deployment and configuration, operations and recovery, and security and compliance evidence. Technical guidance and assessment materials are being prepared for the FedRAMP 20x Class C assessment. Released documents and access instructions will be provided through this Trust Center.",
+      "repositoryDescription": "This Trust Center provides FedRAMP certification information for UDS Enterprise on Azure, including the Certification Package Overview and Secure Configuration Guide. Supporting assessment documentation and security evidence are available to authorized reviewers through controlled access.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Click Request Access from Trust Center"
+      "accessRequestInstructions": "The Certification Package Overview and Secure Configuration Guide are publicly available under Deliverables. For restricted assessment documentation and security evidence, select Request Access from the Trust Center. Existing authorized users can select Log in."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://paramify-gov-prod-trust-s3.s3-fips.us-gov-west-1.amazonaws.com/a70189a4-ee2f-4040-872c-6dba5021262f/deliverables/659c67de-7180-4d45-beb6-191a9a29f805/UDS%20Enterprise%20on%20Azure%20%E2%80%94%20Secure%20Configuration%20Guide%20(rev.%202026-12-01).pdf",
+      "repositoryDescription": "Secure configuration guidance for UDS Enterprise on Azure, covering deployment assumptions, security settings, operational responsibilities, and configuration verification.",
+      "authenticationRequired": false
     }
   },
   "contactInformation": [
@@ -70,6 +78,39 @@
       "serviceDescription": "UDS Registry stores and distributes application packages and associated artifacts, including software bills of materials, security reports, and attestations. It supports controlled delivery and traceability of the software used in UDS Enterprise on Azure.\n\nSecurity category: Moderate."
     }
   ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603087869",
+        "useCase": "Microsoft Azure Government is an open and flexible cloud platform that enables customers to quickly build, test, deploy, and manage their applications, services, and product development across a network of Microsoft-managed datacenters within the United States. The Microsoft Azure Government exports savings to the customer by delivering the software, platform, and information technology infrastructure resources where and when it is needed via the Internet. Microsoft Azure Government is used for building, deploying, and managing applications and services through a network of Microsoft-managed data centers. It provides Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) and supports many different programming languages, tools, and frameworks, including both Microsoft-specific and third-party software and systems. The advantages of using Microsoft Azure Government include the ability to build large scalable applications serving large populations of users by scaling up or scaling down in relatively short periods of time. Federal agencies interested in collaborative continuous monitoring with Microsoft should reach out to: AzureCollabConMon@microsoft.com"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "GitHub is a collaborative development platform inspired by the way you work. From open source (https://github.com/open-source) to business (https://github.com/business), you can plan, build, review, and ship software at work - all while tracking bugs and discussing ideas. You can securely develop your organization's software on GitHub, whether you work for a small startup or a large agency."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Google Workspace (formerly G Suite) is comprised of Google's multi-tenant public and hybrid cloud instances and leverages Google Services. ** The entire authorized security boundary of Google Services is documented, assessed, and managed against the FedRAMP High baseline of security and privacy controls. Services that are denoted with an asterisk (*) do not meet the SA-9(5) requirement. Please review the JAB P-ATO letter for more information."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
+        "useCase": "The Paramify Cloud (Paramify) is a software platform that automates risk management processes - including compliance planning, solution implementation, gap assessments, and continuous reporting - for cloud service providers, government agencies, and members of the Defense Industrial Base (DIB). Trusted by leading CSPs like Adobe, Cisco, Trellix, Palo Alto Networks, and Flock Safety. Living Gap Assessment Visualize compliance progress with Paramify's intuitive real-time dashboard. Track controls, manage gaps, and easily organize people, places, and components, ensuring audit readiness for FedRAMP 20X, GovRAMP, and other frameworks. Instant Audit-Ready Documentation Automate compliance, generate audit-ready deliverables like System Security Plans (SSPs), POA&Ms, and Customer Responsibility Matrices in days, not months. Continuously validate compliance with real-time automated validation tools for FedRAMP 20X and other frameworks. Fast, Cost-Effective Monitoring Continuously monitor, validate, and report compliance 90% faster at a quarter of the cost. Paramify's automated tools and Evidence Repository simplify compliance, reducing costs and enhancing efficiency. Integrated with issue management tools like Jira, it streamlines workflows, helping you meet tight deadlines."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "GitHub Actions — Azure Resource Manager deployment",
+        "provider": "GitHub Actions — Azure Resource Manager deployment",
+        "useCase": "GitHub Actions orchestrates UDS Enterprise on Azure deployment workflows, retaining source revision, workflow execution and release records. The workflows use federated identities to access Azure Government, provision infrastructure and deploy platform bundles. Staging deployment is manually initiated from main, and production promotion uses a separate approval workflow."
+      },
+      {
+        "name": "OWASP ZAP",
+        "provider": "Zed Attack Proxy",
+        "website": "https://zaproxy.org",
+        "useCase": "An open-source web application security scanner. It's designed to help security professionals and developers automatically find security vulnerabilities in their web applications during the development and testing phases."
+      }
+    ]
+  },
   "ZD_frid_retro": "FR2704760660",
   "id_matches_expected": true
 }

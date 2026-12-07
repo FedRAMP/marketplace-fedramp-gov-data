@@ -119,6 +119,146 @@
       }
     ]
   },
+  "metadata": {
+    "responsibleOfficial": {
+      "name": "Paul Allen",
+      "title": "Chief Executive Officer",
+      "contactEmail": "security@certiv.ai"
+    },
+    "version": "1.1.0",
+    "lastUpdated": "2026-12-06T05:23:58+00:00",
+    "updateSource": "certiv-marketing-website src/data/fedramp/certification-package-overview.json"
+  },
+  "relevantPolicies": [
+    {
+      "policyName": "FedRAMP Communications and Security Inbox Procedure",
+      "documentName": "FedRAMP Communications Procedure",
+      "summary": "FedRAMP mail lands in security@. who answers, how fast, where its logged.",
+      "wordCount": 649,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "AFC-CSO-INB",
+        "AFC-CSO-RCV",
+        "AFC-CSO-CRA",
+        "CDS-CSO-UTC"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Vulnerability Detection and Response Procedure",
+      "documentName": "FedRAMP Vulnerability Detection and Response Procedure",
+      "summary": "where we look for vulns and the deadlines to confirm, rate and fix them.",
+      "wordCount": 818,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "VDR-CSO-DET",
+        "VDR-TFR-PCD",
+        "VDR-TFR-RMN",
+        "VDR-TFR-PVR"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Incident Reporting Addendum",
+      "documentName": "FedRAMP Incident Reporting Addendum",
+      "summary": "the FedRAMP bits of incident response - who we tell and when.",
+      "wordCount": 732,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "IEC-CSO-IIR",
+        "IEC-CSO-OIR",
+        "IEC-CSO-FIR",
+        "KSI-INR-RIR"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Continuous Monitoring and Reporting Procedure",
+      "documentName": "FedRAMP Continuous Monitoring and Reporting Procedure",
+      "summary": "quarterly report, package kept current, pages checked against the json.",
+      "wordCount": 687,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "CCM-OCR-AVL",
+        "CCM-OCR-NRD",
+        "CDS-CSO-CBF",
+        "MKT-IIP-DLA"
+      ]
+    },
+    {
+      "policyName": "KSI Persistent Review Procedure",
+      "documentName": "KSI Persistent Review Procedure",
+      "summary": "per KSI - what we check, the evidence, how often, who signs.",
+      "wordCount": 922,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-IAM-AAM",
+        "KSI-CMT-LMC",
+        "KSI-CNA-RNT",
+        "KSI-SVC-SIN"
+      ]
+    },
+    {
+      "policyName": "Security Training Program and Effectiveness Review",
+      "documentName": "Security Training Program and Effectiveness Review",
+      "summary": "training by role. did it work.",
+      "wordCount": 714,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Role-Specific Security Training Module",
+      "documentName": "Role-Specific Security Training Module",
+      "summary": "yearly, for anyone with prod access. read it, sign it.",
+      "wordCount": 703,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Access Control Policy",
+      "documentName": "[Certiv] Access Control Policy",
+      "summary": "least privilege, role based access, MFA on privileged access. quarterly access reviews, access removed within 24 business hours.",
+      "wordCount": 1949,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "CDS-UTC-AGA",
+        "KSI-IAM-AAM",
+        "KSI-IAM-APM"
+      ]
+    },
+    {
+      "policyName": "Incident Response Plan",
+      "documentName": "[Certiv] Incident Response Plan",
+      "summary": "how incidents get reported, rated P0 to P3, worked and closed. who decides on breach notices.",
+      "wordCount": 2245,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "KSI-INR-RIR",
+        "IEC-CSO-IIR"
+      ]
+    },
+    {
+      "policyName": "Human Resource Security Policy",
+      "documentName": "[Certiv] Human Resource Security Policy",
+      "summary": "background checks, security training at hire and yearly, offboarding.",
+      "wordCount": 779,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    }
+  ],
   "ZD_frid_retro": "FR2704735984",
   "id_matches_expected": true
 }

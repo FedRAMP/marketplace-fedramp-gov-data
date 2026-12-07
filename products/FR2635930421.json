@@ -4,11 +4,15 @@
       "assessmentScope": {
         "environmentDescription": "Each subscriber receives separate production and sandbox instances. The sandbox is a customer evaluation environment, not a production clone, and may contain customer data including PII; it is included in the assessment scope on that basis.",
         "excluded": [
-          "Internal development environments"
+          "Internal development environments",
+          "FORGE installed and operated on customer networks or on premises",
+          "Ruggedized Standalone (ANVIL) kits",
+          "Classified (SIPR) deployments",
+          "Any other FORGE deployment option not hosted and operated by SOFware in AWS GovCloud (US)"
         ],
         "included": [
-          "All FORGE production instances",
-          "All FORGE sandbox instances"
+          "All FORGE production instances hosted and operated by SOFware in AWS GovCloud (US)",
+          "All FORGE sandbox instances hosted and operated by SOFware in AWS GovCloud (US)"
         ]
       },
       "fips199SecurityCategorization": {
@@ -45,9 +49,9 @@
       "name": "Joe Driscoll",
       "title": "Director of Operations"
     },
-    "lastUpdated": "2026-12-05T00:00:00+00:00",
-    "sourceOfUpdate": "Public-facing updates approved 2026-12-05 by Erik B. Cass (registered approver) - trust center access instructions, email-use wording, repository links and descriptions, and configuration guide access and sharing wording.",
-    "version": "0.1.13"
+    "lastUpdated": "2026-12-06T04:01:00+00:00",
+    "sourceOfUpdate": "Service scope clarified 2026-12-06 by Erik B. Cass (registered approver) - the included instances are those SOFware hosts and operates in AWS GovCloud (US); customer-operated, on-premises, ANVIL and classified deployments and any other deployment option are excluded.",
+    "version": "0.1.14"
   },
   "informationResourceAndFlowSummary": {
     "categorizationBasis": "The FORGE system-level FIPS 199 categorization is Moderate for confidentiality, integrity, and availability (M/M/M). This summary does not assign an independent security category to each resource or flow.",
@@ -130,7 +134,7 @@
       {
         "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
         "authenticationRequired": true,
-        "repositoryDescription": "The FORGE Policy Library: 26 security and operational policies, 2 procedures and the Application Security Configuration Settings guide, each with title, summary, version, last-updated date and word count, plus a machine-readable manifest.",
+        "repositoryDescription": "The FORGE Policy Library: 26 security and operational policies, 3 procedures and the Application Security Configuration Settings guide, each with title, summary, version, last-updated date and word count, plus a machine-readable manifest.",
         "repositoryType": [
           "Policies and Procedures"
         ],
