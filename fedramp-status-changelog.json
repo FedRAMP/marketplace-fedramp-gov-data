@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-08T20:59:31.091Z",
-    "total_entries": 2530,
+    "export_timestamp": "2026-12-08T21:38:21.624Z",
+    "total_entries": 2531,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -27835,6 +27835,17 @@
         "to_status": "FedRAMP Certified",
         "transition_date": "2026-12-08T05:00:00.000Z",
         "recorded_date": "2026-12-08T19:26:39.000Z"
+      },
+      {
+        "unique_id": "ED1DD0D2-9014-425D-A17B-A6D78277532B",
+        "product_id": "FR2628650874",
+        "cert_type": "20x",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "Initial Implementation",
+        "to_status": "FedRAMP In Process",
+        "transition_date": "2026-11-13T05:00:00.000Z",
+        "recorded_date": "2026-12-08T21:07:25.000Z"
       }
     ]
   }

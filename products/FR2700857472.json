@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.7",
-    "lastUpdated": "2026-11-04T00:00:00Z",
+    "version": "1.0.8",
+    "lastUpdated": "2026-12-08T00:00:00Z",
     "updateSource": "Paramify CR26 20x Class C program",
     "responsibleOfficial": {
       "name": "Mehmet Yigit Guney",
@@ -18,6 +18,7 @@
     "serviceAcronym": "CLEATUS",
     "serviceDescription": "CLEATUS is a cloud-based Software-as-a-Service (SaaS) platform that provides AI-powered government contracting business development and proposal support. Users discover and evaluate federal contracting opportunities, manage capture and pipeline activities, generate and refine proposal content, and automate recurring business development workflows. The system is hosted in AWS GovCloud (US), with us-gov-west-1 as the primary region and us-gov-east-1 as a warm standby, and it processes, stores, and transmits Controlled Unclassified Information (CUI) for organizations that support the Department of Defense. The system does not process classified information.",
     "certificationType": "20x",
+    "certificationClass": "C",
     "website": "https://www.cleat.ai",
     "logo": "https://www.cleat.ai/images/logo/logo-cleatus-small-500.png"
   },
@@ -26,7 +27,7 @@
       "SaaS"
     ],
     "deploymentModel": "Public Cloud",
-    "nextOngoingCertificationReportDate": "2026-11-25",
+    "nextOngoingCertificationReportDate": "2027-02-18",
     "trustCenter": {
       "repositoryType": [
         "Trust Center"
@@ -40,8 +41,8 @@
       "repositoryType": [
         "Secure Configuration Guidance"
       ],
-      "url": "https://trust.cleat.ai/secure-configuration-guide.md",
-      "repositoryDescription": "CLEATUS Secure Configuration Guide, also published as https://trust.cleat.ai/secure-configuration-guide.json.",
+      "url": "https://fedramp.trust.cleat.ai/secure-configuration-guide.md",
+      "repositoryDescription": "CLEATUS Secure Configuration Guide, also published as https://fedramp.trust.cleat.ai/secure-configuration-guide.json.",
       "authenticationRequired": false
     },
     "additionalRepositories": [
@@ -49,7 +50,7 @@
         "repositoryType": [
           "System Authorization Documentation"
         ],
-        "url": "https://trust.cleat.ai/certification-data-index.json",
+        "url": "https://fedramp.trust.cleat.ai/certification-data-index.json",
         "repositoryDescription": "Machine-readable index of every public CLEATUS FedRAMP certification data file, with the URL and format of each JSON and Markdown resource.",
         "authenticationRequired": false
       }
@@ -127,7 +128,7 @@
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
-        "useCase": "Identity provider for CLEATUS staff, with enforced multi-factor authentication, and staff email and documents."
+        "useCase": "Identity provider for CLEATUS staff, with enforced multi-factor authentication, and staff email and documents. Staff on the server-side staff allowlist sign in to the application through SAML with this identity provider."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2201340492",
@@ -144,6 +145,10 @@
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2525556241",
         "useCase": "Collects compliance evidence through a read-only cross-account audit role. FedRAMP 20x Low, below the Moderate baseline. Compensating measures: the role requires an external ID, carries only read-only audit permissions, sessions last at most one hour, and CloudTrail records every call. It holds no customer data."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2525556241XM",
+        "useCase": "Vanta Government Cloud, the governance, risk, and compliance platform that receives the same approved compliance evidence as Paramify from in-boundary collectors, through api.vanta-gov.com behind AWS Network Firewall. It also serves the CLEATUS trust center that replaces the Paramify trust center. It holds no customer data. FedRAMP 20x Class C (Moderate)."
       }
     ],
     "nonCertified": [
@@ -170,6 +175,12 @@
         "provider": "npm, Inc.",
         "useCase": "Supplies public JavaScript packages to the image build outside the boundary, pinned by a lockfile with integrity hashes. No data is sent to it.",
         "website": "https://www.npmjs.com"
+      },
+      {
+        "name": "SAM.gov Entity Management API",
+        "provider": "U.S. General Services Administration",
+        "useCase": "Looks up a company's public SAM.gov registration when a user selects Import from UEI. The request carries only the Unique Entity ID and the API key, and no CUI, customer document, or user identifier is sent. The Network Firewall allows only the host api.sam.gov.",
+        "website": "https://sam.gov"
       },
       {
         "name": "Stripe Payment Processing",
@@ -241,9 +252,9 @@
       "dateAvailable": "2026-08-17"
     }
   ],
-  "x-relevantPoliciesAndProcedures": "The 18 FedRAMP policies and 18 procedures in SSP Appendix C, version 1.1, approved with SSP 1.1 on 2026-09-29. The policy and procedure reference is published at https://trust.cleat.ai/policy-procedure-reference.json.",
+  "x-relevantPoliciesAndProcedures": "The 18 FedRAMP policies and 18 procedures in SSP Appendix C, version 1.1, approved with SSP 1.1 on 2026-09-29. The policy and procedure reference is published at https://fedramp.trust.cleat.ai/policy-procedure-reference.json.",
   "x-informationResources": "The authorization boundary spans two AWS GovCloud (US) regions in one account: us-gov-west-1 is the primary region and us-gov-east-1 is a warm standby with its own load balancer, application services, Aurora Global Database reader, and S3 and ECR replicas. Application services run on ECS Fargate and Lambda behind WAF-protected Application Load Balancers. Customer data is stored in Amazon Aurora PostgreSQL and Amazon S3. AI inference and document processing use Amazon Bedrock, SageMaker, and Textract inside the boundary. Two EC2 hosts run the security monitoring and code analysis tools. Better Auth, the customer identity provider, runs inside the boundary.",
-  "x-informationFlows": "The system is categorized Moderate under FIPS 199. Customer browsers connect over HTTPS to the WAF-protected public load balancer, which uses the TLS 1.3/1.2 FIPS policy and forwards to private application targets. Aurora and S3 protect stored customer data with customer-managed keys. Customer-directed workflow email sent through Amazon SES can carry customer content to entity members or to addresses that the customer sets. GitHub Actions publishes release images to Amazon ECR through an authorized role. A reviewed public-data workflow delivers non-CUI data one way into an ingest bucket. Vanta reads configuration through a read-only audit role. In-boundary collectors send approved compliance evidence to Paramify. Lambda forwarders send operational alert metadata to Slack through AWS Network Firewall.",
+  "x-informationFlows": "The system is categorized Moderate under FIPS 199. Customer browsers connect over HTTPS to the WAF-protected public load balancer, which uses the TLS 1.3/1.2 FIPS policy and forwards to private application targets. Aurora and S3 protect stored customer data with customer-managed keys. Customer-directed workflow email sent through Amazon SES can carry customer content to entity members or to addresses that the customer sets. GitHub Actions publishes release images to Amazon ECR through an authorized role. A reviewed public-data workflow delivers non-CUI data one way into an ingest bucket. When a user selects Import from UEI, the application sends the Unique Entity ID to the SAM.gov Entity Management API through AWS Network Firewall, which allows only that host. Vanta reads configuration through a read-only audit role. In-boundary collectors send approved compliance evidence to Paramify and to Vanta Government Cloud. Lambda forwarders send operational alert metadata to Slack through AWS Network Firewall.",
   "x-cryptographicModules": [
     {
       "module": "AWS-LC / s2n, FIPS mode",
@@ -271,10 +282,34 @@
       "use": "TLS from the Terraform-managed Lambda functions"
     }
   ],
-  "x-cryptographicModuleInventory": "https://trust.cleat.ai/cryptographic-modules.json",
-  "x-nextQuarterlyReviewDate": "2026-12-02",
-  "x-assessmentSummary": "A-LIGN (FedRAMP assessor ID 138665) performs the independent 20x Class C assessment. The assessment started on 2026-09-08. A-LIGN issued results on 2026-10-22 and updated results on 2026-10-30. The results of 2026-10-30 cover 203 rules: 200 TRUE, 3 PARTIAL, and 0 FALSE. The 3 PARTIAL rules were SCG-ENH-CMP, SCG-ENH-EXP, and SCN-TRF-TPR. On 2026-11-04, A-LIGN re-read these 3 rules and set them to PASS in the Paramify assessment. The updated result file is pending. A-LIGN's overall summary of the assessment (IVV-IAS-OSA) will be added here without modification when A-LIGN supplies it.",
+  "x-cryptographicModuleInventory": "https://fedramp.trust.cleat.ai/cryptographic-modules.json",
+  "x-nextQuarterlyReviewDate": "2027-03-04",
+  "x-assessmentSummary": "A-LIGN (FedRAMP assessor ID 138665) performed the independent 20x Class C assessment. Mathew Currie was the lead assessor. The assessment started on 2026-09-08. A-LIGN delivered its final 20x Class C assessment report on 2026-12-07, in PDF and JSON; the JSON is the official report, and A-LIGN reissued its attestation letter on 2026-12-08. The report gives 2026-11-24 as the assessment date and states that 203 of 203 rules are implemented, with 0 gaps, 0 true findings, and no areas of dispute. The report states that the 6-month persistent validation history is not yet complete; this is the initial certification case of SDR-CSX-KMT, described in the initial certification statement of this overview. The report cites pre-approval drafts that were collected during fieldwork; this overview lists the current approved versions.",
+  "x-securityDecisionRecord": {
+    "url": "https://trust.paramify.com/cleatus",
+    "publicationStatus": "restricted",
+    "description": "Security Decision Record (SDR-CSO-FRR), version 0.8 of 2026-12-08, valid against its FedRAMP 2026-06-24 schema. A restricted deliverable: agencies and FedRAMP get it through Request Access in the trust center."
+  },
+  "x-ongoingCertificationReport": {
+    "url": "https://trust.paramify.com/cleatus",
+    "publicationStatus": "restricted",
+    "description": "Ongoing Certification Report (CCM-OCR-AVL) for 2026-09-01 to 2026-11-18, released 2026-11-18, valid against its FedRAMP 2026-06-24 schema. A restricted deliverable: agencies and FedRAMP get it through Request Access in the trust center."
+  },
   "x-packageUpdates": [
+    {
+      "version": "1.0.8",
+      "date": "2026-12-08",
+      "changes": [
+        "Ongoing Certification Report (2026-11-18): CLEATUS released its first Ongoing Certification Report, for 2026-09-01 to 2026-11-18, to necessary parties through Request Access in the trust center. The next report date is 2027-02-18.",
+        "Assessment summary (2026-12-07): A-LIGN delivered its final 20x Class C assessment report (assessment date 2026-11-24, 203 of 203 rules implemented, 0 gaps; lead assessor Mathew Currie). The overview states the certification class (C), the initial certification case for the 6-month metrics history, and the current approved versions of the documents that the report cites as fieldwork drafts.",
+        "Certification data locations (2026-12-02): each public resource URL in the overview is on https://fedramp.trust.cleat.ai. The Security Decision Record and the Ongoing Certification Report are restricted deliverables in the trust center.",
+        "External connection (2026-11-30 to 2026-12-01): Import from UEI looks a company up at the SAM.gov Entity Management API. The request carries only the Unique Entity ID and the API key, the Network Firewall allows only api.sam.gov, and the SAM.gov keys are redacted from log output.",
+        "Sign-in (2026-11-24 to 2026-11-25): GovCloud no longer offers Google OAuth sign-in. An invited person can create an account from the invitation, only for the invited address and only while the invitation is pending. CLEATUS staff on the server-side staff allowlist sign in through SAML with the CLEATUS Google Workspace as the identity provider.",
+        "Browser protection (2026-11-20 to 2026-11-22): the application Content Security Policy is enforced and no longer allows inline styles. The Intercom Messenger runs in a sandboxed frame on its own origin, messenger.cloud.cleatgov.us, with its own policy.",
+        "Access control (2026-11-05 to 2026-11-17): Limited Members can change only the pursuits assigned to them. OAuth access tokens, refresh tokens, and authorization codes are stored as SHA-256 digests. A time-boxed match for older plaintext rows is removed on or after 2026-12-10. Customer files and vectors are in their own tables, out of reach of the public-data loader role, and per-user daily read ceilings apply to contract data.",
+        "Vulnerability remediation (2026-11-05 to 2026-12-02): Node.js 24.22.3 and 22.23.5, Poppler removed from the Writer sandbox, and package and image updates for the Amazon Inspector and dependency findings on the application, database bootstrap, evidence collector, Writer sandbox, and SonarQube images."
+      ]
+    },
     {
       "version": "1.0.7",
       "date": "2026-11-04",
@@ -300,6 +335,174 @@
       ]
     }
   ],
+  "x-assessmentReport": {
+    "title": "CLEATUS FedRAMP 20x Class C Final Assessment Report",
+    "fileName": "CLEATUS FedRAMP 20x Class C Final Assessment Report.pdf",
+    "generated": "2026-12-07T15:28:00-08:00",
+    "pages": 137,
+    "assessor": "A-LIGN (FedRAMP assessor ID 138665)",
+    "leadAssessor": "Mathew Currie",
+    "assessmentDate": "2026-11-24",
+    "result": "203 of 203 rules implemented, 0 gaps",
+    "deliveredOn": "2026-12-07",
+    "version": "V3.24 (CR26), PDF title \"A-LIGN FedRAMP 20x KSI Assessment Report v3.2 (CR26)\"",
+    "sha256": "482e03da269e0cbcd495304ee949246020e3fc3e78069aba3e9e90365d87a543",
+    "jsonSha256": "a16e962cf340bb9cc550e1ece0d65a50c47f904e80c5002205b6aee8d9498509",
+    "jsonFileName": "fedramp20x_C_CLEATUS_2026-12-07.json",
+    "attestationLetterSha256": "c87a4b9fc85b4fcb448bde5bba4050f35eee0acafcfa0c0aa99877671c5837a9",
+    "attestationLetter": "CLEATUS FedRAMP 20x Attestation Letter (1208).pdf, reissued 2026-12-08 (dated 2026-12-01)",
+    "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access."
+  },
+  "x-initialCertification": {
+    "rule": "SDR-CSX-KMT note and FRC-CSX-MOT",
+    "statement": "CLEATUS applies for initial FedRAMP 20x Class C certification. The service has not operated with KSI metrics for the full required period before this application, so this record supplies the persistent validation history where available. The mechanisms are in place: daily automated collection and validation have run since 2026-08-07 (earliest validation result 2026-08-06), and the metrics collection commitment is in effect since 2026-09-08. Each KSI entry carries its own history start, the 30-day summary, the summary since collection started, and all daily results to the snapshot date in its entry of the Security Decision Record. On the snapshot date (2026-12-02) the longest history is 117 days. CLEATUS agrees to meet the requirement: it keeps collecting and retaining the daily results, reaches 6 months of history for the earliest KSIs on 2027-02-06, and reports the accrued history, missing periods, and interruptions in each Ongoing Certification Report and each rebuild of this record.",
+    "assessorReport": "The A-LIGN final report of 2026-12-07 states on its cover \"Baseline: Class C, 2+ automated methods per KSI, 6-month validation history required\" and \"46 meet Class C bar\". The notes of 45 KSIs state: \"The required 6 months of persistent validation history has not been completed at this point in time but Cleatus has all of the controls in place and will achieve the persistent validation threshold in Q1 2027\". These statements describe this initial certification case. The same report gives 203 of 203 rules implemented with 0 gaps."
+  },
+  "x-assessorOverallSummary": {
+    "rule": "IVV-IAS-OSA",
+    "source": "fedramp20x_C_CLEATUS_2026-12-07.json, SHA-256 a16e962cf340bb9cc550e1ece0d65a50c47f904e80c5002205b6aee8d9498509. A-LIGN (Derrick Loper, 2026-12-08 07:44 PT): the report is final, and the JSON is the official report.",
+    "assessorMetadata": {
+      "tool": "FedRAMP 20x KSI Assessment & Readiness Tool",
+      "toolVersion": "v3.24 (CR26)",
+      "generated": "2026-12-07T23:29:02.004Z",
+      "baseline": "Class C (Moderate)",
+      "baselineCode": "C",
+      "assessorOrg": "A-LIGN",
+      "leadAssessor": "Mathew Currie",
+      "cspName": "CLEATUS, Inc.",
+      "csoName": "CLEATUS",
+      "assessmentDate": "2026-11-24"
+    },
+    "assessorSummary": {
+      "totalRules": 203,
+      "implemented": 203,
+      "trueFindings": 0,
+      "optionalNotMet": 0,
+      "notAssessed": 0,
+      "trueFindingIds": []
+    },
+    "statement": "A-LIGN's official report records 203 of 203 rules implemented, 0 true findings, 0 optional rules not met, and 0 rules not assessed. It records no failures and no areas of dispute.",
+    "attestationLetter": {
+      "fileName": "CLEATUS FedRAMP 20x Attestation Letter (1208).pdf",
+      "sha256": "c87a4b9fc85b4fcb448bde5bba4050f35eee0acafcfa0c0aa99877671c5837a9",
+      "reissued": "2026-12-08",
+      "dated": "2026-12-01",
+      "signedBy": "Derrick Loper, Managing Consultant, A-LIGN Federal Practice",
+      "text": "A-LIGN attests that a formal 20x Class C assessment was conducted between September 8, 2026 and November 24, 2026. CLEATUS, Inc. has completed a FedRAMP 20x Class C security control assessment for the CLEATUS information system."
+    }
+  },
+  "x-currentApprovedDocuments": {
+    "note": "The independent assessor report cites pre-approval drafts that were collected during fieldwork (dated 2026-09-06). The current approved versions are listed here.",
+    "documents": [
+      {
+        "document": "Secure Development Policy",
+        "version": "compliance platform version 6aa1bcb2a49978e78bb62048",
+        "approved": "2026-09-09",
+        "approvedBy": "Erik Sherman, CTO and InfoSec Admin (policy owner); signed 2026-12-01",
+        "file": "secure-development-policy.pdf",
+        "sha256": "0a9e7920ae84b3271224eb52f7312325d1cd4df9440b55f9e215f0f9779dcafa",
+        "replacesDraftsCited": [
+          "secure-development-policy-DRAFT-2026-09-06.md"
+        ],
+        "requirements": [
+          "KSI-CMT-RVP"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      },
+      {
+        "document": "System and Services Acquisition Policy, SSP Appendix C version 1.12",
+        "version": "1.12",
+        "approved": "2026-11-04",
+        "approvedBy": "Approved with SSP Appendix C version 1.12",
+        "file": "SA_POL_V1.12_20261104.pdf",
+        "sha256": "3901e1da69fcb656b353c20fa6fc1b44478b2017347abffee475e66030864312",
+        "replacesDraftsCited": [
+          "secure-development-policy-DRAFT-2026-09-06.md"
+        ],
+        "requirements": [
+          "KSI-CMT-RVP"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      },
+      {
+        "document": "Configuration Management Policy, SSP Appendix C version 1.12",
+        "version": "1.12",
+        "approved": "2026-11-04",
+        "approvedBy": "Approved with SSP Appendix C version 1.12",
+        "file": "CM_POL_V1.12_20261104.pdf",
+        "sha256": "5f74f66cfa644f3d1b4dccea8ad83b4d42b2761f3e441733f2a277fe90e3e6ff",
+        "replacesDraftsCited": [
+          "secure-development-policy-DRAFT-2026-09-06.md"
+        ],
+        "requirements": [
+          "KSI-CMT-RVP"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      },
+      {
+        "document": "Incident response tabletop exercise record T3-2026-01 (held 2026-09-25)",
+        "version": "final",
+        "approved": "2026-09-26",
+        "approvedBy": "Mehmet Yigit Guney, CEO, CISO and GRC Admin",
+        "file": "incident-response-tabletop-record-2026-09-25.pdf",
+        "sha256": "528b4bac2a87d18a6ab038cc496c641d640aa49cdc8275edcf3c916b26f8280f",
+        "replacesDraftsCited": [
+          "incident-response-tabletop-record-DRAFT-2026-09-06.md"
+        ],
+        "requirements": [
+          "KSI-INR-AAR",
+          "KSI-INR-RIR"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      },
+      {
+        "document": "System Description, version 1.0 (from SSP version 1.12)",
+        "version": "1.0",
+        "approved": "2026-12-01",
+        "approvedBy": "Erik Sherman, CTO, system owner",
+        "file": "system-description-govcloud.pdf",
+        "sha256": "adc754e86e674ba0c999b18fb9f2f63af288ced2600c0290e3b0f96ed636ad9f",
+        "replacesDraftsCited": [
+          "system-description-draft-2026-09-06.md"
+        ],
+        "requirements": [
+          "IVV-CSO-STE"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      },
+      {
+        "document": "Significant Change Notification Mechanisms, version 1.0",
+        "version": "1.0",
+        "approved": "2026-12-01",
+        "approvedBy": "Mehmet Yigit Guney, CEO, CISO and GRC Admin",
+        "file": "significant-change-notification-mechanisms.pdf",
+        "sha256": "b5a7fdf8f75b65661314a9e08c45606b51ef8ac7d38eab5085b2528298e9615d",
+        "replacesDraftsCited": [
+          "notification-mechanisms-draft.md"
+        ],
+        "requirements": [
+          "SCN-CSO-NOM",
+          "SCN-RTR-NNR"
+        ],
+        "location": "Restricted deliverable in the trust center (https://trust.paramify.com/cleatus), through Request Access. Provided to A-LIGN on 2026-12-01."
+      }
+    ]
+  },
+  "x-trustCenterAccessLogging": {
+    "rule": "CDS-TRC-ACL",
+    "systemOfRecord": "Paramify Trust Center, https://trust.paramify.com/cleatus (alias https://paramify.trust.cleat.ai), and the Vanta trust center, https://vanta.trust.cleat.ai, which replaces it",
+    "logged": "Per party: each access request and its decision, each grant and revocation, and each view or download of certification data, with its time. The Vanta trust center also logs page views.",
+    "notLogged": "Downloads of public deliverables and reads of https://fedramp.trust.cleat.ai are anonymous. They are not logged per party.",
+    "vendorRetention": "Neither Paramify nor Vanta publishes a retention period for trust center access history. The monthly summaries do not depend on it.",
+    "summaryRetention": "An automated monthly job builds the access summary on the 1st of each month from the Vanta trust center API and the Paramify audit log, stores it in the CLEATUS evidence store for at least 12 months, checks every week that each of the last 12 months has a complete summary, and raises an alarm when one is missing. The six-month storage does not depend on either platform's retention period. The Paramify trust center has no API for viewer access, so its viewer history comes from a monthly export until that trust center is retired.",
+    "summariesOnFile": [
+      "2026-10 (rebuilt by the job on 2026-12-08: 225 events, 3 parties, 3 approved access requests)",
+      "2026-11 (0 viewer events; 1 trust center publish)"
+    ],
+    "perPartyExport": "Each monthly summary lists every party with its organization, the pages and resources it viewed or downloaded, its access requests, and the first and last time. On request from a party, or from FedRAMP, the GRC Admin sends the rows for that party's organization.",
+    "agencyAccessToDate": "As of 2026-12-08: no federal agency has requested or been granted access to the 20x trust center.",
+    "assessorNote": "A-LIGN passed CDS-TRC-ACL with the understanding that logging is in place and that no agency has requested access yet (Derrick Loper, 2026-12-07)."
+  },
   "ZD_frid_retro": "FR2700857472",
   "id_matches_expected": true
 }

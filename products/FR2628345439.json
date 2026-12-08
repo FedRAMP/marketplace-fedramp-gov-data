@@ -1,41 +1,79 @@
 {
   "serviceIdentification": {
     "fedRampPackageId": "FR2628345439",
-    "providerName": "Stell Engineering",
-    "serviceName": "Stell Requirements Management System",
-    "serviceAcronym": "Stell Requirements Management System",
-    "serviceDescription": "The Stell Requirements Management Software (SRMS) is delivered as a fully managed FedRAMP Moderate Equivalent software-as-a-service (“SaaS”) offering to help federal contractors meet the requirements for protecting Controlled Unclassified Information (CUI). The SRMS is a  multi-tenant Public cloud available and purpose built for commercial aerospace and defense industrial base (government and DoW contractors) partners who handle data subject to government regulations and requirements for the protection of CUI.",
+    "ueiNumber": "J6T4RJG18UL4",
+    "providerName": "Stell Engineering, Inc.",
+    "serviceName": "Stell Requirements Management Software – Government Cloud",
+    "serviceAcronym": "SRMS-GC",
+    "serviceDescription": "The Stell Requirements Management Software – Government Cloud (SRMS-GC) is delivered as a fully managed FedRAMP Class D software-as-a-service (“SaaS”) offering to help government agencies and DoW mission owners meet the requirements for protecting highly sensitive Controlled Unclassified Information (CUI). The SRMS-GC is a single-tenant Government cloud available and purpose built for government agency and DoW mission owners who handle data subject to government regulations and requirements for the protection of highly sensitive CUI.",
     "certificationType": "Rev5",
+    "certificationClass": "D",
     "website": "https://stell-engineering.com/",
-    "logo": "https://www.fedramp.gov/placeholder-128x128px.svg",
-    "ueiNumber": "J6T4RJG18UL4"
+    "logo": "https://stellengineering.github.io/fedramp-certification-package/stell-logo.svg"
   },
   "serviceProperties": {
     "serviceType": [
       "SaaS"
     ],
-    "deploymentModel": "Public Cloud",
+    "deploymentModel": "Government-Only Cloud",
     "businessCategory": [
       "Artificial Intelligence (AI)",
       "Collaboration",
-      "Cybersecurity & Risk Management",
+      "Content Management System (CMS)",
       "Data Management",
-      "Governance, Risk, and Compliance (GRC)"
-    ]
+      "Development Tools",
+      "Governance, Risk, and Compliance (GRC)",
+      "Operations Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://security.stell-engineering.com/",
+      "repositoryDescription": "Stell Engineering Trust Center for SRMS-GC FedRAMP Certification Data.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Federal agencies request access through the Trust Center. The SRMS-GC Rev5 FedRAMP package is provided to authorized agency reviewers upon approval. Questions: security@stell-engineering.com."
+    }
   },
   "contactInformation": [
     {
       "contactType": "Security",
+      "contactName": "Stell Engineering Security Team",
       "contactEmail": "security@stell-engineering.com"
     },
     {
       "contactType": "Sales",
+      "contactName": "Stell Engineering Sales",
       "contactEmail": "hello@stell-engineering.com"
     }
   ],
   "assessor": {
     "name": "ControlCase",
     "assessorID": "200562"
+  },
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "name": "AWS GovCloud",
+        "useCase": "Hosts the SRMS-GC production environment and federal customer data."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "name": "Google Workspace",
+        "useCase": "Provides identity and access management services for privileged infrastructure users."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2116544598A",
+        "name": "Keeper ICAM & Identity Security Platform for Government",
+        "useCase": "Stores privileged infrastructure user credentials."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "name": "GitHub Enterprise Cloud",
+        "useCase": "Source code and CI/CD pipeline for SRMS-GC application and infrastructure code. No federal customer data is stored or accessed."
+      }
+    ]
   },
   "ZD_frid_retro": "FR2628345439",
   "id_matches_expected": true
