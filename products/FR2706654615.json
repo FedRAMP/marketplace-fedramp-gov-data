@@ -1,0 +1,73 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "ZuluCare LLC - ZuluFED Cloud Platform (ZFCP)",
+    "ueiNumber": "UK95DNKD2NV5",
+    "providerName": "ZuluCare LLC",
+    "serviceName": "ZuluFED Cloud Platform",
+    "serviceAcronym": "ZFCP",
+    "serviceDescription": "ZuluCare LLC provides healthcare imaging, telehealth, voice communications, AI applications, and compliance management services for U.S. federal agency customers.\n\nZFCP is preparing for a FedRAMP Rev5 High assessment with Prescient Security, LLC. **ZFCP is not yet FedRAMP certified.** No FedRAMP ID has been assigned yet. Current assessment preparation focuses on ZuluCare UHCP/PACS and ZuluCall. ZuluBrain (AI assistance for clinical teams) is being rolled out. Inclusion of ZuluBrain and the ZFCP Compliance Automate Platform (compliance management: security controls, compliance evidence, remediation tracking and assessment preparation) in the current assessment is under review.\n\nIntended use: direct use by federal agency customers, which will each issue an agency Authorization to Operate.\n\nZFCP provides the underlying infrastructure and platform capabilities supporting these applications.\n\nDoD Impact Level 5 remains a separate objective. ZFCP does not currently hold a DoD Provisional Authorization.",
+    "certificationType": "Rev5",
+    "certificationClass": "D",
+    "website": "https://zulufed.com/",
+    "logo": "https://zulufed.com/logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "businessCategory": [
+      "Health & Wellness",
+      "Communication",
+      "Artificial Intelligence (AI)",
+      "Governance, Risk, and Compliance (GRC)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://zulufed.com/#trust-center",
+      "repositoryDescription": "Assessment documentation for ZFCP. May include the System Security Plan and supporting appendices, customer responsibility information, the Plan of Action and Milestones, and assessment plans and reports as available.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Authorized agency representatives, independent assessors, and other approved reviewers may request access. Email sales@zulufed.com with your organization, role, requested documents, and purpose. ZuluCare will verify identity, authorization, and the appropriate document scope before granting access."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://zulufed.com/#guidance",
+      "repositoryDescription": "Customer administrator guides for ZuluCare UHCP/PACS and ZuluCall are undergoing technical review. They address administrator access, authentication, account recovery and removal, security settings, approved integrations, audit review, and service termination. Approved guides will be linked from this page when released.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "Contact noc@zulufed.com for current availability."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Sales",
+      "contactName": "Sales and documentation",
+      "contactEmail": "sales@zulufed.com"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Security",
+      "contactEmail": "noc@zulufed.com"
+    }
+  ],
+  "assessor": {
+    "name": "Prescient Security, LLC",
+    "assessorID": "202040"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "ZuluCare UHCP/PACS",
+      "serviceDescription": "Medical imaging, radiology reporting, image exchange, and telehealth services. Security category: High (assessment preparation in progress; not yet certified)."
+    },
+    {
+      "serviceName": "ZuluCall",
+      "serviceDescription": "Voice communications, call routing, voicemail, and related telephony services. Security category: High (assessment preparation in progress; not yet certified)."
+    }
+  ],
+  "ZD_frid_retro": "FR2706654615",
+  "id_matches_expected": false
+}

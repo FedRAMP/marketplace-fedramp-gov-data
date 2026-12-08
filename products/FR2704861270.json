@@ -1,19 +1,19 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "lastUpdate": {
-    "version": "1.4",
-    "lastUpdateDate": "2026-11-18",
-    "updateSource": "BuildOps Security team. FedRAMP 20x Class A Certification Package Overview, prepared from the BuildOps SOC 2 Type II report (Security criteria; period 2026-03-31 to 2026-06-30; Cyber Crest CPA Services, LLC; report dated 2026-08-31), the BuildOps Trust Center subprocessor list, BuildOps' approved policy set, and answers from BuildOps DevOps (2026-11-18). The system boundary matches the SOC 2 Type II system boundary. Version 1.4 (2026-11-18): public FedRAMP information and this Certification Package Overview hosted in BuildOps' public GitHub repository (https://github.com/BuildOps-Internal/fedramp-marketplace); AWS US East/West listed as a FedRAMP Certified third-party information resource (AGENCYAMAZONEW). Version 1.3 (2026-11-18): next Ongoing Certification Report 2027-03-12 for a target submission of 2026-12-15. Version 1.2 (2026-11-18): FedRAMP contact changed to the FedRAMP Security Inbox (fedramp@buildops.com); 20 services named as on the BuildOps status page; 46 information resources (adds Amazon Cognito, Apryse and CKEditor); AI features opt-in only for federal agency tenants; all customer data stored in the United States; next SOC 2 Type II examination period and signed engagement letter; bridge letter signed by the Director of IT and Information Security; Analytics business category added; public FedRAMP section in the Trust Center; FedRAMP Marketplace listing request filed 2026-11-18 (FedRAMP ticket #70511). Companion document: BuildOps 20x Class A Security Decision Record, version 1.40."
+    "version": "1.6",
+    "lastUpdateDate": "2026-11-30",
+    "updateSource": "BuildOps Security team. FedRAMP 20x Class A Certification Package Overview, prepared from the BuildOps SOC 2 Type II report (Security criteria; period 2026-03-31 to 2026-06-30; Cyber Crest CPA Services, LLC; report dated 2026-08-31), the BuildOps Trust Center subprocessor list, BuildOps' approved policy set, and answers from BuildOps DevOps (2026-11-18). The system boundary matches the SOC 2 Type II system boundary. Version 1.6 (2026-11-30): next Ongoing Certification Report 2027-02-26 for submission on 2026-12-01. Version 1.5 (2026-11-30): FedRAMP ID FR2704861270 recorded (FedRAMP Marketplace listing published at Initial Implementation, 2026-11-30); UEI N9JQYHNTTDA5 (SAM.gov) and the federal sales contact (federal@buildops.com) recorded (2026-11-19). Version 1.4 (2026-11-18): public FedRAMP information and this Certification Package Overview hosted in BuildOps' public GitHub repository (https://github.com/BuildOps-Internal/fedramp-marketplace); AWS US East/West listed as a FedRAMP Certified third-party information resource (AGENCYAMAZONEW). Version 1.3 (2026-11-18): next Ongoing Certification Report 2027-03-12 for a target submission of 2026-12-15. Version 1.2 (2026-11-18): FedRAMP contact changed to the FedRAMP Security Inbox (fedramp@buildops.com); 20 services named as on the BuildOps status page; 46 information resources (adds Amazon Cognito, Apryse and CKEditor); AI features opt-in only for federal agency tenants; all customer data stored in the United States; next SOC 2 Type II examination period and signed engagement letter; bridge letter signed by the Director of IT and Information Security; Analytics business category added; public FedRAMP section in the Trust Center; FedRAMP Marketplace listing request filed 2026-11-18 (FedRAMP ticket #70511). Companion document: BuildOps 20x Class A Security Decision Record, version 1.44."
   },
   "serviceIdentification": {
-    "fedRampPackageId": "BuildOps, Inc. - BuildOps",
+    "fedRampPackageId": "FR2704861270",
     "ueiNumber": "N9JQYHNTTDA5",
     "providerName": "BuildOps, Inc.",
     "serviceName": "BuildOps Management Platform",
     "serviceAcronym": "BuildOps",
     "serviceDescription": "BuildOps is a multi-tenant, cloud-based software platform for commercial contractors and subcontractors in the mechanical, electrical, plumbing (MEP), and fire and life safety (FLS) industries. It provides one system for managing service and project work end to end: customer relationship management, quoting, dispatching and scheduling, field service and time tracking through web and mobile applications, service agreements, job costing, invoicing, payments, fleet management, and reporting.\n\nThe platform is hosted on Amazon Web Services (AWS) in the US East (N. Virginia, us-east-1) region across multiple Availability Zones, with US East (Ohio, us-east-2) held as a cold-standby recovery region. All customer data is stored in the United States. AI features are off by default for federal agency tenants and are enabled only if the agency opts in. BuildOps operates the platform under an information security program independently examined in a SOC 2 Type II report against the AICPA Trust Services Criteria for Security.",
     "certificationType": "20x",
-    "certificationClass": "Class A",
+    "certificationClass": "A",
     "website": "https://buildops.com/",
     "logo": "https://cdn.prod.website-files.com/69ca5a8696b428c0fbc088cf/69ea531f364dbd06ba5554b1_buildops_logo.webp"
   },
@@ -97,7 +97,7 @@
         "repositoryDescription": "BuildOps privacy policy."
       }
     ],
-    "nextOngoingCertificationReportDate": "2027-03-12"
+    "nextOngoingCertificationReportDate": "2027-02-26"
   },
   "contactInformation": [
     {
@@ -585,5 +585,5 @@
     ]
   },
   "ZD_frid_retro": "FR2704861270",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

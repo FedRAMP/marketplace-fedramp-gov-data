@@ -2,9 +2,9 @@
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "providerName": "Anysphere, Inc.",
-    "serviceName": "Cursor Commercial Platform",
-    "serviceAcronym": "CURSOR",
-    "serviceDescription": "Cursor Commercial Platform is an AI-powered software development platform that helps developers and organizations understand, generate, review, and maintain software. The offering includes the Cursor editor, AI-assisted development workflows, and related cloud services. Anysphere, Inc. is pursuing FedRAMP 20x Class C certification for Cursor Commercial Platform, and A-LIGN confirmed on October 22, 2026 that its assessment work was complete. Cursor became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace. Class C certification is in progress and has not been granted. Origin, Cursor's Git hosting product, is not part of this offering and is not offered to FedRAMP customers; service capabilities that operate on Origin repositories are outside the assessed scope.",
+    "serviceName": "Grok Build (formerly Cursor Commercial Platform)",
+    "serviceAcronym": "GROK20X",
+    "serviceDescription": "Grok Build (formerly Cursor Commercial Platform) and Grok Bot make up Anysphere, Inc. / SpaceXSI's AI-powered software development platform that helps developers and organizations understand, generate, review, and maintain software. The offering includes the Grok Build desktop app and TUI (formerly the Cursor editor), AI-assisted development workflows, Grok Bot, and related cloud services. Anysphere, Inc. is pursuing FedRAMP 20x Class C certification for Grok Build (formerly Cursor Commercial Platform), and A-LIGN confirmed on October 22, 2026 that its assessment work was complete. The offering became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace (originally listed as Cursor Commercial Platform). Class C certification is in progress and has not been granted. Origin, SpaceXSI's Git hosting product, is not part of this offering and is not offered to FedRAMP customers; service capabilities that operate on Origin repositories are outside the assessed scope.",
     "certificationType": "20x",
     "fedRampPackageId": "FR2631054484",
     "ueiNumber": "YK4LNCE1L847",
@@ -24,17 +24,17 @@
       "repositoryType": [
         "Trust Center"
       ],
-      "url": "https://trust.paramify.com/spacexsi/cursor",
-      "repositoryDescription": "The Cursor Commercial Platform FedRAMP Trust Center provides public program information and access to controlled security and compliance materials.",
+      "url": "https://trust.paramify.com/spacexsi/grok-20x",
+      "repositoryDescription": "The Grok 20x FedRAMP Trust Center (Grok Build, formerly Cursor Commercial Platform) provides public program information and access to controlled security and compliance materials.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Public program information is viewable without an account. To request controlled materials, select Request Access on the Cursor Commercial Platform FedRAMP Trust Center and identify your agency or organization. Existing authorized reviewers may use their approved Cursor Commercial Platform assessment workspace. For assistance, email fedramp@cursor.com from an official account. Public offering metadata is available as JSON at https://cursor.com/fedramp/certification-package-overview.json."
+      "accessRequestInstructions": "Public program information is viewable without an account. To request controlled materials, select Request Access on the Grok 20x FedRAMP Trust Center and identify your agency or organization. Existing authorized reviewers may use their approved Grok Build (formerly Cursor Commercial Platform) assessment workspace. For assistance, email fedramp@cursor.com from an official account. Public offering metadata is available as JSON at https://cursor.com/fedramp/certification-package-overview.json."
     },
     "secureConfigurationGuidance": {
       "repositoryType": [
         "Secure Configuration Guidance"
       ],
       "url": "https://cursor.com/docs/enterprise/security-hardening",
-      "repositoryDescription": "Public guidance for configuring identity, privacy, agent controls, network access, extensions, and monitoring for a secure Cursor deployment.",
+      "repositoryDescription": "Public guidance for configuring identity, privacy, agent controls, network access, extensions, and monitoring for a secure Grok Build (formerly Cursor Commercial) deployment.",
       "authenticationRequired": false
     },
     "securityCategoryNote": "The adopting federal agency determines the applicable FIPS 199 security category for its intended use of each service. This package does not assert a provider-wide Low, Moderate, or High impact level.",
@@ -45,24 +45,24 @@
           "Certification Package",
           "Assessment Reports"
         ],
-        "url": "https://trust.paramify.com/spacexsi/cursor",
-        "repositoryDescription": "The full controlled Certification Package Overview, including the assessor’s Overall Summary of Assessment, and supporting assessment materials are available through Cursor Commercial Platform’s authorized assessment workspace.",
+        "url": "https://trust.paramify.com/spacexsi/grok-20x",
+        "repositoryDescription": "The full controlled Certification Package Overview, including the assessor’s Overall Summary of Assessment, and supporting assessment materials are available through Grok Build (formerly Cursor Commercial Platform)’s authorized assessment workspace.",
         "authenticationRequired": true,
-        "accessRequestInstructions": "Existing authorized FedRAMP reviewers may use their approved Cursor Commercial Platform assessment workspace and its Certification Package evidence. To request or confirm access, use Request Access on the Cursor Commercial Platform FedRAMP Trust Center or contact fedramp@cursor.com from an official account."
+        "accessRequestInstructions": "Existing authorized FedRAMP reviewers may use their approved Grok Build (formerly Cursor Commercial Platform) assessment workspace and its Certification Package evidence. To request or confirm access, use Request Access on the Grok 20x FedRAMP Trust Center or contact fedramp@cursor.com from an official account."
       }
     ]
   },
   "certifiedServices": [
     {
-      "serviceName": "Cursor IDE",
-      "serviceDescription": "Cursor IDE is a desktop code editor with AI-assisted code generation, review, navigation, and agent workflows built into the development environment.",
+      "serviceName": "Grok Build Desktop (formerly Cursor IDE)",
+      "serviceDescription": "Grok Build Desktop (formerly Cursor IDE) is a desktop code editor with AI-assisted code generation, review, navigation, and agent workflows built into the development environment.",
       "dateAvailable": "2023-03-14",
       "serviceUrl": "https://cursor.com/download",
       "securityCategory": "Agency Determined",
       "includedInMinimumAssessmentScope": true,
       "supportingCapabilities": [
         "Agents Window",
-        "Cursor Tab",
+        "Tab autocomplete (formerly Cursor Tab)",
         "Agent chat and inline edits",
         "Code editing and navigation",
         "Integrated terminal and source control",
@@ -72,8 +72,8 @@
       ]
     },
     {
-      "serviceName": "Cursor Agent CLI",
-      "serviceDescription": "Cursor Agent CLI provides an interactive and headless coding agent in the terminal for writing, reviewing, and modifying code.",
+      "serviceName": "Grok Build TUI / CLI (formerly Cursor Agent CLI)",
+      "serviceDescription": "Grok Build TUI / CLI (formerly Cursor Agent CLI) provides an interactive and headless coding agent in the terminal for writing, reviewing, and modifying code.",
       "dateAvailable": "2025-08-07",
       "serviceUrl": "https://cursor.com/docs/cli/overview",
       "securityCategory": "Agency Determined",
@@ -88,23 +88,23 @@
       ]
     },
     {
-      "serviceName": "Cursor Cloud Agents",
-      "serviceDescription": "Cursor Cloud Agents execute software development tasks in isolated cloud development environments and support parallel, long-running, scheduled, and event-driven workflows.",
+      "serviceName": "Grok Build Cloud Agents (formerly Cursor Cloud Agents)",
+      "serviceDescription": "Grok Build Cloud Agents (formerly Cursor Cloud Agents) execute software development tasks in isolated cloud development environments and support parallel, long-running, scheduled, and event-driven workflows.",
       "dateAvailable": "2025-06-04",
       "serviceUrl": "https://cursor.com/docs/cloud-agent",
       "securityCategory": "Agency Determined",
       "includedInMinimumAssessmentScope": true,
       "supportingCapabilities": [
         "Web and mobile clients",
-        "Cursor Automations",
+        "Grok Build Automations (formerly Cursor Automations)",
         "Self-Hosted Cloud Agents",
         "Cloud Agents API and webhooks",
-        "Cursor-managed agent runtimes"
+        "Provider-managed agent runtimes"
       ]
     },
     {
-      "serviceName": "Cursor SDK",
-      "serviceDescription": "Cursor SDK provides programmatic access to the Cursor agent runtime for launching, steering, and composing agents in local and cloud environments.",
+      "serviceName": "Grok Build SDK (formerly Cursor SDK)",
+      "serviceDescription": "Grok Build SDK (formerly Cursor SDK) provides programmatic access to the Grok Build agent runtime for launching, steering, and composing agents in local and cloud environments.",
       "dateAvailable": "2026-04-29",
       "serviceUrl": "https://cursor.com/docs/sdk/typescript",
       "securityCategory": "Agency Determined",
@@ -131,12 +131,12 @@
         "Connected tools and MCP integrations",
         "Persistent agents and routines",
         "Team administration and controls",
-        "Cursor Cloud Agent handoffs"
+        "Grok Build Cloud Agent handoffs"
       ]
     },
     {
       "serviceName": "Bugbot",
-      "serviceDescription": "Bugbot reviews source code changes in supported source control systems, reports potential defects, and can propose fixes through Cursor agent workflows.",
+      "serviceDescription": "Bugbot reviews source code changes in supported source control systems, reports potential defects, and can propose fixes through Grok Build (formerly Cursor) agent workflows.",
       "dateAvailable": "2025-06-04",
       "serviceUrl": "https://cursor.com/docs/bugbot",
       "securityCategory": "Agency Determined",
@@ -149,7 +149,7 @@
     },
     {
       "serviceName": "Security Agents",
-      "serviceDescription": "Security Agents review pull requests and scan codebases for security bugs, risky patterns, and vulnerabilities using Cursor-managed agents that run on Cloud Agents.",
+      "serviceDescription": "Security Agents review pull requests and scan codebases for security bugs, risky patterns, and vulnerabilities using provider-managed agents that run on Cloud Agents.",
       "dateAvailable": "2026-04-30",
       "serviceUrl": "https://cursor.com/docs/security-agents",
       "securityCategory": "Agency Determined",
@@ -198,9 +198,9 @@
   ],
   "documentationOverview": {
     "status": "Ongoing Certification",
-    "version": "2026-11-25",
-    "lastUpdated": "2026-11-26T02:01:00Z",
-    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Cursor Commercial Platform, FedRAMP ID FR2631054484. This revision aligns the offering name, related repository descriptions and Class C status. The December 15, 2026 Quarterly Review target is retained from the existing provider schedule. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN's Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
+    "version": "2026-12-07",
+    "lastUpdated": "2026-12-07T17:00:00Z",
+    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. This revision updates the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor). The December 15, 2026 Quarterly Review target is retained from the existing provider schedule. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN's Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
     "responsibleOfficial": {
       "name": "Ethan Troy",
       "title": "Senior Security Engineer",
@@ -220,20 +220,20 @@
         "access": "Public"
       },
       {
-        "name": "Cursor Security Overview",
+        "name": "Grok Build (formerly Cursor) Security Overview",
         "url": "https://cursor.com/security",
         "format": "HTML",
         "access": "Public"
       },
       {
-        "name": "Cursor Commercial Platform FedRAMP Trust Center",
-        "url": "https://trust.paramify.com/spacexsi/cursor",
+        "name": "Grok 20x FedRAMP Trust Center (Grok Build, formerly Cursor Commercial Platform)",
+        "url": "https://trust.paramify.com/spacexsi/grok-20x",
         "format": "Trust Center",
         "access": "Public compliance program; controlled deliverables are available to agencies and other necessary parties after a one-time access approval requested on the FedRAMP Trust Center"
       },
       {
         "name": "SOC 2 Type II Report (Schellman; Security, Availability, and Confidentiality; August 15, 2025 to August 15, 2026)",
-        "url": "https://trust.paramify.com/spacexsi/cursor",
+        "url": "https://trust.paramify.com/spacexsi/grok-20x",
         "format": "PDF",
         "access": "Published as a controlled deliverable on the FedRAMP Trust Center, available to agencies and other necessary parties after a one-time access approval. SOC 2 is an independent attestation and is not a FedRAMP certification."
       }
@@ -256,9 +256,9 @@
     "assessorID": "138665"
   },
   "classCProgress": {
-    "lastUpdated": "2026-11-25",
-    "certificationStatus": "Cursor became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace. Class C certification is in progress and has not been granted.",
-    "goal": "Obtain FedRAMP 20x Class C certification for Cursor Commercial Platform and maintain ongoing certification reporting and quarterly reviews.",
+    "lastUpdated": "2026-12-07",
+    "certificationStatus": "Grok Build (formerly Cursor Commercial Platform) became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace. Class C certification is in progress and has not been granted.",
+    "goal": "Obtain FedRAMP 20x Class C certification for Grok Build (formerly Cursor Commercial Platform) and Grok Bot and maintain ongoing certification reporting and quarterly reviews.",
     "updateCadence": "Updated at least quarterly and after each Quarterly Review.",
     "milestones": [
       {

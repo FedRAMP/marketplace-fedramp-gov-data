@@ -261,6 +261,10 @@
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
+        "useCase": "The Google Services offering consists of two primary layers: Google Cloud Platform (GCP) and Google Common Infrastructure (GCI). The Google Cloud Platform is made up of customer facing services. The services within the Google Cloud Platform sit on top of Google Common Infrastructure, which is infrastructure private to Google that is responsible for the implementation of common controls for all Google service offerings. These two pieces work together to provide the Google Services offering.\n\nGCP is an extensive suite of products from Google-controlled development environments to customer-managed environments (e.g. Google Compute Engine) offering flexibility via fully customizable virtual machines and utilization of other services like: fully-managed databases and data analytics tools, networking services including virtual load balancing and virtual private cloud solutions, access management tools, Cloud project management tools, machine learning capabilities, and developer tools.\n\nAssured Workloads is a GCP feature which turns on specific project configurations per the target compliance regime for customers. Products discretely integrate with Assured Workloads and enforce the organization policies themselves.\n\n** The entire authorized security boundary of Google Services is documented, assessed, and managed against the FedRAMP High baseline of security and privacy controls. Services that are denoted with an asterisk (*) do not meet the SA-9(5) requirement. Please review the JAB P-ATO letter for more information."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
         "useCase": "Leveraged as a FedRAMP Rev 5 Class D (High) IaaS/PaaS provider hosting Kubernetes clusters, global backbone routing, storage, and analytics for inline SASE, CDSS, and cloud management."
       },
       {
@@ -275,8 +279,8 @@
       "title": "Palo Alto Networks GRCP Team",
       "email": "FedRAMP@paloaltonetworks.com"
     },
-    "version": 32,
-    "lastUpdated": "2026-11-25T19:14:51.577665+00:00",
+    "version": 33,
+    "lastUpdated": "2026-12-07T18:58:21.372769+00:00",
     "sourceOfUpdate": "csp:cpo"
   },
   "assessmentSummary": {

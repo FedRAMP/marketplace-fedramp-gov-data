@@ -1,0 +1,150 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "TBD (assigned by FedRAMP upon Marketplace listing)",
+    "ueiNumber": "LPB8WEU62311",
+    "providerName": "Sprinto, Inc",
+    "serviceName": "Sprinto",
+    "serviceAcronym": "SPR",
+    "serviceDescription": "Sprinto is the world's first Autonomous Trust Platform. It continuously monitors compliance posture, detects change across security controls, determines what is at risk, and acts, across compliance automation, vendor risk management, AI governance, and more, so the organization stays trustworthy without operational overhead. Sprinto provides automated evidence collection, real-time control monitoring, and audit-ready reporting for frameworks including SOC 2, ISO 27001, ISO 42001, GDPR, HIPAA, PCI DSS, and HITRUST. The platform integrates with cloud infrastructure providers, identity systems, and developer toolchains to deliver continuous compliance assurance.",
+    "certificationType": "20x",
+    "website": "https://sprinto.com",
+    "logo": "https://sprinto.com/wp-content/uploads/2026/07/Sprinto-mulberry-logo-1.webp"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Governance, Risk, and Compliance (GRC)",
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.sprinto.com",
+      "repositoryDescription": "FedRAMP certification data, policy documents, and compliance status",
+      "authenticationRequired": false
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://sprinto.com/security/secure-configuration-guide/",
+      "repositoryDescription": "Hardening guidance for Sprinto tenants operating in FedRAMP-controlled environments: admin account configuration, privileged role settings, integrations, API keys, and continuous monitoring.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Assessment Reports",
+          "Certification Package"
+        ],
+        "url": "https://trust.sprinto.com/fedramp/documents",
+        "repositoryDescription": "SSP, Certification Package Overview (CPO), Minimum Assessment Scope (MAS), and IV&V assessment reports",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email fedramp-security@sprinto.com with agency name, POC name, and intended use. Access granted within 5 business days per CDS-UTC-AAD."
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Sprinto FedRAMP Security Team",
+      "contactEmail": "fedramp-security@sprinto.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Sprinto Sales",
+      "contactEmail": "sales@sprinto.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Sprinto Compliance Automation",
+      "serviceDescription": "Automated compliance monitoring, evidence collection, and audit management across 200+ frameworks. Integrates with cloud providers, identity systems, and developer toolchains."
+    },
+    {
+      "serviceName": "Sprinto Vendor Risk Management",
+      "serviceDescription": "Continuous vendor risk assessment, security questionnaire automation, and third-party risk monitoring."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "Amazon Web Services (AWS) — AGENCYAMAZONEW",
+        "useCase": "Hosting, networking, compute, data storage, key management (KMS), logging, security, and backup infrastructure for the platform."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "Google Workspace — F1206081364",
+        "useCase": "Workforce identity, email, and collaboration services."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "OpenAI — FR2533155773",
+        "useCase": "Large language model API powering select AI-assisted platform features."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "Anthropic — FR2633053633",
+        "useCase": "Powers the Sprinto AI assistant and AI agents."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "Slack — FR1823447014",
+        "useCase": "Internal operational collaboration and notifications."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "MongoDB Atlas",
+        "provider": "MongoDB, Inc.",
+        "website": "https://mongodb.com/atlas",
+        "useCase": "Managed database service for application data."
+      },
+      {
+        "name": "Datadog",
+        "provider": "Datadog, Inc.",
+        "website": "https://datadoghq.com",
+        "useCase": "Infrastructure and application monitoring, logging, and alerting."
+      },
+      {
+        "name": "Sentry",
+        "provider": "Functional Software, Inc.",
+        "website": "https://sentry.io",
+        "useCase": "Application error tracking and reliability telemetry."
+      },
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "website": "https://github.com",
+        "useCase": "Source control, CI/CD pipelines, and build and deployment automation."
+      },
+      {
+        "name": "Freshdesk",
+        "provider": "Freshworks Inc.",
+        "website": "https://freshworks.com",
+        "useCase": "Customer support ticketing and case management."
+      },
+      {
+        "name": "Merge",
+        "provider": "Merge Technologies Inc.",
+        "website": "https://merge.dev",
+        "useCase": "Unified integration layer for customer-authorized third-party connectors."
+      },
+      {
+        "name": "Truto",
+        "provider": "Truto Inc.",
+        "website": "https://truto.one",
+        "useCase": "Unified integration layer for customer-authorized third-party connectors."
+      },
+      {
+        "name": "ConvertAPI",
+        "provider": "Deatech Solutions OÜ",
+        "website": "https://convertapi.com",
+        "useCase": "Document format conversion for customer-uploaded files."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706654534",
+  "id_matches_expected": false
+}

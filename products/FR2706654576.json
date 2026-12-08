@@ -1,0 +1,192 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2619535814",
+    "ueiNumber": "F9ATAXUMJJ36",
+    "providerName": "ClassLink, Inc.",
+    "serviceName": "ClassLink LaunchPad",
+    "serviceAcronym": "LaunchPad",
+    "serviceDescription": "ClassLink LaunchPad is a single sign-on solution built for education. It provides single sign-on and application access for students and staff, and handles identity, authentication, and application-access data, like usernames, names, IDs, and roles.",
+    "certificationType": "20x",
+    "website": "https://www.classlink.com/products/launchpad",
+    "logo": "https://storage.googleapis.com/ignyte-customer-logos/customers/014690e6-7dcf-457a-a83c-f2c976cd332c/logo/c74a47d4-6a53-46e9-8822-2489f4a20a91.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Education & Training"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://app.shiptrust.io/trust/classlink",
+      "repositoryDescription": "ClassLink's FedRAMP trust center, where agencies access the ClassLink LaunchPad certification package and reports.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Open the link and select Request access, then enter your work email, agency, and why you need access. ClassLink reviews each request within 5 business days. Approved readers sign in with their work email, an emailed code, and an authenticator app."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://help.classlink.com",
+      "repositoryDescription": "ClassLink Help Center articles on securing a LaunchPad tenant, including MFA and administrator settings. Some articles require a ClassLink administrator sign-in.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Available to ClassLink customers. Sign in to the ClassLink Help Center with your ClassLink administrator account."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Certification Package",
+          "Assessment Reports",
+          "Policies and Procedures"
+        ],
+        "url": "https://drive.google.com/drive/folders/1IW6lc5A6d0rgMYCOqDvk9iJm1IaGUs0x?usp=drive_link",
+        "repositoryDescription": "ClassLink's FedRAMP 20x Class A certification package: Security Decision Record, example Ongoing Certification Report and sample Final Incident Report (Word and JSON), Key Security Indicator Answers, FedRAMP Procedures, SOC 2 Type II report, and Security & Service Policy Manual.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email FedRAMP@classlink.com to request access. ClassLink shares the folder with FedRAMP and federal agency reviewers. No NDA or terms are required."
+      },
+      {
+        "repositoryType": [
+          "Policies and Procedures"
+        ],
+        "url": "https://drive.google.com/file/d/1qZwdXOz_holBP4OA558MvFIYYgRUmlSB/view",
+        "repositoryDescription": "Policy Index: the 44 ClassLink policies and procedures relevant to FedRAMP, with name, file, summary, word count, current version, date of last update and related FedRAMP practices. A JSON version is in the same package folder.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email FedRAMP@classlink.com to request access. ClassLink shares the folder with FedRAMP and federal agency reviewers. No NDA or terms are required."
+      },
+      {
+        "repositoryType": [
+          "Information Resources"
+        ],
+        "url": "https://drive.google.com/file/d/12s0CLnrhIyuEpYXayeDG9bVhRn8fNCCK/view",
+        "repositoryDescription": "Resource List: the 45 information resources that make up the LaunchPad cloud service offering, the 4 third-party services it uses, and 6 resources outside the offering with the reason for each.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email FedRAMP@classlink.com to request access. ClassLink shares the folder with FedRAMP and federal agency reviewers. No NDA or terms are required."
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-03-11"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Jeffrey S. Janover",
+      "contactEmail": "FedRAMP@classlink.com",
+      "contactPhone": "862-225-1507"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Doug Nimmo",
+      "contactEmail": "doug.nimmo@classlink.com",
+      "contactPhone": "317-250-1514"
+    },
+    {
+      "contactType": "Primary",
+      "contactName": "Jeffrey S. Janover",
+      "contactEmail": "FedRAMP@classlink.com",
+      "contactPhone": "732-757-2673"
+    },
+    {
+      "contactType": "Accountable Official",
+      "contactName": "Jeffrey S. Janover, VP of Security and Interoperability",
+      "contactEmail": "FedRAMP@classlink.com",
+      "contactPhone": "862-225-1507"
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Maaz"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "MyApps",
+      "serviceDescription": "Personalized portal where users sign in once and open their apps and resources."
+    },
+    {
+      "serviceName": "Management Console",
+      "serviceDescription": "Console where administrators manage their LaunchPad tenant, users, and settings."
+    },
+    {
+      "serviceName": "MyBackpack",
+      "serviceDescription": "Provides students with a centralized, personalized view of their classes and learning resources, simplifying access to the educational applications they need."
+    },
+    {
+      "serviceName": "MyFiles",
+      "serviceDescription": "Brings school network and cloud drives together in one location."
+    },
+    {
+      "serviceName": "Widgets",
+      "serviceDescription": "Provides users with convenient access to relevant information, tools, and resources directly within their LaunchPad dashboard, enhancing productivity and the personalized user experience."
+    },
+    {
+      "serviceName": "Notifications",
+      "serviceDescription": "Enables administrators to communicate important announcements, alerts, and updates directly to users within LaunchPad."
+    },
+    {
+      "serviceName": "SAML Console",
+      "serviceDescription": "Sets up SAML single sign-on connections between LaunchPad and other applications."
+    },
+    {
+      "serviceName": "Roster Console",
+      "serviceDescription": "Console used by each customer's tenant administrator to manage rostering."
+    },
+    {
+      "serviceName": "Parent Portal",
+      "serviceDescription": "Optional add-on. Portal for parents that helps schools meet state transparency requirements."
+    },
+    {
+      "serviceName": "Public Portal",
+      "serviceDescription": "Optional add-on. Public portal that helps schools meet state transparency requirements."
+    },
+    {
+      "serviceName": "ThreatScan",
+      "serviceDescription": "Optional add-on. Scans the dark web for compromised usernames and passwords linked to the school district and alerts when exposed accounts turn up."
+    },
+    {
+      "serviceName": "AppTrack",
+      "serviceDescription": "Optional add-on. Workflow for evaluating and approving software, with approval steps and assigned tasks."
+    },
+    {
+      "serviceName": "Security Center",
+      "serviceDescription": "Optional add-on. Provides administrators with centralized tools to monitor authentication activity, review security events, manage security settings, and identify potential threats within their ClassLink environment."
+    },
+    {
+      "serviceName": "Audit Center",
+      "serviceDescription": "Optional add-on. Provides administrators with centralized access to audit logs for tracking administrative actions, reviewing configuration changes, and supporting security investigations and compliance activities."
+    },
+    {
+      "serviceName": "Roster Server",
+      "serviceDescription": "OneRoster-certified tool that validates and securely delivers enrollment data from the school to the vendors the school selects, so they can create login accounts."
+    },
+    {
+      "serviceName": "DataGuard",
+      "serviceDescription": "Optional add-on. Masks personally identifiable information in roster data before Roster Server shares it with the vendors the school selects."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Hosts the ClassLink LaunchPad production environment, including compute, storage, databases, and networking."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Provides sign-in and multi-factor authentication for ClassLink staff. Staff reach the LaunchPad production environment by signing in through LaunchPad."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Provides ClassLink staff Google accounts and Google Drive. Staff accounts are created and removed automatically through ClassLink's account sync."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "Hosts ClassLink LaunchPad source code repositories, which are moving from AWS CodeCommit."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706654576",
+  "id_matches_expected": false
+}

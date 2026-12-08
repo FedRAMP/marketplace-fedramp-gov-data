@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "version": "1.0.3",
+    "lastUpdated": "2026-12-05T00:00:00.000Z",
+    "updateSource": "Jason Monroe",
+    "responsibleOfficial": {
+      "name": "Ben Ede",
+      "title": "Information System Management Point of Contact",
+      "email": "ben.ede@envoy.com",
+      "phone": "650-283-7533"
+    }
+  },
+  "serviceIdentification": {
+    "fedRampPackageId": "Envoy CSP",
+    "ueiNumber": "KHJYUF8RLVL4",
+    "providerName": "Envoy",
+    "serviceName": "Envoy Production",
+    "serviceAcronym": "Envoy",
+    "serviceDescription": "Envoy is a visitor management and point-of-entry security platform that verifies, screens, and records everyone who enters a facility, accounts for people onsite during emergencies, and keeps one auditable record across locations. At each entry point (front desk, kiosk, or guard station) Envoy confirms identity, screens against agency-defined watchlists, routes approvals, and records who entered, when, and who sponsored them. The platform includes visitor management, emergency notification and incident management, digital signage, and space and delivery management. All services share one layer of administration, identity, and audit logging, so security, facilities, and IT teams work from a single, verified record of who is onsite. Administrators manage access to Envoy through SSO, SCIM provisioning, and role-based permissions, and deactivating a user in the employee directory removes their access across services. Envoy keeps searchable, exportable visit and audit records that help agencies meet visitor control and physical access record requirements, and integrates with physical access control systems, including LenelS2 OnGuard, Software House C•CURE 9000, and Genetec Security Center.",
+    "certificationType": "20x",
+    "website": "https://www.envoy.com",
+    "logo": "https://cdn.prod.website-files.com/64820bb890b5d776bb0c9faf/6482192e51ca1895299a50d4_Default.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Communication",
+      "Cybersecurity & Risk Management",
+      "Human Resources",
+      "Operations Management",
+      "Analytics",
+      "Collaboration",
+      "Governance, Risk, and Compliance (GRC)",
+      "System Administration"
+    ],
+    "nextOngoingCertificationReportDate": "2027-12-03",
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.paramify.com/envoy",
+      "repositoryDescription": "Envoy's FedRAMP Trust Center provides authorized agency users with Envoy's current FedRAMP certification package, including the package overview, security documentation, assessment reports, continuous monitoring deliverables, and POA&M.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Must Authenticate"
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://envoy.help/en/",
+      "repositoryDescription": "Envoy's Secure Configuration Guide describes recommended security settings for customer administrators, including SSO/SAML setup, MFA enforcement, role-based access, data retention, and audit logging.",
+      "authenticationRequired": false
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Content Approver",
+      "contactName": "Jason Monroe",
+      "contactEmail": "monroe@envoy.com"
+    },
+    {
+      "contactType": "Privacy Point of Contact",
+      "contactName": "Evgent Aliluev",
+      "contactEmail": "evgeny@envoy.com",
+      "contactPhone": "415-530-7207"
+    },
+    {
+      "contactType": "Authorizing Official Point of Contact",
+      "contactName": "Ben Ede",
+      "contactEmail": "ben.ede@envoy.com",
+      "contactPhone": "650-283-7533"
+    },
+    {
+      "contactType": "Authorizing Official",
+      "contactName": "Federal Risk and Authorization Management Program Program Management Office"
+    },
+    {
+      "contactType": "System Point of Contact - Technical",
+      "contactName": "Jason Monroe",
+      "contactEmail": "monroe@envoy.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Nick Mike-Mayer",
+      "contactEmail": "nick@envoy.com",
+      "contactPhone": "732-991-6037"
+    },
+    {
+      "contactType": "System Point of Contact - Management",
+      "contactName": "Ben Ede",
+      "contactEmail": "ben.ede@envoy.com",
+      "contactPhone": "650-283-7533"
+    },
+    {
+      "contactType": "Prepared For",
+      "contactName": "Federal Risk and Authorization Management Program Program Management Office"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Jason Monroe",
+      "contactEmail": "monroe@envoy.com"
+    },
+    {
+      "contactType": "Information System Security Officer",
+      "contactName": "Ben Ede",
+      "contactEmail": "ben.ede@envoy.com",
+      "contactPhone": "650-283-7533"
+    },
+    {
+      "contactType": "Prepared By",
+      "contactName": "Envoy",
+      "contactEmail": "security@envoy.com"
+    },
+    {
+      "contactType": "System Owner",
+      "contactName": "Ben Ede",
+      "contactEmail": "ben.ede@envoy.com",
+      "contactPhone": "650-283-7533"
+    },
+    {
+      "contactType": "Additional Content Approver",
+      "contactName": "Jason Monroe",
+      "contactEmail": "monroe@envoy.com"
+    },
+    {
+      "contactType": "Additional Content Approver",
+      "contactName": "Ben Ede",
+      "contactEmail": "ben.ede@envoy.com",
+      "contactPhone": "650-283-7533"
+    },
+    {
+      "contactType": "Additional Content Approver",
+      "contactName": "Evgent Aliluev",
+      "contactEmail": "evgeny@envoy.com",
+      "contactPhone": "415-530-7207"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Envoy Production",
+      "serviceDescription": "Envoy Production Environment"
+    }
+  ],
+  "ZD_frid_retro": "FR2706654596",
+  "id_matches_expected": false
+}

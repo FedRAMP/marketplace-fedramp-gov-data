@@ -1,0 +1,103 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2706654605",
+    "ueiNumber": "GU4HMKMYT795",
+    "providerName": "GhostEye, Inc.",
+    "serviceName": "GhostEye for Government",
+    "serviceAcronym": "GHOSTEYE",
+    "serviceDescription": "GhostEye runs authorized social-engineering simulations and security awareness training. Organizations use it to test their own workforce against realistic phishing, smishing, vishing, deepfake, and collaboration-channel attacks, measure the results, and remediate through targeted training. Simulations run only against the employees, domains, and channels a customer has explicitly authorized in writing.",
+    "certificationType": "20x",
+    "website": "https://ghosteye.ai/",
+    "logo": "https://ghosteye.ai/logos/ghosteye-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Education & Training"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center",
+        "Assessment Reports"
+      ],
+      "url": "https://security.ghosteye.ai/",
+      "repositoryDescription": "GhostEye's Trust Center, hosting the SOC 2 Type II report, penetration test remediation report, and FedRAMP certification data.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Go to https://security.ghosteye.ai and press the 'Request access' button at the top right. GhostEye reviews each request and replies within 24 to 48 hours with an approval or a denial. Federal agencies evaluating or using GhostEye are approved. Other requests are reviewed case by case."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Availability Status"
+        ],
+        "url": "https://status.ghosteye.ai/",
+        "repositoryDescription": "GhostEye status page, showing current service status and event history. It is hosted separately from the service, so it stays reachable if the service is down.",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "GhostEye Security",
+      "contactEmail": "security@ghosteye.ai"
+    },
+    {
+      "contactType": "Sales",
+      "contactEmail": "federal@ghosteye.ai"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "GhostEye for Government",
+      "serviceDescription": "The GhostEye platform: social-engineering simulation across email, SMS, voice, deepfake, and collaboration channels, with security awareness training, directory synchronization, and reporting."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "AWS US East/West (us-east-1). Primary cloud infrastructure: EKS, RDS for PostgreSQL, ElastiCache, S3, VPC, Application Load Balancer, Certificate Manager, Route 53, ECR, IAM, GuardDuty, CloudWatch, and SNS."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "GitHub Enterprise Cloud. Source control, code review, and CI/CD for application and infrastructure code."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Google Workspace. Corporate identity, email, and document management, and the single sign-on source for administrative access."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2700555844",
+        "useCase": "Linear. Ticketing system of record for changes, defects, and security issues."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Auth0",
+        "provider": "Okta, Inc.",
+        "website": "https://auth0.com",
+        "useCase": "Identity provider for the platform. All interactive sign-in uses OpenID Connect against Auth0."
+      },
+      {
+        "name": "Doppler",
+        "provider": "Doppler",
+        "website": "https://www.doppler.com",
+        "useCase": "Secrets management and runtime secret injection."
+      },
+      {
+        "name": "Cloudflare",
+        "provider": "Cloudflare, Inc.",
+        "website": "https://www.cloudflare.com",
+        "useCase": "Public edge and DNS services for company domains."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706654605",
+  "id_matches_expected": true
+}

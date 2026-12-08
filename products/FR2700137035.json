@@ -5,8 +5,8 @@
       "title": "Chief Technology Officer",
       "email": "security@calderapbc.com"
     },
-    "version": "1.0",
-    "lastUpdated": "2026-11-19T14:15:00-08:00",
+    "version": "1.1",
+    "lastUpdated": "2026-12-07T15:40:00-08:00",
     "updateSource": "Faiz Surani, Chief Technology Officer, Caldera PBC"
   },
   "serviceIdentification": {
@@ -76,11 +76,60 @@
       "securityCategory": "Low"
     }
   ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
+        "name": "Google Cloud Platform",
+        "provider": "Google",
+        "website": "https://cloud.google.com",
+        "useCase": "Hosts Mesa in the United States: compute (GKE and Cloud Run), the database, file storage, secrets, container images, and backups, plus Vertex AI, Speech-to-Text, and Document AI for language model inference, transcription, and OCR."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Cloudflare",
+        "provider": "Cloudflare",
+        "website": "https://www.cloudflare.com",
+        "useCase": "DNS, proxy, web application firewall, and TLS in front of Mesa."
+      },
+      {
+        "name": "Anthropic",
+        "provider": "Anthropic",
+        "website": "https://www.anthropic.com",
+        "useCase": "Language model inference, through the Anthropic API."
+      },
+      {
+        "name": "OpenAI",
+        "provider": "OpenAI",
+        "website": "https://openai.com",
+        "useCase": "Language model inference, through the OpenAI API."
+      },
+      {
+        "name": "TurboPuffer",
+        "provider": "Turbopuffer",
+        "website": "https://turbopuffer.com",
+        "useCase": "Vector and full-text search over customer documents."
+      },
+      {
+        "name": "Resend",
+        "provider": "Resend",
+        "website": "https://resend.com",
+        "useCase": "Transactional email, such as sign-in links and notifications."
+      },
+      {
+        "name": "WorkOS",
+        "provider": "WorkOS",
+        "website": "https://workos.com",
+        "useCase": "User authentication and single sign-on."
+      }
+    ]
+  },
   "certificationProgress": {
     "status": "Mesa is listed on the FedRAMP Marketplace in the Initial Implementation phase, and Caldera is pursuing FedRAMP 20x Class A certification for it.",
     "certificationPath": "Program",
     "certificationClass": "Class A",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-07",
     "milestones": [
       {
         "title": "SOC 2 Type II report issued",

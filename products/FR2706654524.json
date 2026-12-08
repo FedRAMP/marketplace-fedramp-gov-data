@@ -1,0 +1,161 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "TBD",
+    "ueiNumber": "TBD",
+    "providerName": "Domu Technology, Inc.",
+    "serviceName": "Domu Platform",
+    "serviceAcronym": "DOMU",
+    "serviceDescription": "The Domu Platform is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution.",
+    "certificationType": "20x",
+    "website": "https://domu.ai/",
+    "logo": "https://static-assets.mycroft.io/production/org_logos/ed47147c-cb16-4ab1-a226-3ed4f57e60cf.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Finance"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center",
+        "Assessment Reports"
+      ],
+      "url": "https://trust.mycroft.io/domu-ai",
+      "repositoryDescription": "Trust Center containing all the necessary documentation for FedRAMP Certification submission package.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Access requests can be submitted by pressing the 'Request FedRAMP access' button on the top right of the Trust Center."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.mycroft.io/domu-ai",
+      "repositoryDescription": "Secure configuration guidance for the Domu Platform, currently hosted within the Domu Trust Center.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Access requests can be submitted by pressing the 'Request FedRAMP access' button on the top right of the Trust Center."
+    }
+  },
+  "overallSummaryOfAssessment": "ConstellationGRC CPA P.C. (Seal Beach, California) performed a SOC 2 Type II examination of the Domu Platform, operated by Domu Technology, Inc., for the period May 24, 2026 to August 24, 2026, covering the Security Trust Services Criteria; the report is dated September 11, 2026. The examination resulted in an unqualified opinion with no exceptions noted; one control (incident review process) was not tested due to no security incidents occurring during the period. Amazon Web Services, Microsoft Azure, Supabase, OpenAI, and Anthropic were presented as subservice organizations under the carve-out method. Independent verification and validation of Domu's security controls (per FRC-CLA-MFR/IVV-CSX-AIA) is satisfied through Domu's annual SOC 2 Type II examination.",
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Domu Security Team",
+      "contactEmail": "security@domu.ai"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Domu US Federal Sales Team",
+      "contactEmail": "sales@domu.ai"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Domu Platform",
+      "serviceDescription": "The Domu Platform is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Amazon Web Services (AWS). Primary cloud infrastructure provider hosting the Domu Platform in US regions, including Amazon EC2 and AWS Lambda (compute), Amazon RDS for PostgreSQL (relational databases), Amazon S3 (object storage), Amazon EFS (encrypted file storage), Amazon ElastiCache for Redis (in-memory caching), Application Load Balancer (load balancing), Amazon SQS (message queuing), Amazon ECR (container image registry and image scanning), AWS IAM (identity and access management), Amazon CloudWatch (centralized log management and performance monitoring), and Amazon GuardDuty (threat detection)."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Microsoft Azure (Azure Commercial Cloud). AI inference services for conversation summarization and post-conversation categorization, and Microsoft Defender for Cloud for security posture management and threat detection of Azure resources."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2533155773",
+        "useCase": "OpenAI (ChatGPT Enterprise and API Platform). Third-party large language model provider for conversational AI inference and natural language processing via the OpenAI API."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Google Workspace. Corporate email, document collaboration, and user identity administration."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2631054539",
+        "useCase": "Mycroft GRC Platform (Mycroft Technologies Inc). Compliance automation software used by Domu to support the design, implementation, operation, monitoring, and documentation of internal controls."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Anthropic API",
+        "provider": "Anthropic, PBC",
+        "website": "https://www.anthropic.com",
+        "useCase": "Third-party large language model provider for conversational AI inference."
+      },
+      {
+        "name": "Supabase",
+        "provider": "Supabase, Inc.",
+        "website": "https://supabase.com",
+        "useCase": "Managed PostgreSQL database hosting in US regions, with built-in encryption at rest and SSL enforcement."
+      },
+      {
+        "name": "Tailscale",
+        "provider": "Tailscale Inc.",
+        "website": "https://tailscale.com",
+        "useCase": "Zero-trust mesh VPN providing end-to-end encrypted network access for all remote connectivity to internal systems."
+      },
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "website": "https://github.com",
+        "useCase": "Source code version control, pull request and peer review workflows enforced through branch protection rules, CI/CD pipelines (GitHub Actions), dependency vulnerability scanning (Dependabot), and repository security scanning."
+      },
+      {
+        "name": "Terraform",
+        "provider": "HashiCorp, an IBM Company",
+        "website": "https://www.terraform.io",
+        "useCase": "Infrastructure as code for provisioning and managing cloud resources through version-controlled, peer-reviewed configurations."
+      },
+      {
+        "name": "BetterStack",
+        "provider": "Better Stack, Inc.",
+        "website": "https://betterstack.com",
+        "useCase": "Log aggregation, structured monitoring, and incident alerting for production systems."
+      },
+      {
+        "name": "ClickHouse Cloud",
+        "provider": "ClickHouse, Inc.",
+        "website": "https://clickhouse.com",
+        "useCase": "Columnar analytics database for observability and operational telemetry data."
+      },
+      {
+        "name": "Windmill",
+        "provider": "Windmill Labs, Inc.",
+        "website": "https://www.windmill.dev",
+        "useCase": "Workflow automation and scheduled job orchestration."
+      },
+      {
+        "name": "Oneleet",
+        "provider": "Oneleet, Inc.",
+        "website": "https://www.oneleet.com",
+        "useCase": "Security compliance platform providing automated control monitoring, asset inventory management, policy tracking, and external attack surface scanning; Oneleet Agent serves as the endpoint MDM solution enforcing full-disk encryption, host firewall, anti-malware, and screen lock, and Oneleet Pentesting provides third-party penetration testing."
+      },
+      {
+        "name": "1Password",
+        "provider": "AgileBits Inc. (1Password)",
+        "website": "https://1password.com",
+        "useCase": "Enterprise password manager for secure credential generation, storage, and team-based sharing."
+      },
+      {
+        "name": "Linear",
+        "provider": "Linear Orbit, Inc.",
+        "website": "https://linear.app",
+        "useCase": "Issue and work tracking for engineering and customer-reported requests; may contain incidental customer identifiers within issue records."
+      },
+      {
+        "name": "Slack",
+        "provider": "Slack Technologies, LLC",
+        "website": "https://slack.com",
+        "useCase": "Internal team communication and operational coordination; may contain incidental customer identifiers within message content."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706654524",
+  "id_matches_expected": false
+}
