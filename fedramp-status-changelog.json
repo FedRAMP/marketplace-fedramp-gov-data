@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-09T05:05:02.304Z",
-    "total_entries": 2531,
+    "export_timestamp": "2026-12-09T20:59:31.727Z",
+    "total_entries": 2534,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -27846,6 +27846,39 @@
         "to_status": "FedRAMP In Process",
         "transition_date": "2026-11-13T05:00:00.000Z",
         "recorded_date": "2026-12-08T21:07:25.000Z"
+      },
+      {
+        "unique_id": "3ACBC9F8-238E-46D6-A437-DCAFB3AD57AF",
+        "product_id": "FR2531940362",
+        "cert_type": "Rev5",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "Initial Implementation",
+        "to_status": "FedRAMP In Process",
+        "transition_date": "2026-12-09T05:00:00.000Z",
+        "recorded_date": "2026-12-09T14:13:56.000Z"
+      },
+      {
+        "unique_id": "901E419E-C7EF-42D2-813F-771CBF0D087A",
+        "product_id": "FR2017462201",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class B",
+        "from_status": "FedRAMP Certified",
+        "to_status": "No Status Found (Delisted)",
+        "transition_date": "2026-12-09T05:00:00.000Z",
+        "recorded_date": "2026-12-09T16:29:10.000Z"
+      },
+      {
+        "unique_id": "E7466ECC-F1AA-44C6-A939-DC8E75820865",
+        "product_id": "FR2434758320",
+        "cert_type": "Rev5",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "No Status Found (Delisted)",
+        "to_status": "FedRAMP Ready",
+        "transition_date": "2026-12-09T05:00:00.000Z",
+        "recorded_date": "2026-12-09T16:59:31.000Z"
       }
     ]
   }
