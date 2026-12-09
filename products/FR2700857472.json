@@ -284,7 +284,7 @@
   ],
   "x-cryptographicModuleInventory": "https://fedramp.trust.cleat.ai/cryptographic-modules.json",
   "x-nextQuarterlyReviewDate": "2027-03-04",
-  "x-assessmentSummary": "A-LIGN (FedRAMP assessor ID 138665) performed the independent 20x Class C assessment. Mathew Currie was the lead assessor. The assessment started on 2026-09-08. A-LIGN delivered its final 20x Class C assessment report on 2026-12-07, in PDF and JSON; the JSON is the official report, and A-LIGN reissued its attestation letter on 2026-12-08. The report gives 2026-11-24 as the assessment date and states that 203 of 203 rules are implemented, with 0 gaps, 0 true findings, and no areas of dispute. The report states that the 6-month persistent validation history is not yet complete; this is the initial certification case of SDR-CSX-KMT, described in the initial certification statement of this overview. The report cites pre-approval drafts that were collected during fieldwork; this overview lists the current approved versions.",
+  "x-assessmentSummary": "A-LIGN (FedRAMP assessor ID 138665) performed the independent 20x Class C assessment. Mathew Currie was the lead assessor. The assessment started on 2026-09-08. A-LIGN delivered its final 20x Class C assessment report on 2026-12-07, in PDF and JSON; the JSON is the official report, and A-LIGN reissued its attestation letter on 2026-12-08. The report gives 2026-11-24 as the assessment date and states that 203 of 203 rules are implemented, with 0 true findings and no areas of dispute. The report states that the 6-month persistent validation history is not yet complete; this is the initial certification case of SDR-CSX-KMT (see Initial certification below). The report cites pre-approval drafts that were collected during fieldwork; this overview lists the current approved versions.",
   "x-securityDecisionRecord": {
     "url": "https://trust.paramify.com/cleatus",
     "publicationStatus": "restricted",
@@ -301,7 +301,7 @@
       "date": "2026-12-08",
       "changes": [
         "Ongoing Certification Report (2026-11-18): CLEATUS released its first Ongoing Certification Report, for 2026-09-01 to 2026-11-18, to necessary parties through Request Access in the trust center. The next report date is 2027-02-18.",
-        "Assessment summary (2026-12-07): A-LIGN delivered its final 20x Class C assessment report (assessment date 2026-11-24, 203 of 203 rules implemented, 0 gaps; lead assessor Mathew Currie). The overview states the certification class (C), the initial certification case for the 6-month metrics history, and the current approved versions of the documents that the report cites as fieldwork drafts.",
+        "Assessment summary (2026-12-07): A-LIGN delivered its final 20x Class C assessment report (assessment date 2026-11-24, 203 of 203 rules implemented, 0 true findings; lead assessor Mathew Currie). The overview states the certification class (C), the initial certification case for the 6-month metrics history, and the current approved versions of the documents that the report cites as fieldwork drafts.",
         "Certification data locations (2026-12-02): each public resource URL in the overview is on https://fedramp.trust.cleat.ai. The Security Decision Record and the Ongoing Certification Report are restricted deliverables in the trust center.",
         "External connection (2026-11-30 to 2026-12-01): Import from UEI looks a company up at the SAM.gov Entity Management API. The request carries only the Unique Entity ID and the API key, the Network Firewall allows only api.sam.gov, and the SAM.gov keys are redacted from log output.",
         "Sign-in (2026-11-24 to 2026-11-25): GovCloud no longer offers Google OAuth sign-in. An invited person can create an account from the invitation, only for the invited address and only while the invitation is pending. CLEATUS staff on the server-side staff allowlist sign in through SAML with the CLEATUS Google Workspace as the identity provider.",
@@ -343,7 +343,7 @@
     "assessor": "A-LIGN (FedRAMP assessor ID 138665)",
     "leadAssessor": "Mathew Currie",
     "assessmentDate": "2026-11-24",
-    "result": "203 of 203 rules implemented, 0 gaps",
+    "result": "203 of 203 rules implemented, 0 true findings",
     "deliveredOn": "2026-12-07",
     "version": "V3.24 (CR26), PDF title \"A-LIGN FedRAMP 20x KSI Assessment Report v3.2 (CR26)\"",
     "sha256": "482e03da269e0cbcd495304ee949246020e3fc3e78069aba3e9e90365d87a543",
@@ -355,8 +355,8 @@
   },
   "x-initialCertification": {
     "rule": "SDR-CSX-KMT note and FRC-CSX-MOT",
-    "statement": "CLEATUS applies for initial FedRAMP 20x Class C certification. The service has not operated with KSI metrics for the full required period before this application, so this record supplies the persistent validation history where available. The mechanisms are in place: daily automated collection and validation have run since 2026-08-07 (earliest validation result 2026-08-06), and the metrics collection commitment is in effect since 2026-09-08. Each KSI entry carries its own history start, the 30-day summary, the summary since collection started, and all daily results to the snapshot date in its entry of the Security Decision Record. On the snapshot date (2026-12-02) the longest history is 117 days. CLEATUS agrees to meet the requirement: it keeps collecting and retaining the daily results, reaches 6 months of history for the earliest KSIs on 2027-02-06, and reports the accrued history, missing periods, and interruptions in each Ongoing Certification Report and each rebuild of this record.",
-    "assessorReport": "The A-LIGN final report of 2026-12-07 states on its cover \"Baseline: Class C, 2+ automated methods per KSI, 6-month validation history required\" and \"46 meet Class C bar\". The notes of 45 KSIs state: \"The required 6 months of persistent validation history has not been completed at this point in time but Cleatus has all of the controls in place and will achieve the persistent validation threshold in Q1 2027\". These statements describe this initial certification case. The same report gives 203 of 203 rules implemented with 0 gaps."
+    "statement": "CLEATUS applies for initial FedRAMP 20x Class C certification. The service has not operated with KSI metrics for the full required period before this application, so the Security Decision Record supplies the persistent validation history where available. The mechanisms are in place: daily automated collection and validation have run since 2026-08-07 (earliest validation result 2026-08-06), and the metrics collection commitment has been in effect since 2026-09-08. Each KSI entry carries its own history start, the 30-day summary, the summary since collection started, and all daily results to the snapshot date in its entry of the Security Decision Record. On the snapshot date (2026-12-02) the longest history is 117 days. CLEATUS agrees to meet the requirement: it keeps collecting and retaining the daily results, reaches 6 months of history for the first 27 KSIs on 2027-02-07 and for all 46 KSIs by 2027-04-17, and reports the accrued history, missing periods, and interruptions in each Ongoing Certification Report and each new version of the Security Decision Record.",
+    "assessorReport": "The A-LIGN final report of 2026-12-07 states on its cover \"Baseline: Class C, 2+ automated methods per KSI, 6-month validation history required\" and \"46 meet Class C bar\". The notes of 45 KSIs state: \"The required 6 months of persistent validation history has not been completed at this point in time but Cleatus has all of the controls in place and will achieve the persistent validation threshold in Q1 2027\". KSI-INR-AAR is the one KSI without that note. The report's per-KSI readiness fields mark the 6-month history as confirmed; the notes and this statement govern: the history is not yet 6 months. These statements describe this initial certification case. The same report gives 203 of 203 rules implemented with 0 true findings."
   },
   "x-assessorOverallSummary": {
     "rule": "IVV-IAS-OSA",
@@ -381,14 +381,14 @@
       "notAssessed": 0,
       "trueFindingIds": []
     },
-    "statement": "A-LIGN's official report records 203 of 203 rules implemented, 0 true findings, 0 optional rules not met, and 0 rules not assessed. It records no failures and no areas of dispute.",
+    "statement": "A-LIGN's official report records 203 of 203 rules implemented, 0 true findings, 0 optional rules not met, and 0 rules not assessed. It records no failures and no areas of dispute. The attestation letter counts 204 rules; the report has 203 rows because CPO-CSO-OSA, the provider rule that carries this summary, has no row. The reissued letter keeps its original date, 2026-12-01.",
     "attestationLetter": {
       "fileName": "CLEATUS FedRAMP 20x Attestation Letter (1208).pdf",
       "sha256": "c87a4b9fc85b4fcb448bde5bba4050f35eee0acafcfa0c0aa99877671c5837a9",
       "reissued": "2026-12-08",
       "dated": "2026-12-01",
       "signedBy": "Derrick Loper, Managing Consultant, A-LIGN Federal Practice",
-      "text": "A-LIGN attests that a formal 20x Class C assessment was conducted between September 8, 2026 and November 24, 2026. CLEATUS, Inc. has completed a FedRAMP 20x Class C security control assessment for the CLEATUS information system."
+      "text": "A-LIGN attests that a formal 20x Class C assessment was conducted between September 8, 2026 and November 24, 2026 to fully analyze and validate the controls related to FedRAMP CSO CLEATUS. [...] CLEATUS, Inc. has completed a FedRAMP 20x Class C security control assessment for the CLEATUS information system."
     }
   },
   "x-currentApprovedDocuments": {
@@ -490,18 +490,18 @@
   },
   "x-trustCenterAccessLogging": {
     "rule": "CDS-TRC-ACL",
-    "systemOfRecord": "Paramify Trust Center, https://trust.paramify.com/cleatus (alias https://paramify.trust.cleat.ai), and the Vanta trust center, https://vanta.trust.cleat.ai, which replaces it",
+    "systemOfRecord": "Paramify Trust Center, https://trust.paramify.com/cleatus (alias https://paramify.trust.cleat.ai), for the 20x package. The Vanta trust center, https://vanta.trust.cleat.ai, is planned to replace it.",
     "logged": "Per party: each access request and its decision, each grant and revocation, and each view or download of certification data, with its time. The Vanta trust center also logs page views.",
     "notLogged": "Downloads of public deliverables and reads of https://fedramp.trust.cleat.ai are anonymous. They are not logged per party.",
     "vendorRetention": "Neither Paramify nor Vanta publishes a retention period for trust center access history. The monthly summaries do not depend on it.",
-    "summaryRetention": "An automated monthly job builds the access summary on the 1st of each month from the Vanta trust center API and the Paramify audit log, stores it in the CLEATUS evidence store for at least 12 months, checks every week that each of the last 12 months has a complete summary, and raises an alarm when one is missing. The six-month storage does not depend on either platform's retention period. The Paramify trust center has no API for viewer access, so its viewer history comes from a monthly export until that trust center is retired.",
+    "summaryRetention": "A monthly job builds the access summary on the 1st of each month from the Vanta trust center API and the Paramify audit log, stores it in the CLEATUS evidence store for at least 12 months, checks weekly that each of the last 12 months has a summary, and raises an alarm when one is missing. The job is merged and goes into production in GovCloud with the next release; until then the GRC Admin runs it by hand. The 12-month storage does not depend on either platform's retention period. The Paramify trust center has no API for viewer access, so its viewer history comes from a monthly export until that trust center is retired.",
     "summariesOnFile": [
-      "2026-10 (rebuilt by the job on 2026-12-08: 225 events, 3 parties, 3 approved access requests)",
+      "2026-10 (built with the job on 2026-12-08: 225 events, 3 parties, 3 approved access requests)",
       "2026-11 (0 viewer events; 1 trust center publish)"
     ],
     "perPartyExport": "Each monthly summary lists every party with its organization, the pages and resources it viewed or downloaded, its access requests, and the first and last time. On request from a party, or from FedRAMP, the GRC Admin sends the rows for that party's organization.",
     "agencyAccessToDate": "As of 2026-12-08: no federal agency has requested or been granted access to the 20x trust center.",
-    "assessorNote": "A-LIGN passed CDS-TRC-ACL with the understanding that logging is in place and that no agency has requested access yet (Derrick Loper, 2026-12-07)."
+    "assessorNote": "A-LIGN passed CDS-TRC-ACL. Its finding notes that six-month storage and per-item tracking were not fully demonstrated at fieldwork; the monthly summaries above address this. No agency had requested access by then (Derrick Loper, 2026-12-07)."
   },
   "ZD_frid_retro": "FR2700857472",
   "id_matches_expected": true
