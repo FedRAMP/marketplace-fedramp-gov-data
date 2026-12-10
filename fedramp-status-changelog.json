@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-10T15:41:49.386Z",
+    "export_timestamp": "2026-12-10T15:52:49.958Z",
     "total_entries": 2543,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
@@ -27925,28 +27925,6 @@
         "recorded_date": "2026-12-09T21:27:33.210Z"
       },
       {
-        "unique_id": "caae6db9-c8e6-4d6b-b2dd-f73782d4fe33",
-        "product_id": "FR2215045786A",
-        "cert_type": "Rev5",
-        "cert_path": "Agency",
-        "cert_class": "Unknown",
-        "from_status": "",
-        "to_status": "Initial Implementation",
-        "transition_date": "2026-12-09T21:22:22.000Z",
-        "recorded_date": "2026-12-09T21:27:33.210Z"
-      },
-      {
-        "unique_id": "e42b2f74-9f32-4c97-b741-6e1ca8fdb13c",
-        "product_id": "FR1814276801A",
-        "cert_type": "Rev5",
-        "cert_path": "Agency",
-        "cert_class": "Unknown",
-        "from_status": "",
-        "to_status": "Initial Implementation",
-        "transition_date": "2026-12-09T21:22:40.000Z",
-        "recorded_date": "2026-12-09T21:27:33.210Z"
-      },
-      {
         "unique_id": "34CC31C8-92CA-4E03-8290-4660A0233D5A",
         "product_id": "FR2700137035",
         "cert_type": "20x",
@@ -27978,6 +27956,28 @@
         "to_status": "FedRAMP Certified",
         "transition_date": "2026-12-10T05:00:00.000Z",
         "recorded_date": "2026-12-10T15:12:24.000Z"
+      },
+      {
+        "unique_id": "BC5E8234-7159-4845-9C8C-81F7CCBC19BA",
+        "product_id": "FR2215045786A",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class D",
+        "from_status": "",
+        "to_status": "Agency Authorization In Process",
+        "transition_date": "2026-12-10T05:00:00.000Z",
+        "recorded_date": "2026-12-10T15:42:05.000Z"
+      },
+      {
+        "unique_id": "3C92F60C-E328-4DDF-AC0D-64B76FC6B9F7",
+        "product_id": "FR1814276801A",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class D",
+        "from_status": "",
+        "to_status": "Agency Authorization In Process",
+        "transition_date": "2026-12-10T05:00:00.000Z",
+        "recorded_date": "2026-12-10T15:44:08.000Z"
       }
     ]
   }
