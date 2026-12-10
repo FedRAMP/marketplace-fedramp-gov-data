@@ -146,6 +146,42 @@
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
         "useCase": "Primary production cloud infrastructure (AWS GovCloud (US))."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2000863987",
+        "useCase": "Inbound edge for the offering's public endpoints: DNS, TLS termination, web application firewall and rate limiting for customer traffic."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
+        "useCase": "Identity provider and multi-factor authentication for customer sign-in to the offering and for staff access to the production environment."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2023864279A",
+        "useCase": "Monitoring and alerting: logs, metrics and traces from the production environment."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1807853629A",
+        "useCase": "Endpoint detection and response on production hosts, and security event analysis."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2308034636A",
+        "useCase": "Vulnerability and configuration scanning of the production cloud accounts, clusters and container images."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2525556241XM",
+        "useCase": "Continuous compliance monitoring through read-only integrations with the production environment, and the Trust Center that shares the certification package."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2116544598A",
+        "useCase": "Secrets and privileged credential management for staff who operate the offering."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "website": "https://github.com",
+        "useCase": "Source control and continuous integration. Holds no federal customer data; the production environment deploys the signed configuration and build versions recorded in its repositories. Changes require signed commits and an approved review, and container images are signature-verified before they run."
       }
     ]
   },
@@ -155,12 +191,12 @@
       "title": "Security Lead",
       "email": "djannotta@nominal.io"
     },
-    "version": "2026.11.23",
-    "lastUpdated": "2026-11-23T12:11:26Z",
-    "updateSource": "fedramp-assist generate_cpo nominal-io/security-tools@446946f35f46 GitHub Actions run 45171060564; attested by David Jannotta, Security Lead"
+    "version": "2026.12.09",
+    "lastUpdated": "2026-12-09T04:30:39Z",
+    "updateSource": "fedramp-assist generate_cpo nominal-io/security-tools@1c3ac703cdef GitHub Actions run 48228292947; attested by David Jannotta, Security Lead"
   },
   "certificationPackage": {
-    "generatedAt": "2026-11-23T12:11:26Z",
+    "generatedAt": "2026-12-09T04:30:39Z",
     "items": [
       {
         "rule": "CDS-CSO-IRP",

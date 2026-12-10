@@ -1,0 +1,82 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "Collector Systems (CSGOV)",
+    "ueiNumber": "CBHEZGQ9W571",
+    "providerName": "Collector Systems",
+    "serviceName": "CSGOV",
+    "serviceAcronym": "CSGOV",
+    "serviceDescription": "Collector Systems (CS) is a cloud-based collections management platform that helps museums, archives, and other collecting organizations document, manage, and care for their collections. Clients use CS to maintain collection records and digital media, track object locations and movements, and manage workflows such as acquisitions, loans, exhibitions, and conservation. Authorized users access the platform through a web browser with configurable permissions that let each organization control what users can view and edit.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "C",
+    "website": "https://www.collectorsystems.com/",
+    "logo": "https://www.collectorsystems.com/wp-content/uploads/2023/11/B-CS-Logo-2048x583.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Content Management System (CMS)",
+      "Data Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://app.vanta-gov.com/collectorsystemsGOV.com/trust/k2yxv8ag7mwfstpctjqlh",
+      "repositoryDescription": "Vanta Trust Center for Collector Systems (CSGOV)",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "TODO: Provide instructions for federal agencies and reviewers to request access to the Vanta Trust Center."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Blair Haden",
+      "contactEmail": "bhaden@collectorsystems.com",
+      "contactPhone": "(212) 431-0897 ext. 106"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Ashley Campone",
+      "contactEmail": "acampone@collectorsystems.com",
+      "contactPhone": "(212) 431-0897 ext. 107"
+    }
+  ],
+  "assessor": {
+    "name": "A-LIGN",
+    "assessorID": "138665"
+  },
+  "advisors": [
+    {
+      "name": "Rhymetec"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "CSGOV",
+      "serviceDescription": "Collector Systems (CS) is a cloud-based collections management platform that helps museums, archives, and other collecting organizations document, manage, and care for their collections. Clients use CS to maintain collection records and digital media, track object locations and movements, and manage workflows such as acquisitions, loans, exhibitions, and conservation. Authorized users access the platform through a web browser with configurable permissions that let each organization control what users can view and edit."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603087869",
+        "useCase": "Azure Government is used as the primary cloud hosting provider for the CSGOV environment and cloud infrastructure."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "website": "https://github.com",
+        "useCase": "Development"
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706858898",
+  "id_matches_expected": false
+}

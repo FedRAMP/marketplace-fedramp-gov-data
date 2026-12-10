@@ -1,14 +1,20 @@
 {
+  "$schema": "https://www.fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "metadata": {
+    "version": "1.2",
+    "lastUpdated": "2026-12-18T17:06:00-07:00",
+    "updateSource": "manual"
+  },
   "serviceIdentification": {
     "fedRampPackageId": "FR2529359931",
+    "ueiNumber": "DQHLH8C1PH66",
     "providerName": "Anitian",
     "serviceName": "FedFlex",
-    "serviceAcronym": "FedFlex",
+    "serviceAcronym": "AFF",
     "serviceDescription": "FedFlex, an AI-powered compliance automation platform purpose-built to help SaaS companies achieve FedRAMP 20x authorizations faster, with greater confidence, and more flexibility. FedFlex combines pre-engineered security infrastructure, agentic AI, and expert advisory services to accelerate time-to-compliance while maintaining rigor.",
-    "certificationType": "Rev5",
+    "certificationType": "20x",
     "website": "https://www.anitian.com/fedflex-platform-overview/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Anitian%20Logo.png",
-    "ueiNumber": "DQHLH8C1PH66"
+    "logo": "https://www.anitian.com/wp-content/uploads/2023/08/Anitian-blue-logo.svg"
   },
   "serviceProperties": {
     "serviceType": [
@@ -22,17 +28,23 @@
   "contactInformation": [
     {
       "contactType": "Security",
-      "contactEmail": "security@anitian.com"
+      "contactEmail": "fedflex@arkenstonedefense.com"
     },
     {
       "contactType": "Sales",
-      "contactEmail": "sales@anitian.com"
+      "contactEmail": "sales@arkenstonedefense.com"
+    },
+    {
+      "contactType": "Accountable Official",
+      "name": "Donnie Hasseltine",
+      "title": "CISO",
+      "contactEmail": "dhasseltine@arkenstonedefense.com"
     }
   ],
-  "assessor": {
-    "name": "A-LIGN Compliance and Security, Inc. dba A-LIGN",
-    "assessorID": "138665"
-  },
+  "trustCenter": "https://trust.fedflex.ai/frameworks/fedramp_20x_class_c",
+  "secureConfigurationGuidance": "https://trust.fedflex.ai/documents/technical-configuration-guide.pdf",
+  "current SDR": "https://compliance.fedflex.ai/companies/6510541f-0d6f-44d9-a71d-27cae6093ac7/trustcenters/14fcbe11-8f02-4419-bd41-b5862b895df7/download?evidenceId=d1a8ea55-a51b-43fc-a093-57c7d961ca98&fileId=38f07436-2547-43eb-a745-d41a8e70355d",
+  "nextOngoingCertificationReportDate": "2027-03-09",
   "ZD_frid_retro": "FR2529359931",
   "id_matches_expected": true
 }

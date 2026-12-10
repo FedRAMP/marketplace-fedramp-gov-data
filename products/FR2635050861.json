@@ -125,21 +125,30 @@
       "service": "GCP Assured Workloads, including Vertex AI in-boundary (us-central1 for interactive inference; us multi-region via US REP endpoint for CUI-classifier batch jobs; org policy denies global)",
       "fedramp_id": "FR1805751477",
       "impact_level": "High",
-      "authorization_type": "JAB P-ATO"
+      "authorization_type": "JAB P-ATO",
+      "justification": "Hosts the entire system boundary. FedRAMP High JAB P-ATO, above the Moderate baseline this offering requires.",
+      "mitigation": "Controls marked provider-responsible in Google's customer responsibility matrix are inherited. The project runs inside Assured Workloads with the FedRAMP Moderate data boundary enforced, and customer data is encrypted with VirtualDojo-managed keys (CMEK).",
+      "compensating_controls": "Customer-responsibility controls are verified on every run by the KSI validator: IAM declared in Terraform, organization policies, logging and drift detection."
     },
     {
       "provider": "Microsoft",
       "service": "Microsoft 365 GCC",
       "fedramp_id": "MSO365MT",
       "impact_level": "Moderate",
-      "authorization_type": "Agency ATO"
+      "authorization_type": "Agency ATO",
+      "justification": "Corporate email, collaboration and the security inbox for staff. FedRAMP Moderate authorized.",
+      "mitigation": "Inherited per Microsoft's customer responsibility matrix. No federal customer data is stored in Microsoft 365.",
+      "compensating_controls": "Conditional Access with phishing-resistant MFA, a managed-device requirement, and audit logs reviewed under the log review procedure."
     },
     {
       "provider": "Microsoft",
       "service": "Azure Commercial Cloud (EMS for GCC)",
       "fedramp_id": "F1209051525",
       "impact_level": "High",
-      "authorization_type": "JAB P-ATO"
+      "authorization_type": "JAB P-ATO",
+      "justification": "Entra ID identity, Intune device management and Defender for staff and administrators. FedRAMP High JAB P-ATO.",
+      "mitigation": "Inherited per Microsoft's customer responsibility matrix. Used only for workforce identity and devices, never for customer data.",
+      "compensating_controls": "Conditional Access, just-in-time administrator roles, device compliance enforcement, and sign-in and audit logs forwarded to Google Cloud."
     }
   ],
   "certifications": [
@@ -211,15 +220,13 @@
       "delivery": "portal",
       "summary": "Retention periods by data type",
       "metadata": {
-        "file": "VDJ-Data-Retention-Schedule.md",
-        "related_practices": [
-          "KSI-RPL",
-          "SI-12"
-        ],
-        "version": "1.0",
-        "word_count": 2498,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-27"
+        "doc_id": "VDJ-DRS-001",
+        "file": "data-retention-schedule.pdf",
+        "related_practices": [],
+        "version": "1.1",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -228,18 +235,13 @@
       "delivery": "portal",
       "summary": "Backup, recovery, and contingency testing",
       "metadata": {
-        "file": "VDJ-Contingency-Testing-Procedures.md",
-        "related_practices": [
-          "KSI-RPL",
-          "CP-2",
-          "CP-4",
-          "CP-9",
-          "CP-10"
-        ],
-        "version": "1.0",
-        "word_count": 11490,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-27"
+        "doc_id": "VDJ-CTP-001",
+        "file": "contingency-disaster-recovery.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -248,17 +250,13 @@
       "delivery": "portal",
       "summary": "Detection, response, and operational controls",
       "metadata": {
-        "file": "VDJ-Operational-Security-Procedures.md",
-        "related_practices": [
-          "KSI-INR",
-          "KSI-MLA",
-          "IR-4",
-          "SI-4"
-        ],
-        "version": "1.2",
-        "word_count": 13355,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-09-08"
+        "doc_id": "VDJ-OSP-001",
+        "file": "operational-security.pdf",
+        "related_practices": [],
+        "version": "1.4",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -267,17 +265,13 @@
       "delivery": "portal",
       "summary": "Screening, onboarding, and access management",
       "metadata": {
-        "file": "VDJ-Personnel-Security-Procedures.md",
-        "related_practices": [
-          "KSI-PIY",
-          "PS-2",
-          "PS-3",
-          "PS-8"
-        ],
-        "version": "1.1",
-        "word_count": 10615,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-29"
+        "doc_id": "VDJ-PSP-001",
+        "file": "personnel-security.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -286,17 +280,13 @@
       "delivery": "portal",
       "summary": "Third-party and supply-chain risk controls",
       "metadata": {
-        "file": "VDJ-Supply-Chain-Risk-Management-Plan.md",
-        "related_practices": [
-          "KSI-TPR",
-          "SR-1",
-          "SR-5",
-          "SR-6"
-        ],
-        "version": "1.0",
-        "word_count": 11780,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-27"
+        "doc_id": "VDJ-SCRM-001",
+        "file": "supply-chain-risk-management.pdf",
+        "related_practices": [],
+        "version": "1.1",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -305,18 +295,16 @@
       "delivery": "portal",
       "summary": "Risk response, supply chain risk, vulnerability disclosure, and flaw remediation benchmarks",
       "metadata": {
-        "file": "VDJ-Risk-Response-Procedures.md",
+        "doc_id": "VDJ-RRP-001",
+        "file": "risk-response-procedures.pdf",
         "related_practices": [
-          "KSI-INR",
-          "VDR",
-          "IR-4",
-          "IR-6",
-          "RA-5(11)"
+          "VER-TFR-MAV",
+          "VER-RPT-AVI"
         ],
-        "version": "1.1",
-        "word_count": 10205,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-31"
+        "version": "1.3",
+        "last_updated": "2026-11-23",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -338,39 +326,40 @@
       }
     },
     {
-      "title": "Risk & Vulnerability Management Procedures",
+      "title": "Risk and Vulnerability Management Procedures",
       "access": "agency",
       "delivery": "portal",
       "summary": "Vulnerability detection, evaluation, and remediation service levels",
       "metadata": {
-        "file": "VDJ-Risk-Vulnerability-Management-Procedures.md",
+        "doc_id": "VDJ-RVM-001",
+        "file": "risk-vulnerability-management.pdf",
         "related_practices": [
-          "VDR",
-          "VER",
-          "RA-5",
-          "SI-2"
+          "VER-EVA-EPA",
+          "VER-TFR-MAV"
         ],
-        "version": "1.0",
-        "word_count": 15656,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-08-31"
+        "version": "1.3",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
-      "title": "Continuous Monitoring SOP",
+      "title": "Continuous Monitoring Standard Operating Procedure",
       "access": "agency",
       "delivery": "portal",
       "summary": "Ongoing security-monitoring program, including the monthly vulnerability report",
       "metadata": {
-        "file": "VDJ-Continuous-Monitoring-SOP.md",
+        "doc_id": "VDJ-SOP-001",
+        "file": "continuous-monitoring-sop.pdf",
         "related_practices": [
-          "CCM",
-          "CA-7"
+          "VER-TFR-MHR",
+          "CCM-QTR-MTG",
+          "SCN-CSO-EVA"
         ],
-        "version": "1.0",
-        "word_count": 9513,
-        "word_count_source": "generated PDF",
-        "last_updated": "2026-09-01"
+        "version": "1.3",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
@@ -379,18 +368,300 @@
       "delivery": "portal",
       "summary": "How vulnerabilities are triaged, remediated, and reported",
       "metadata": {
-        "file": "VDJ-Vulnerability-Remediation-Plan.md",
-        "related_practices": []
+        "doc_id": "VDJ-VRP-001",
+        "file": "vulnerability-remediation-plan.pdf",
+        "related_practices": [
+          "VER-TFR-MHR",
+          "VDR-TFR-PVR"
+        ],
+        "version": "1.2",
+        "last_updated": "2026-11-23",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
       }
     },
     {
       "title": "FedRAMP Certification Package (CPO · SDR · OCR)",
       "access": "agency",
       "delivery": "portal",
-      "summary": "Full authorization package (human-readable + machine-readable JSON at /reports)"
+      "url": "https://trust.virtualdojo.com/reports",
+      "summary": "Certification Package Overview at https://trust.virtualdojo.com/reports/cpo (human-readable) and https://trust.virtualdojo.com/api/certification-package/cpo (JSON). Security Decision Record at /reports/sdr and /api/certification-package/sdr. Ongoing Certification Report at /reports/ocr and /api/certification-package/ocr. Sign in required: the CPO and SDR are served to agency, assessor and FedRAMP readers (.gov and .mil sign-ins are granted automatically), the OCR to every signed-in reader."
+    },
+    {
+      "title": "Monthly Vulnerability Reports (VER), all months published",
+      "access": "agency",
+      "delivery": "portal",
+      "url": "https://trust.virtualdojo.com/api/vulnerability-reports",
+      "summary": "VER-TFR-MHR. Human-readable: each month's signed PDF report in the document library at https://trust.virtualdojo.com/documents, one per month (/documents/vdj-mvr-YYYY-MM). Machine-readable: the index at https://trust.virtualdojo.com/api/vulnerability-reports lists every published month, each with its Vulnerability Detail Report (VER-RPT-VDT) at /api/vulnerability-reports/YYYY-MM/vdt and Accepted Vulnerability Info (VER-RPT-AVI) at /api/vulnerability-reports/YYYY-MM/avi, validated against the FedRAMP schemas. Sign in required, agency, assessor and FedRAMP readers."
+    },
+    {
+      "title": "After-Action Report: us-central1 Regional Disruption (2026-09-01)",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-AAR-2026-09-01-01",
+        "file": "aar-uscentral1-2026-09-01.pdf",
+        "related_practices": [
+          "INR-AAR.1",
+          "INR-AAR.2"
+        ],
+        "version": "1.2",
+        "last_updated": "2026-12-03",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Authentication and Federation Procedures",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-AFP-001",
+        "file": "authentication-federation-procedures.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "API Reference",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-API-001",
+        "file": "api-reference.pdf",
+        "related_practices": [],
+        "version": "2.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Configuration Management Policy",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-CM-1",
+        "file": "configuration-management-policy.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Configuration Management Plan",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-CM-9",
+        "file": "configuration-management-plan.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Customer Responsibility Matrix",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-CRM-001",
+        "file": "customer-responsibility-matrix.pdf",
+        "related_practices": [],
+        "version": "2.1",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Disaster Recovery Test Report: Cross-Region Restore and Failover",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-DRT-2026-08-31-01",
+        "file": "vdj-drt-2026-08-31-01.pdf",
+        "related_practices": [
+          "KSI-RPL-TRC.2",
+          "CP-9",
+          "CP-10"
+        ],
+        "version": "1.1",
+        "last_updated": "2026-08-31",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Information Security Governance and Oversight Policy",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-GOV-001",
+        "file": "governance-and-oversight.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Incident Response Plan",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-IRP-001",
+        "file": "incident-response-plan.pdf",
+        "related_practices": [],
+        "version": "2.1",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Information System Contingency Plan",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-ISCP-001",
+        "file": "contingency-plan.pdf",
+        "related_practices": [],
+        "version": "1.3",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "GCP Just-in-Time Access Model",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-JIT-001",
+        "file": "jit-access-model.pdf",
+        "related_practices": [],
+        "version": "1.3",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Log Data Classification and Access Standard",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-LDC-001",
+        "file": "log-data-classification-standard.pdf",
+        "related_practices": [
+          "MLA-ALA.1",
+          "MLA-ALA.2"
+        ],
+        "version": "1.7",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Monthly Vulnerability Report, November 2026",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-MVR-2026-11",
+        "file": "vdj-mvr-2026-11.pdf",
+        "related_practices": [],
+        "version": "1.1",
+        "last_updated": "2026-11-30",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Ongoing Certification Report (Sample)",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-OCR-SAMPLE",
+        "file": "ongoing-certification-report-sample.pdf",
+        "related_practices": [],
+        "version": "2.1",
+        "last_updated": "2026-11-30",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Recovery Planning Alignment Record",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-RPL-ALIGN-001",
+        "file": "recovery-planning-alignment.pdf",
+        "related_practices": [
+          "RPL-ABO.3",
+          "RPL-ARP.3",
+          "RPL-RRO.2"
+        ],
+        "version": "1.1",
+        "last_updated": "2026-11-23",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Secure By Design Alignment Statement",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-SBD-001",
+        "file": "secure-by-design-alignment.pdf",
+        "related_practices": [],
+        "version": "1.1",
+        "last_updated": "2026-11-27",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "SDLC and Configuration Procedures",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-SDLC-001",
+        "file": "sdlc-configuration-procedures.pdf",
+        "related_practices": [],
+        "version": "1.2",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
+    },
+    {
+      "title": "Secret Classification and Rotation Standard",
+      "access": "agency",
+      "delivery": "portal",
+      "metadata": {
+        "doc_id": "VDJ-SRS-001",
+        "file": "secret-rotation-standard.pdf",
+        "related_practices": [],
+        "version": "2.1",
+        "last_updated": "2026-11-29",
+        "metadata_source": "trust center document registry, discovered 2026-12-10T04:00:49.291234+00:00",
+        "word_count_source": "not in this payload: counted by the trust center from the source the registry links to the current PDF, and served in the Certification Package Overview's relevant-policies reference"
+      }
     }
   ],
-  "documentation_overview": "Public documents are readable by everyone below. Documents marked 'agency' are FedRAMP Certification Data: portal-delivered items are retrievable as signed PDFs, marked Proprietary and Confidential, through the authenticated trust center (/documents); direct-delivery items carry dissemination controls that preclude portal delivery and are supplied to agencies through a direct controlled channel on request. Per CDS-CSO-IRP, each document's metadata is published machine-readably in its documents[].metadata entry. Published for every document with a source: file name and related FedRAMP practices. The version is published for 10 of 11 such documents; not yet for Vulnerability Remediation Plan, which carries it in the document header. The word count is published for 9 of 11 such documents; not yet for Secure Configuration Guide and Vulnerability Remediation Plan. The last update is published for 10 of 11 such documents; not yet for Vulnerability Remediation Plan, which carries it in the document header. 1 of the 12 entries below is a composite artifact with no single source document and carries no per-document metadata.",
+  "documentation_overview": "Public documents are readable by everyone below. Documents marked 'agency' are FedRAMP Certification Data: portal-delivered items are retrievable as signed PDFs, each carrying its own classification marking, through the authenticated trust center (/documents); direct-delivery items carry dissemination controls that preclude portal delivery and are supplied to agencies through a direct controlled channel on request. Per CDS-CSO-IRP, each document's metadata is published machine-readably in its documents[].metadata entry. Published for every document with a source: file name, version, last update and related FedRAMP practices. The word count is published here for 1 of 29 such documents. For the 27 whose metadata comes from the trust center document registry it is counted by the trust center from the registry-linked source and served in the Certification Package Overview's relevant-policies reference (sign-in required). It is not yet published for Secure Configuration Guide. Versions and last-update dates of the 27 documents listed in the trust center document registry are read from the registry as discovered 2026-12-10T04:00:49.291234+00:00, the same record the Certification Package Overview's relevant-policies reference is built from. 2 of the 31 entries below are composite artifacts with no single source document and carry no per-document metadata.",
   "faq": [
     {
       "q": "Where is my data stored?",
@@ -462,10 +733,6 @@
       "rolling_percent": 99.998,
       "window_days": 30,
       "daily_history": [
-        {
-          "date": "2026-11-09",
-          "availability_percent": 100
-        },
         {
           "date": "2026-11-10",
           "availability_percent": 100
@@ -581,6 +848,10 @@
         {
           "date": "2026-12-08",
           "availability_percent": 100
+        },
+        {
+          "date": "2026-12-09",
+          "availability_percent": 100
         }
       ]
     },
@@ -598,27 +869,18 @@
     "logo": "https://trust.virtualdojo.com/static/logo.png"
   },
   "quarterly_reviews": {
-    "next_date": "2026-12-10",
+    "next_date": "2027-03-11",
     "registration_url": "https://trust.virtualdojo.com/quarterly-reviews",
     "calendar_file_url": null,
     "feedback_mechanism": "security@virtualdojo.com",
-    "meetings": [
-      {
-        "date": "2026-12-10",
-        "time_local": "14:00",
-        "timezone": "America/New_York",
-        "starts_at_utc": "2026-12-10T19:00:00Z",
-        "join_url": "https://teams.microsoft.com/meet/298395501401406?p=HERVnLUSLrogOkIjfd",
-        "platform": "Microsoft Teams"
-      }
-    ]
+    "meetings": []
   },
   "next_certification_report_date": "2027-03-04",
   "continuous_progress": {
     "statement": "VirtualDojo is pursuing FedRAMP 20x Certification Class C for VirtualDojo AI CRM by the Program path. Progress below is measured against dated milestones and refreshed at least quarterly. Milestones that are not yet met say so.",
     "review_cadence": "quarterly",
     "next_review_date": "2027-03-01",
-    "last_updated": "2026-12-09T04:12:45Z",
+    "last_updated": "2026-12-10T04:14:05Z",
     "goals": [
       {
         "id": "G1",
@@ -646,13 +908,13 @@
         "detail": "Cloud Scheduler triggers a Cloud Run job every 4 hours (0 */4 * * * UTC) under a dedicated service account. The first scheduled firing was 2026-07-04 at 04:00 UTC; per-indicator results are retained for every day since. The job was created on 2026-07-03 and the runs that day were started by hand, so 2026-07-03 is reported as manual and is not counted as persistent validation.\n",
         "measure": "consecutive_days_of_validation",
         "measured": {
-          "value": 98,
+          "value": 100,
           "unit": "days",
           "window": {
             "from": "2026-09-02",
-            "to": "2026-12-08"
+            "to": "2026-12-10"
           },
-          "source": "retained per-day validation results"
+          "source": "archived validator runs carrying run_trigger=schedule (the definition the Security Decision Record uses)"
         }
       },
       {
@@ -1411,243 +1673,243 @@
       },
       {
         "date": "2026-07-03",
-        "class": "manual"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-04",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-05",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-06",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-07",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-08",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-09",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-10",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-11",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-12",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-13",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-14",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-15",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-16",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-17",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-18",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-19",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-20",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-21",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-22",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-23",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-24",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-25",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-26",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-27",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-28",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-29",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-30",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-07-31",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-01",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-02",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-03",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-04",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-05",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-06",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-07",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-08",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-09",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-10",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-11",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-12",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-13",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-14",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-15",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-16",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-17",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-18",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-19",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-20",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-21",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-22",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-23",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-24",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-25",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-26",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-27",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-28",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-29",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-30",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-08-31",
-        "class": "scheduled"
+        "class": "unmarked"
       },
       {
         "date": "2026-09-01",
@@ -2047,20 +2309,31 @@
       },
       {
         "date": "2026-12-09",
-        "class": "manual"
+        "class": "scheduled"
+      },
+      {
+        "date": "2026-12-10",
+        "class": "scheduled"
       }
     ],
+    "definition": "A day (UTC) counts as a day of persistent validation when at least one archived validator run executed that day carries run_trigger=schedule, the marker the validator stamps when the Cloud Scheduler execution of the ksi-validator job starts it. The marker was introduced on 2026-08-31. Runs stamped manual, runs archived before the marker existed (which carry no marker, so how they were started is not recorded in the run itself), and reconstructed history are never counted.",
     "scheduled": {
-      "days": 157,
-      "from": "2026-07-04",
-      "to": "2026-12-08",
-      "meaning": "The scheduled validation job ran unattended on this date at its documented 04:00 UTC cycle and produced per-indicator results. This is the only class that counts as persistent validation."
+      "days": 100,
+      "from": "2026-09-02",
+      "to": "2026-12-10",
+      "meaning": "A validator run on this date carries the run_trigger=schedule marker stamped by the scheduled job. This is the only class that counts as persistent validation, and the same count the Security Decision Record uses."
     },
     "manual": {
-      "days": 2,
+      "days": 0,
+      "from": null,
+      "to": null,
+      "meaning": "Validation ran on this date but every run was stamped as started by hand, outside the scheduled cycle. Not counted as persistent validation."
+    },
+    "unmarked": {
+      "days": 60,
       "from": "2026-07-03",
-      "to": "2026-12-09",
-      "meaning": "Validation ran on this date but was started by hand, outside the scheduled cycle. Not counted as persistent validation."
+      "to": "2026-08-31",
+      "meaning": "Validation ran on this date, but every run was archived before the run_trigger marker was introduced on 2026-08-31, so how it was started is not recorded in the run. Not counted as persistent validation."
     },
     "reconstructed": {
       "days": 171,
@@ -2068,7 +2341,7 @@
       "to": "2026-07-02",
       "meaning": "Status derived after the fact from retained audit evidence. Not the output of validation performed on this date."
     },
-    "total_days_with_evidence": 330,
+    "total_days_with_evidence": 331,
     "gaps": 1
   },
   "certification_data_access": {
@@ -2132,8 +2405,8 @@
   },
   "live_monitoring": {
     "controls_monitored": 46,
-    "controls_passing": 46,
-    "last_validated": "2026-12-09T04:06:54.638669Z"
+    "controls_passing": 45,
+    "last_validated": "2026-12-10T04:06:31.763040Z"
   },
   "metadata": {
     "responsibleOfficial": {
@@ -2142,7 +2415,7 @@
       "email": "security@virtualdojo.com"
     },
     "version": "1.2",
-    "lastUpdated": "2026-12-09T04:12:47.401594+00:00",
+    "lastUpdated": "2026-12-10T04:14:05.336369+00:00",
     "updateSource": "Generated by fedramp-ksi-validator export.certification_package from package.yaml and the automated KSI/FRR validation results."
   },
   "serviceIdentification": {
@@ -2263,6 +2536,12 @@
       "inFedRampScope": true
     }
   ],
+  "completeCertificationPackageOverview": {
+    "machineReadable": "https://trust.virtualdojo.com/api/certification-package/cpo",
+    "humanReadable": "https://trust.virtualdojo.com/reports/cpo",
+    "access": "Sign in required; served to agency, assessor and FedRAMP readers. Sign-ins from .gov and .mil addresses are granted automatically.",
+    "relationship": "This file is the public subset of the Certification Package Overview. The document above is the complete overview."
+  },
   "ZD_frid_retro": "FR2635050861",
   "id_matches_expected": true
 }

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2706858920",
+    "ueiNumber": "ENZ9TL2QBGU6",
+    "providerName": "Daylight Vision, Inc.",
+    "serviceName": "Cyfer for Government",
+    "serviceAcronym": "CYFER-GOV",
+    "serviceDescription": "Cyfer for Government is a cloud-hosted, end-to-end encrypted service for messaging, calling, secure file sharing and collaboration. It is intended for direct use by federal agency staff as part of an agency information system that will receive an agency Authorization to Operate.\n\nAgencies use Cyfer for internal communication and for exchanging messages and files with contractors, other agencies and outside partners where the content is sensitive, including Controlled Unclassified Information. Messages, media and shared files are encrypted on user devices using the IETF Messaging Layer Security standard (RFC 9420). The service does not hold or escrow user private keys and cannot read customer content or files.\n\nCyfer uses hybrid post-quantum cryptography, combining established classical algorithms with the NIST-standardized ML-KEM (FIPS 203) and ML-DSA (FIPS 204), so that both confidentiality and authentication are protected against future quantum attacks, including \"harvest now, decrypt later\" collection.\n\n**Hosting.** Cyfer for Government is a multi-tenant service operated by Daylight Vision, Inc. in its government environments on Microsoft Azure Government and Cloudflare for Government. Each customer tenant is hosted in one of these environments, selected by the customer, and federal customer data is processed and stored only within the environment the customer selects.\n\n**Federation.** Federation is optional and disabled unless the customer enables it. If a customer chooses to federate, its administrators control which external tenants its users may communicate with. For federated conversations, end-to-end encrypted content and the delivery metadata needed to route it are exchanged with the federated tenant's service, which may be operated outside the boundary of this offering. Message and file content remains encrypted end to end and is not readable by either service.\n\nDaylight Vision also operates separate commercial environments for Cyfer; those environments are outside the scope of this offering.",
+    "certificationType": "20x",
+    "website": "https://getcyfer.com",
+    "logo": "https://getcyfer.com/images/cyfer-logo-purple-pink.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "businessCategory": [
+      "Communication",
+      "Collaboration"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://getcyfer.com/resources/trust-center/",
+      "repositoryDescription": "Cyfer trust center: public FedRAMP information, quarterly progress toward FedRAMP Certification, and access to certification data for agency customers.",
+      "authenticationRequired": false
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Primary",
+      "contactEmail": "hello@getcyfer.com"
+    },
+    {
+      "contactType": "Security",
+      "contactEmail": "security@getcyfer.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactEmail": "sales@getcyfer.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Encrypted messaging",
+      "serviceDescription": "End-to-end encrypted one-to-one and group messaging using Messaging Layer Security (RFC 9420)."
+    },
+    {
+      "serviceName": "Encrypted voice and video calling",
+      "serviceDescription": "End-to-end encrypted real-time voice and video calls."
+    },
+    {
+      "serviceName": "Secure file sharing",
+      "serviceDescription": "End-to-end encrypted file sharing inside conversations, with the same access controls and security labels as messages."
+    },
+    {
+      "serviceName": "Security labelling",
+      "serviceDescription": "Marking of messages and files with CUI and Traffic Light Protocol labels, signed by the sender inside the end-to-end encryption. With the label-enforcement add-on, rooms can carry an accreditation: content a room is not accredited for is refused when sent, and withheld on receipt and reported, sealed, to the organization's security officers."
+    },
+    {
+      "serviceName": "Federation",
+      "serviceDescription": "Optional communication with separately administered tenants, disabled by default and restricted to external tenants approved by the customer's administrators."
+    },
+    {
+      "serviceName": "Guest access",
+      "serviceDescription": "Invitation-based access for external parties who do not operate their own tenant."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603087869",
+        "useCase": "Infrastructure and platform hosting for customer tenants that select the Azure Government environment."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2000863987A",
+        "useCase": "Infrastructure and platform hosting for customer tenants that select the Cloudflare for Government environment."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2706858920",
+  "id_matches_expected": true
+}

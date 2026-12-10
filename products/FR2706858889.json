@@ -1,0 +1,65 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Possibilitas LLC (FL)",
+    "ueiNumber": "UE4MGXRPXNM3",
+    "providerName": "Possibilitas LLC",
+    "serviceName": "FamiliaLista",
+    "serviceAcronym": "FL",
+    "serviceDescription": "FamiliaLista gives each person one place for the papers, accounts and wishes their family will need, including a Tribal & Trust Land checklist built on 25 CFR 15.105. If they stop checking in, everything goes automatically to the people they chose; recipients need no account. Federal and state agencies, tribal nations and employers offer FamiliaLista to their people as a benefit through their own sign-up link and see readiness totals only (how many people joined and how many files are complete), never a name or a file. No roster is required and nothing is installed on the organization's devices or network.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
+    "website": "https://familialista.com",
+    "logo": "https://familialista.com/icon-512.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Data Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://familialista.com/trust",
+      "repositoryDescription": "Offering details, guidance for each type of buyer, included services, security overview, documentation and progress toward FedRAMP, TX-RAMP and SOC 2 Type II, updated as each step completes and at least quarterly.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "The Trust Center is public. To request documents such as the SOC 2 Type II report once issued, email frank@familialista.com from your agency or organization address with your name, role and the documents you need."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Frank Flores, Founder",
+      "contactEmail": "frank@familialista.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Frank Flores, Founder",
+      "contactEmail": "frank@familialista.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Member file",
+      "serviceDescription": "Each member keeps papers, notes and wishes in one place, including the Tribal & Trust Land checklist built on 25 CFR 15.105."
+    },
+    {
+      "serviceName": "Check-ins and delivery",
+      "serviceDescription": "Regular check-ins. If they stop, the file goes automatically to the people the member chose. Recipients need no account."
+    },
+    {
+      "serviceName": "Organization sign-up",
+      "serviceDescription": "Each agency, tribe or employer gets its own sign-up link, capped at the seats it funds."
+    },
+    {
+      "serviceName": "Readiness reporting",
+      "serviceDescription": "The organization sees totals only: how many people joined and how many files are complete. Never a name or a file."
+    }
+  ],
+  "ZD_frid_retro": "FR2706858889",
+  "id_matches_expected": false
+}

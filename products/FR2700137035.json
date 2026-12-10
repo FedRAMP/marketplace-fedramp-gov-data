@@ -5,8 +5,8 @@
       "title": "Chief Technology Officer",
       "email": "security@calderapbc.com"
     },
-    "version": "1.1",
-    "lastUpdated": "2026-12-07T15:40:00-08:00",
+    "version": "1.2",
+    "lastUpdated": "2026-12-09T11:30:00-08:00",
     "updateSource": "Faiz Surani, Chief Technology Officer, Caldera PBC"
   },
   "serviceIdentification": {
@@ -35,9 +35,9 @@
         "Trust Center"
       ],
       "url": "https://trust.calderapbc.com",
-      "repositoryDescription": "Caldera’s trust center, hosted by Vanta. It holds our FedRAMP certification package documents, SOC 2 Type II report, security policies, subprocessor list, and the current status of our security controls.",
+      "repositoryDescription": "Caldera’s trust center, hosted by Vanta. It holds our FedRAMP Certification Report and certification package documents, SOC 2 Type II report, security policies, subprocessor list, and the current status of our security controls.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Request access at trust.calderapbc.com to view our FedRAMP certification package documents, SOC 2 Type II report, and supporting materials. FedRAMP and federal agency personnel are granted access without signing an NDA."
+      "accessRequestInstructions": "Request access at trust.calderapbc.com to view our FedRAMP Certification Report and certification package documents, SOC 2 Type II report, and supporting materials. FedRAMP and federal agency personnel are granted access without signing an NDA."
     },
     "additionalRepositories": [
       {
@@ -68,11 +68,13 @@
     {
       "serviceName": "Research",
       "serviceDescription": "Research across statutes, codes, and regulations, case law, and documents an agency uploads, with answers that cite their sources. Includes drafting memos and reports from research results.",
+      "dateAvailable": "2026-12-08",
       "securityCategory": "Low"
     },
     {
       "serviceName": "Public Records",
       "serviceDescription": "Handling of public records requests: intake and scoping, collecting and reviewing responsive records, redaction of documents, email, audio, and video, and preparing the release with its response letter and withholding log.",
+      "dateAvailable": "2026-12-08",
       "securityCategory": "Low"
     }
   ],
@@ -126,10 +128,11 @@
     ]
   },
   "certificationProgress": {
-    "status": "Mesa is listed on the FedRAMP Marketplace in the Initial Implementation phase, and Caldera is pursuing FedRAMP 20x Class A certification for it.",
+    "status": "Mesa is FedRAMP 20x Class A certified.",
     "certificationPath": "Program",
     "certificationClass": "Class A",
-    "lastUpdated": "2026-12-07",
+    "certificationDate": "2026-12-08",
+    "lastUpdated": "2026-12-09",
     "milestones": [
       {
         "title": "SOC 2 Type II report issued",
@@ -156,7 +159,13 @@
       },
       {
         "title": "FedRAMP 20x Class A certification package submitted",
-        "status": "planned"
+        "status": "completed"
+      },
+      {
+        "title": "FedRAMP 20x Class A certification granted",
+        "status": "completed",
+        "date": "2026-12-08",
+        "detail": "FedRAMP’s review found no outstanding findings. Mesa is now in the Ongoing Certification phase."
       }
     ]
   },

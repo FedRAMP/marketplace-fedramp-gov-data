@@ -1,0 +1,104 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FRPlaceholder",
+    "ueiNumber": "CK7JTFMAM9V5",
+    "providerName": "Fortra, LLC",
+    "serviceName": "Fortra Mission Forge",
+    "serviceAcronym": "MISSIONFORGE",
+    "serviceDescription": "Fortra Mission Forge is a government-only software-as-a-service platform hosted in AWS GovCloud. It provides centralized tenant administration, identity and access management, and supporting audit and event logging, together with the Data Classification Suite (DCS) for classifying and labeling sensitive information across email, documents, and supported Microsoft 365 environments.",
+    "certificationType": "Rev5",
+    "website": "https://www.fortra.com/solutions/industries/government",
+    "logo": "https://static.fortra.com/assets/brand/logos/primary/fortra-black/fortra-logo-fortra-black.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Data Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.fedramp.fortra.com/",
+      "repositoryDescription": "FedRAMP Trust Center",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Fortra Mission Forge certification information is made available through the Fortra Government Solutions Trust Center, hosted on the RegScale platform.\n\nPublicly releasable information is accessible through the Trust Center without authentication. Access to restricted certification materials, including the System Security Plan, security assessment documentation, and supporting evidence, is provided to authorized federal agencies, FedRAMP representatives, assessors, and other eligible parties.\n\nIndividuals requesting restricted materials may submit an access request through the Trust Center. Once access is approved, authorized users can authenticate to the Trust Center and retrieve the materials available to their assigned access level.\n\nThe Trust Center is accessible at https://trust.fedramp.fortra.com/.",
+      "sharingDecisionPolicy": "Fortra Government Solutions determines access to restricted Mission Forge certification materials based on the requester's identity, organizational affiliation, legitimate business or government purpose, and need for the requested information.\n\nAuthorized federal agency representatives, FedRAMP personnel, designated independent assessors, and other eligible parties may be granted access to certification materials appropriate to their responsibilities.\n\nAccess requests are evaluated according to established information-sharing and security requirements. Access is limited to the materials appropriate for the requester's authorized purpose.\n\nMaterials designated for public release are made available without individual approval. Restricted materials are provided through controlled Trust Center access to protect sensitive security information while supporting federal assessment, authorization, procurement, and oversight activities."
+    },
+    "nextOngoingCertificationReportDate": "2027-04-02",
+    "significantChangeNotificationMechanism": {
+      "description": "Significant changes are evaluated against the CR26 change types, approved in-app, and notified to each recorded recipient (FedRAMP, agencies) with per-recipient delivery state. Every CR26 notification window is tracked as a business-day obligation with automated reminders; late notices are permanently flagged in the history and audit feeds.",
+      "historyFeed": "https://trust.fedramp.fortra.com/api/v1/fedramp/20x/systems/missionforge/scn.json",
+      "auditRecords": "https://trust.fedramp.fortra.com/api/v1/fedramp/20x/systems/missionforge/scn-audit.json"
+    },
+    "specificServicesNarrative": "Provides centralized tenant administration, user provisioning, single sign-on, multifactor authentication configuration, API key management, and identity integration. Supporting audit and event logging is provided through the Event Fusion Center (EFC), which aggregates platform activity and configuration events.\n\nSecurity objectives: Support controlled access to Mission Forge applications and administrative functions, protect identity and tenant configuration information, and maintain audit records that support accountability and investigation of platform activity.\n\nData Classification Suite (DCS)\n\nProvides classification and labeling capabilities for sensitive information across email, documents, and supported Microsoft Office and Microsoft 365 environments. These capabilities support the application of organizational classification policies within supported user workflows.\n\nSecurity objectives: Support consistent identification and labeling of sensitive information, communicate information sensitivity to users, and support handling decisions in accordance with organizational classification policies.\n\nSystem-level security categorization\n\nConfidentiality: High.\nIntegrity: High.\nAvailability: Moderate.\nOverall system impact level: High.",
+    "agencyUseCases": {
+      "useCases": [
+        {
+          "kind": "direct",
+          "definition": "Direct Use: the product is used directly by agency customers for integration into a federal information system and will receive an agency Authorization to Operate."
+        }
+      ]
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Technical",
+      "contactName": "Drew Ellis",
+      "contactEmail": "drew.ellis@fortra.com",
+      "contactPhone": "9522085667"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Mark Bell",
+      "contactEmail": "govsales@fortra.com",
+      "contactPhone": "2105826105"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Chris Refkin",
+      "contactEmail": "chris.reffkin@fortra.com"
+    }
+  ],
+  "assessor": {
+    "name": "Schellman",
+    "assessorID": "136571"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Mission Forge Platform",
+      "dateAvailable": "2027-03-01",
+      "securityCategory": "High",
+      "serviceDescription": "Shared tenant administration, user provisioning, single sign-on, multifactor authentication configuration, identity integration, and API key management. Supporting audit and event logging is provided through the Event Fusion Center. This service is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
+    },
+    {
+      "serviceName": "Data Classification Suite (DCS)",
+      "dateAvailable": "2027-03-01",
+      "securityCategory": "High",
+      "serviceDescription": "Classification and labeling of sensitive information across email, documents, and supported Microsoft Office and Microsoft 365 environments. This service is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
+    },
+    {
+      "serviceName": "Event Fusion Center (EFC)",
+      "dateAvailable": "2027-03-01",
+      "securityCategory": "High",
+      "serviceDescription": "Event Fusion Center provides centralized audit and event logging for Fortra Mission Forge. It aggregates activity and configuration data from across the platform to support auditability and review of system activity. EFC is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
+    }
+  ],
+  "packageMetadata": {
+    "accountableOfficial": {
+      "name": "Drew Ellis",
+      "title": "Compliance Program Strategist (Program Owner)",
+      "email": "drew.ellis@fortra.com",
+      "phone": "9522085667"
+    },
+    "version": 17,
+    "lastUpdated": "2026-12-09T01:34:01.673009+00:00",
+    "sourceOfUpdate": "csp:cpo"
+  },
+  "ZD_frid_retro": "FR2706858910",
+  "id_matches_expected": false
+}

@@ -1,9 +1,9 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "lastUpdate": {
-    "version": "1.6",
-    "lastUpdateDate": "2026-11-30",
-    "updateSource": "BuildOps Security team. FedRAMP 20x Class A Certification Package Overview, prepared from the BuildOps SOC 2 Type II report (Security criteria; period 2026-03-31 to 2026-06-30; Cyber Crest CPA Services, LLC; report dated 2026-08-31), the BuildOps Trust Center subprocessor list, BuildOps' approved policy set, and answers from BuildOps DevOps (2026-11-18). The system boundary matches the SOC 2 Type II system boundary. Version 1.6 (2026-11-30): next Ongoing Certification Report 2027-02-26 for submission on 2026-12-01. Version 1.5 (2026-11-30): FedRAMP ID FR2704861270 recorded (FedRAMP Marketplace listing published at Initial Implementation, 2026-11-30); UEI N9JQYHNTTDA5 (SAM.gov) and the federal sales contact (federal@buildops.com) recorded (2026-11-19). Version 1.4 (2026-11-18): public FedRAMP information and this Certification Package Overview hosted in BuildOps' public GitHub repository (https://github.com/BuildOps-Internal/fedramp-marketplace); AWS US East/West listed as a FedRAMP Certified third-party information resource (AGENCYAMAZONEW). Version 1.3 (2026-11-18): next Ongoing Certification Report 2027-03-12 for a target submission of 2026-12-15. Version 1.2 (2026-11-18): FedRAMP contact changed to the FedRAMP Security Inbox (fedramp@buildops.com); 20 services named as on the BuildOps status page; 46 information resources (adds Amazon Cognito, Apryse and CKEditor); AI features opt-in only for federal agency tenants; all customer data stored in the United States; next SOC 2 Type II examination period and signed engagement letter; bridge letter signed by the Director of IT and Information Security; Analytics business category added; public FedRAMP section in the Trust Center; FedRAMP Marketplace listing request filed 2026-11-18 (FedRAMP ticket #70511). Companion document: BuildOps 20x Class A Security Decision Record, version 1.44."
+    "version": "1.7",
+    "lastUpdateDate": "2026-12-09",
+    "updateSource": "BuildOps Security team. FedRAMP 20x Class A Certification Package Overview, prepared from the BuildOps SOC 2 Type II report (Security criteria; period 2026-03-31 to 2026-06-30; Cyber Crest CPA Services, LLC; report dated 2026-08-31), the BuildOps Trust Center subprocessor list, BuildOps' approved policy set, and answers from BuildOps DevOps (2026-11-18). The system boundary matches the SOC 2 Type II system boundary. Version 1.7 (2026-12-09): policy and procedure index added (relevantPolicies, CDS-CSO-IRP), including the Incident Response Plan Addendum; bridge letter dates updated to the signed 2026-12-09 letter; human-readable version regenerated from this JSON. Version 1.6 (2026-11-30): next Ongoing Certification Report 2027-02-26 for submission on 2026-12-01. Version 1.5 (2026-11-30): FedRAMP ID FR2704861270 recorded (FedRAMP Marketplace listing published at Initial Implementation, 2026-11-30); UEI N9JQYHNTTDA5 (SAM.gov) and the federal sales contact (federal@buildops.com) recorded (2026-11-19). Version 1.4 (2026-11-18): public FedRAMP information and this Certification Package Overview hosted in BuildOps' public GitHub repository (https://github.com/BuildOps-Internal/fedramp-marketplace); AWS US East/West listed as a FedRAMP Certified third-party information resource (AGENCYAMAZONEW). Version 1.3 (2026-11-18): next Ongoing Certification Report 2027-03-12 for a target submission of 2026-12-15. Version 1.2 (2026-11-18): FedRAMP contact changed to the FedRAMP Security Inbox (fedramp@buildops.com); 20 services named as on the BuildOps status page; 46 information resources (adds Amazon Cognito, Apryse and CKEditor); AI features opt-in only for federal agency tenants; all customer data stored in the United States; next SOC 2 Type II examination period and signed engagement letter; bridge letter signed by the Director of IT and Information Security; Analytics business category added; public FedRAMP section in the Trust Center; FedRAMP Marketplace listing request filed 2026-11-18 (FedRAMP ticket #70511). Companion document: BuildOps 20x Class A Security Decision Record, version 1.44."
   },
   "serviceIdentification": {
     "fedRampPackageId": "FR2704861270",
@@ -58,7 +58,7 @@
         "url": "https://trust.buildops.com/resources",
         "authenticationRequired": true,
         "accessRequestInstructions": "Request access through the Trust Center access request form (see Trust Center instructions above).",
-        "repositoryDescription": "SOC 2 Type II report (period 2026-03-31 to 2026-06-30) and management bridge letter (2026-07-01 to submission), remediation evidence for the four SOC 2 exceptions, penetration test summary, BuildOps security policies, the Security Decision Record, and this Certification Package Overview in human-readable and JSON formats."
+        "repositoryDescription": "SOC 2 Type II report (period 2026-03-31 to 2026-06-30) and management bridge letter (2026-07-01 to 2026-12-09), remediation evidence for the four SOC 2 exceptions, penetration test summary, BuildOps security policies, the Security Decision Record, and this Certification Package Overview in human-readable and JSON formats."
       },
       {
         "repositoryType": [
@@ -126,9 +126,9 @@
     "assessmentPeriod": "2026-03-31 to 2026-06-30",
     "assessmentDate": "2026-08-31",
     "assessmentResult": "Unqualified opinion: controls were suitably designed and operated effectively throughout the period. 4 exceptions noted, each with a documented management response and remediation: (1) security awareness training not completed within 30 days of hire for 5 of 15 sampled new hires and 3 of 5 new contractors - now enforced by automatic account disablement at day 30; (2) one of 7 critical vendors reviewed without PCI DSS documentation - Attestation of Compliance obtained and vendor template updated; (3) written password policy differed from enforced AWS and Okta settings - policy revised to NIST SP 800-63B and settings reconciled; (4) GuardDuty Runtime Monitoring not enabled for ECS on AWS Fargate - runtime monitoring now provided by the Datadog agent.",
-    "assessmentSummary": "No significant security incidents, data breaches, or material service disruptions affecting user entities occurred during the period (SOC 2 Type II, Section 3.8). A management bridge letter signed by BuildOps' Director of IT and Information Security covers 2026-07-01 to the submission date. Evidence of management's remediation for each of the four exceptions is available to agencies through the Trust Center or on request.",
+    "assessmentSummary": "No significant security incidents, data breaches, or material service disruptions affecting user entities occurred during the period (SOC 2 Type II, Section 3.8). A management bridge letter dated 2026-12-09, signed by Bob Motamede for BuildOps management, covers 2026-07-01 to 2026-12-09. Evidence of management's remediation for each of the four exceptions is available to agencies through the Trust Center or on request.",
     "assessmentReport": "Complete SOC 2 Type II report and bridge letter are on the BuildOps Trust Center (https://trust.buildops.com/resources), available on request.",
-    "nextAssessmentSchedule": "Next SOC 2 Type II examination (Security criteria) by CyberCrest Controls covers 2026-08-31 to 2027-08-30, under a signed engagement letter; the report is expected between late October and early November 2027. The management bridge letter covers the time from the end of the current report (2026-06-30) until that report is issued. SOC 2 Type II examinations are performed annually."
+    "nextAssessmentSchedule": "Next SOC 2 Type II examination (Security criteria) by CyberCrest Controls covers 2026-08-31 to 2027-08-30, under a signed engagement letter; the report is expected between late October and early November 2027. SOC 2 Type II examinations are performed annually."
   },
   "certifiedServices": [
     {
@@ -584,6 +584,213 @@
       }
     ]
   },
+  "relevantPolicies": [
+    {
+      "policyName": "Access Control Policy",
+      "fileName": "Access Control Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Limits access to information, systems, networks and facilities to authorized parties.",
+      "wordCount": 1956,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-10-05",
+      "relatedFedRampPractices": [
+        "KSI-IAM-AAM",
+        "KSI-IAM-APM"
+      ]
+    },
+    {
+      "policyName": "Business Continuity and Disaster Recovery Plan",
+      "fileName": "Business Continuity and Disaster Recovery Plan.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Prepares BuildOps for extended service outages and restoring service.",
+      "wordCount": 2593,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-05-30",
+      "relatedFedRampPractices": [
+        "CDS-CSO-AVR"
+      ]
+    },
+    {
+      "policyName": "Data Management Policy",
+      "fileName": "Data Management Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Classification, protection, retention and secure disposal of information.",
+      "wordCount": 1509,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-SVC-SIN"
+      ]
+    },
+    {
+      "policyName": "Human Resource Security Policy",
+      "fileName": "Human Resource Security Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Security requirements, responsibilities and suitability of personnel and contractors.",
+      "wordCount": 824,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Incident Response Plan",
+      "fileName": "Incident Response Plan.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Managing information security incidents and events, with guidance for responders.",
+      "wordCount": 2362,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "IEC-CSO-EFR",
+        "IEC-CSO-IIR",
+        "IEC-CSO-OIR",
+        "IEC-CSO-FIR",
+        "IEC-CSO-DPR",
+        "IEC-CSO-EFI",
+        "KSI-INR-RIR"
+      ]
+    },
+    {
+      "policyName": "Risk Management Policy",
+      "fileName": "Risk Management Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Method for assessing and managing information security risks.",
+      "wordCount": 2577,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "FRC-CSO-MRA"
+      ]
+    },
+    {
+      "policyName": "Asset Management Policy",
+      "fileName": "Asset Management Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Identifying organizational assets and assigning protection responsibilities.",
+      "wordCount": 525,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-PIY-GIV",
+        "MAS-CSO-IIR"
+      ]
+    },
+    {
+      "policyName": "Code of Conduct",
+      "fileName": "Code of Conduct.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Standard of conduct for employees, customers and vendors.",
+      "wordCount": 1055,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": []
+    },
+    {
+      "policyName": "Cryptography Policy",
+      "fileName": "Cryptography Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Use of cryptography and protection of cryptographic keys through their lifecycle.",
+      "wordCount": 392,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-SVC-SIN"
+      ]
+    },
+    {
+      "policyName": "Information Security Roles and Responsibilities",
+      "fileName": "Information Security Roles and Responsibilities.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Information security roles and responsibilities within BuildOps.",
+      "wordCount": 874,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "FRC-CSO-MRA"
+      ]
+    },
+    {
+      "policyName": "Information Security Policy",
+      "fileName": "Information Security Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Acceptable use and protection of BuildOps information and assets.",
+      "wordCount": 2378,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Physical Security Policy",
+      "fileName": "Physical Security Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Preventing unauthorized physical access to information and facilities.",
+      "wordCount": 697,
+      "currentVersion": "3.0",
+      "lastUpdated": "2026-12-09",
+      "relatedFedRampPractices": []
+    },
+    {
+      "policyName": "Secure Development Policy",
+      "fileName": "Secure Development Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Security in the development lifecycle of applications and systems.",
+      "wordCount": 902,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-CMT-LMC",
+        "VDR-CSO-DET"
+      ]
+    },
+    {
+      "policyName": "Third-Party Management Policy",
+      "fileName": "Third-Party Management Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Protection of data and assets shared with or managed by suppliers.",
+      "wordCount": 1264,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "MAS-CSO-IIR"
+      ]
+    },
+    {
+      "policyName": "Operations Security Policy",
+      "fileName": "Operations Security Policy.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "Correct and secure operation of information processing systems.",
+      "wordCount": 3164,
+      "currentVersion": "Latest approved version",
+      "lastUpdated": "2026-01-08",
+      "relatedFedRampPractices": [
+        "KSI-CMT-LMC",
+        "VDR-CSO-DET",
+        "VDR-TFR-PVR"
+      ]
+    },
+    {
+      "policyName": "Incident Response Plan Addendum: FedRAMP Incident Evaluation and Reporting",
+      "fileName": "BuildOps_IR_Plan_Addendum_FedRAMP_Incident_Reporting_v1.0.pdf",
+      "location": "https://trust.buildops.com/resources (request access)",
+      "summary": "FedRAMP incident evaluation, PAIN rating, Initial, Ongoing and Final Incident Reports, and review of effectiveness.",
+      "wordCount": 1708,
+      "currentVersion": "1.0",
+      "lastUpdated": "2026-10-16",
+      "relatedFedRampPractices": [
+        "IEC-CSO-EFR",
+        "IEC-CSO-DPR",
+        "IEC-CSO-EFI",
+        "IEC-CSO-IIR",
+        "IEC-CSO-OIR",
+        "IEC-CSO-FIR",
+        "KSI-INR-RIR"
+      ]
+    }
+  ],
   "ZD_frid_retro": "FR2704861270",
   "id_matches_expected": true
 }
