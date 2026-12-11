@@ -119,6 +119,22 @@
       ]
     },
     {
+      "serviceName": "Agent SDK / Deployed Agents (@grok/agent-sdk)",
+      "serviceDescription": "Agent SDK / Deployed Agents (@grok/agent-sdk, formerly @cursor/bdk) lets teams define, test, evaluate, and deploy versioned Markdown and TypeScript agents on provider-managed hosting or customer infrastructure across HTTP, Slack, GitHub, and MCP channels. Hosted deployments run inside the assessed production AWS accounts and runner infrastructure with no-training Privacy Mode and customer-configured egress allowlists.",
+      "dateAvailable": "2026-10-23",
+      "serviceUrl": "https://docs.grok.com/build/agents-window/agent-sdk",
+      "securityCategory": "Agency Determined",
+      "includedInMinimumAssessmentScope": true,
+      "supportingCapabilities": [
+        "Versioned Markdown and TypeScript agent projects",
+        "Provider-managed hosting (Deployed Agents)",
+        "Self-hosted local and server runtimes",
+        "HTTP, Slack, GitHub, and Teams channels",
+        "Named deployment secrets and egress allowlists",
+        "Trajectory evaluations and OpenTelemetry export"
+      ]
+    },
+    {
       "serviceName": "Grok Bot",
       "serviceDescription": "Grok Bot provides AI teammates that work across connected tools using isolated cloud computers, carry tasks from start to finish, and continue working when users are away.",
       "dateAvailable": "2026-08-10",
@@ -198,9 +214,9 @@
   ],
   "documentationOverview": {
     "status": "Ongoing Certification",
-    "version": "2026-12-07",
-    "lastUpdated": "2026-12-07T17:00:00Z",
-    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. This revision updates the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor). The December 15, 2026 Quarterly Review target is retained from the existing provider schedule. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN's Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
+    "version": "2026-12-10",
+    "lastUpdated": "2026-12-10T23:45:00Z",
+    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. The December 10, 2026 revision adds Agent SDK / Deployed Agents (@grok/agent-sdk) as a listed service running on the already-assessed production AWS accounts and runner infrastructure with no new subprocessors. The December 7, 2026 revision updated the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor) and retained the December 15, 2026 Quarterly Review target. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN's Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
     "responsibleOfficial": {
       "name": "Ethan Troy",
       "title": "Senior Security Engineer",
@@ -256,7 +272,7 @@
     "assessorID": "138665"
   },
   "classCProgress": {
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-10",
     "certificationStatus": "Grok Build (formerly Cursor Commercial Platform) became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace. Class C certification is in progress and has not been granted.",
     "goal": "Obtain FedRAMP 20x Class C certification for Grok Build (formerly Cursor Commercial Platform) and Grok Bot and maintain ongoing certification reporting and quarterly reviews.",
     "updateCadence": "Updated at least quarterly and after each Quarterly Review.",

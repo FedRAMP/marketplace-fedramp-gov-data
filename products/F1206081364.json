@@ -1,13 +1,14 @@
 {
   "serviceIdentification": {
     "fedRampPackageId": "F1206081364",
-    "providerName": "Google",
+    "ueiNumber": "NQV3T7DDKNT6",
     "serviceName": "Google Workspace",
-    "serviceAcronym": "Google Workspace",
-    "serviceDescription": "Google Workspace (formerly G Suite) is comprised of Google’s multi-tenant public and hybrid cloud instances and leverages Google Services.\n\n** The entire authorized security boundary of Google Services is documented, assessed, and managed against the FedRAMP High baseline of security and privacy controls. Services that are denoted with an asterisk (*) do not meet the SA-9(5) requirement. Please review the JAB P-ATO letter for more information.",
+    "serviceDescription": "Google Workspace is a cloud-based productivity and collaboration suite offered as a Software-as-a-Service (SaaS) in a multi-tenant cloud computing environment, leveraging the FedRAMP-authorized Google Services infrastructure (Package ID FR1805751477). Google Workspace includes online messaging, document creation, file storage, video conferencing, enterprise search, administration, and AI-powered collaboration applications available to government agencies, businesses, schools, and other entities. The entire authorized security boundary of Google Workspace is documented, assessed, and managed against the FedRAMP High baseline of security and privacy controls. Services that are denoted with an asterisk (*) do not meet the SA-9(5) requirement. Please review the JAB P-ATO letter for more information.",
+    "providerName": "Google",
+    "serviceAcronym": "GWS",
     "certificationType": "Rev5",
     "website": "https://workspace.google.com/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Google%20Logo.png"
+    "logo": "https://www.gstatic.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"
   },
   "serviceProperties": {
     "serviceType": [
@@ -17,614 +18,153 @@
     "businessCategory": [
       "Collaboration",
       "Communication"
-    ]
+    ],
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://knowledge.workspace.google.com/admin/compliance/google-workspace-fedramp-configuration-guide",
+      "repositoryDescription": "Official administrative configuration guide for implementing and managing FedRAMP High security, data region, and compliance settings in Google Workspace.",
+      "authenticationRequired": false
+    }
   },
   "contactInformation": [
     {
       "contactType": "Security",
-      "contactEmail": "fedramp+workspace@google.com"
+      "contactName": "Google FedRAMP Security Team",
+      "contactEmail": "fedramp+workspace@google.com",
+      "contactPhone": "650-253-0000"
     },
     {
-      "contactType": "Sales"
+      "contactType": "Sales",
+      "contactName": "Google FedRAMP Sales Team",
+      "contactEmail": "fedramp@google.com",
+      "contactPhone": "650-253-0000"
     }
   ],
   "assessor": {
     "name": "Coalfire Systems, Inc.",
     "assessorID": "138514"
   },
-  "thirdPartyInformationResources": {
-    "certified": [
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2335047392",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2307441316",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1302201919",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1726637760",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2431264500",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2330939028",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1908649566",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2527132001",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1814168113",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1923743650A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2025827270",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1916254386",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2000939520",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2009476860A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2530025267",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2330728655",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2309544938",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2000863987A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2306445868",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2325657620",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1915750265",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2200507410",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1308202329",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2416263030",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1807853629A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2324740262",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1834740315",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2023864279A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2112152882",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1606087903A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2100845343",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2414718666",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2432940371",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1609267945",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1605027893",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1823149273",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2016962740",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1827963145",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2510664395",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1834348080",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1918150046",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2411959145",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2521554684",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1919750997",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2135040486",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1831429369",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1718334757",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1512017638",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2017257053",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1724526654",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2027958176",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2128462521",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2406453618",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2218073444",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2226144516",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2332364851",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2119265538",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2105946715",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1607057910",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2131856836",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2526948870",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2310974411",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2235229299",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1818240234",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2516365096",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2113157410",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1924942935",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1606097904A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2102031769",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1931476240",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2209555576",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2425742814",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1821062403",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2214346691",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1919071020A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2033152148",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1823447014",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1809360201",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1809360202A",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2230451369",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2213722684",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1607197917",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2314156865",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2130949241",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1918740338",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2134635186",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2213647361",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1912051231",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1814276801",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2118555665",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2009746321",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2125561001",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1817874315",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2525556241XM",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1804557312",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2433985791",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2401742096",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2103344623",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2113557839",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1821856903",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR1720454205",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2219763604",
-        "useCase": ""
-      }
-    ]
-  },
   "certifiedServices": [
     {
-      "serviceName": "*Appsheet",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "AppSheet (excluding Tables)",
+      "serviceDescription": "No-code application development platform for building custom mobile and web apps and automated workflows from cloud data sources, excluding Tables."
     },
     {
-      "serviceName": "Admin SDK: Admin Settings API, Apps Email Audit API, Calendar Resource API, Directory API (replaced Provisioning API), Domain Shared Contacts API, Email Settings API, Enterprise License Manager API, Groups Migration API, Groups Settings API, Reports API, Reseller API",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Gemini app*",
+      "serviceDescription": "Standalone enterprise generative AI chat application providing conversational assistance, research, and content creation with Workspace enterprise data protections."
     },
     {
-      "serviceName": "Android and Chrome Device Management",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Calendar",
-      "serviceDescription": "",
-      "dateAvailable": "2024-08-16"
-    },
-    {
-      "serviceName": "Chrome Sync (Google Workspace for Education domains only)",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Classroom",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Cloud Search (including 3P)",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Contacts",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Directory Sync",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Docs",
-      "serviceDescription": "",
-      "dateAvailable": "2024-03-13"
-    },
-    {
-      "serviceName": "Docs APIs: Apps Activity API, Calendar API, Contacts API, Drive REST API (replaced Documents List API), Gmail",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Drawings",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Drive",
-      "serviceDescription": "",
-      "dateAvailable": "2024-03-13"
-    },
-    {
-      "serviceName": "Forms",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Gemini App",
-      "serviceDescription": "",
-      "dateAvailable": "2026-04-28"
-    },
-    {
-      "serviceName": "Gemini for Workspace",
-      "serviceDescription": "",
-      "dateAvailable": "2025-03-27"
+      "serviceName": "Gemini in Workspace",
+      "serviceDescription": "Integrated suite of generative AI capabilities embedded across Google Workspace applications including Gmail, Docs, Drive, Sheets, Slides, and Meet."
     },
     {
       "serviceName": "Gmail",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceDescription": "Enterprise cloud email service providing secure messaging, anti-phishing and malware protection, search, and administrative compliance controls."
     },
     {
-      "serviceName": "Google Chat",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Calendar",
+      "serviceDescription": "Cloud-based scheduling and time-management application for creating events, managing shared calendars, and booking organizational resources."
     },
     {
-      "serviceName": "Google Drive for Work",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Chat (including Google Drive Bot and Meet Bot)",
+      "serviceDescription": "Enterprise team messaging and collaboration platform supporting direct messages, spaces, and integrated Google Drive and Meet bots."
     },
     {
-      "serviceName": "Google Meet",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Classroom*",
+      "serviceDescription": "Web-based learning management platform enabling educators and students to organize classes, distribute and grade assignments, and collaborate in Google Workspace."
     },
     {
-      "serviceName": "Google Meet - Livestream",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Cloud Search (excluding Cloud Search Platform)*",
+      "serviceDescription": "Enterprise search service indexing and searching across Google Workspace apps and integrated third-party repositories via connectors, excluding standalone Cloud Search Platform."
     },
     {
-      "serviceName": "Google Tasks",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Contacts*",
+      "serviceDescription": "Cloud-based contact management application for storing, organizing, and sharing personal and organizational contact records across Google Workspace."
+    },
+    {
+      "serviceName": "Google Docs",
+      "serviceDescription": "Cloud-based word processing application supporting real-time collaborative document authoring, commenting, formatting, and version history."
+    },
+    {
+      "serviceName": "Google Drawings*",
+      "serviceDescription": "Web-based diagramming and vector drawing application integrated with Google Drive for collaboratively creating flowcharts, diagrams, and graphics."
+    },
+    {
+      "serviceName": "Google Drive",
+      "serviceDescription": "Cloud file storage, synchronization, and sharing platform supporting My Drive, Shared Drives, and granular enterprise access controls."
+    },
+    {
+      "serviceName": "Google Endpoint Management (Android and Chrome Device Management)*",
+      "serviceDescription": "Endpoint management service for configuring, securing, and enforcing administrative policies on Android and ChromeOS devices across a domain."
+    },
+    {
+      "serviceName": "Google Forms",
+      "serviceDescription": "Web-based survey, quiz, and data collection application for creating custom forms and aggregating responses in real time."
+    },
+    {
+      "serviceName": "Google Groups*",
+      "serviceDescription": "Mailing list, discussion forum, and access-control group service enabling users to communicate and manage shared permissions across Google Workspace."
+    },
+    {
+      "serviceName": "Google Keep",
+      "serviceDescription": "Cloud-based note-taking application for creating, organizing, and sharing text notes, checklists, voice memos, and images across devices."
+    },
+    {
+      "serviceName": "Google Meet (excluding Live Streaming)",
+      "serviceDescription": "Enterprise video conferencing and real-time collaboration service supporting encrypted meetings, recordings, transcripts, polls, and Q&A, excluding live streaming."
+    },
+    {
+      "serviceName": "Google Sheets",
+      "serviceDescription": "Cloud-based spreadsheet application supporting real-time collaborative editing, formulas, pivot tables, automation, and data visualization."
+    },
+    {
+      "serviceName": "Google Sites",
+      "serviceDescription": "Cloud-based website builder enabling teams to create, collaborate on, and publish internal intranets and project sites integrated with Google Drive."
+    },
+    {
+      "serviceName": "Google Slides",
+      "serviceDescription": "Cloud-based presentation application supporting real-time collaborative slide authoring, visual design, commenting, and presenting."
+    },
+    {
+      "serviceName": "Google Tasks*",
+      "serviceDescription": "Task and to-do list management application integrated across Gmail, Calendar, and Google Workspace for tracking personal and assigned action items."
+    },
+    {
+      "serviceName": "Google Vault",
+      "serviceDescription": "Information governance, retention, legal hold, eDiscovery, and export service for archiving and auditing Google Workspace organizational data."
     },
     {
       "serviceName": "Google Vids",
-      "serviceDescription": "",
-      "dateAvailable": "2025-06-17"
+      "serviceDescription": "AI-powered video creation and editing application in Google Workspace for collaboratively storyboarding, recording, and producing work videos."
     },
     {
-      "serviceName": "Google Workspace Security Center (for Google Workspace Enterprise and Google Workspace Enterprise for Education domains only)",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Voice*",
+      "serviceDescription": "Cloud-based business telephony service providing managed phone numbers, VoIP calling, voicemail transcription, and messaging integrated with Google Workspace."
     },
     {
-      "serviceName": "Groups for Business",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Workspace Migrate*",
+      "serviceDescription": "Administrative data migration platform assessing, mapping, and migrating large-scale email, calendar, file, and permission datasets into Google Workspace."
     },
     {
-      "serviceName": "Jamboard",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Google Workspace Security Center (Enterprise and Education)*",
+      "serviceDescription": "Centralized security analytics, health monitoring, and threat investigation console for Google Workspace Enterprise and Education administrators."
     },
     {
-      "serviceName": "Keep",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "New Sites",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "REST API (replaced Email Migration API), Sheets API, Sites API, Tasks API",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Secure LDAP",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Sheets",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Sites Classic",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Slides",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Vault",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
-    },
-    {
-      "serviceName": "Voice",
-      "serviceDescription": "",
-      "dateAvailable": "2021-11-08"
+      "serviceName": "Secure LDAP*",
+      "serviceDescription": "Cloud-based LDAP service authenticating, authorizing, and running directory lookups for LDAP-based applications and infrastructure against Cloud Identity or Workspace."
     }
   ],
+  "responsibleOfficial": {
+    "name": "Chris DeRusha",
+    "title": "Director, Google Cloud",
+    "email": "fedramp-conmon-external@google.com",
+    "contactPhone": "650-253-0000"
+  },
+  "version": "1.0.0",
+  "lastUpdate": "2026-12-03T17:11:48Z",
+  "sourceOfUpdate": "Google FedRAMP Compliance Team",
   "ZD_frid_retro": "F1206081364",
   "id_matches_expected": true
 }
