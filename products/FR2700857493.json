@@ -6,18 +6,20 @@
       "title": "Senior Director, Security GRC and Program Management",
       "email": "GRC@samsara.com"
     },
-    "version": "1.0.1",
-    "lastUpdated": "2026-10-21T00:00:00Z",
+    "version": "1.4.0",
+    "lastUpdated": "2026-12-11T14:00:00Z",
     "updateSource": "Samsara Security GRC (manual update)"
   },
   "serviceIdentification": {
+    "fedRampPackageId": "FR2700857493",
+    "ueiNumber": "H68QKF2A5XE1",
     "providerName": "Samsara Inc.",
     "serviceName": "Samsara Connected Operations Cloud",
     "serviceAcronym": "COC",
-    "serviceDescription": "The Samsara Connected Operations Cloud is a software-as-a-service platform that connects vehicles, equipment, sites, and workers to provide real-time operational visibility. Samsara IoT devices, including vehicle gateways, dash cameras, and environmental sensors, transmit data to the cloud platform, where customers use applications for fleet telematics, video-based safety, equipment monitoring, driver workflows, and regulatory compliance. The platform provides dashboards, alerting, reporting, and open APIs for integration with customer systems.",
+    "serviceDescription": "The Samsara Connected Operations Cloud is a software-as-a-service platform that connects vehicles, equipment, sites and workers to give customers real-time operational visibility. Samsara IoT devices (vehicle gateways, dash cameras and environmental sensors) send data to the cloud platform, where customers use applications for fleet telematics, video-based safety, equipment monitoring, driver workflows and regulatory compliance through dashboards, alerting, reporting and open APIs. The platform is hosted on Amazon Web Services: AWS is responsible for the physical infrastructure and Samsara for the system deployed on it.",
     "certificationType": "20x",
-    "fedRampPackageId": "SAMSARA-COC",
-    "ueiNumber": "",
+    "certificationPath": "Program",
+    "certificationClass": "A",
     "website": "https://www.samsara.com/resources/connected-operations",
     "logo": "https://raw.githubusercontent.com/samsarahq/samsara-fr-info/main/samsara-logo.jpg"
   },
@@ -37,19 +39,29 @@
       "url": "https://security.samsara.com/",
       "repositoryDescription": "Samsara Trust Center containing security documentation, compliance reports, subprocessor information, and FedRAMP program information for the Connected Operations Cloud.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Visit https://security.samsara.com/ and select Request Access. Provide your name, organization, and business email address; access to gated documents is granted after review by the Samsara security team. Publicly available materials on the landing page do not require authentication."
+      "accessRequestInstructions": "Public materials are on the landing page; for gated documents select Request Access and give your name, organization and business email. FedRAMP and federal agency requesters receive standing access once their organization is verified; other requests are reviewed by Samsara Security GRC within 2 business days"
     },
     "secureConfigurationGuidance": {
       "repositoryType": [
         "Secure Configuration Guidance"
       ],
       "url": "https://security.samsara.com/",
-      "repositoryDescription": "Samsara secure configuration guidance covering administrator account setup, authentication and single sign-on configuration, role-based access control, and recommended security settings for the Connected Operations Cloud, available via the Samsara Trust Center.",
-      "authenticationRequired": true,
-      "accessRequestInstructions": "Visit https://security.samsara.com/ and select Request Access. Provide your name, organization, and business email address; access to gated documents is granted after review by the Samsara security team."
+      "repositoryDescription": "SAMSARA-COC Secure Configuration Guidance (version 1.0), on the trust center resources list at https://security.samsara.com/",
+      "authenticationRequired": false
     },
-    "nextOngoingCertificationReportDate": "2026-11-30"
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Public Certification Data"
+        ],
+        "url": "https://github.com/samsarahq/samsara-fr-info",
+        "repositoryDescription": "Public FedRAMP information for the Connected Operations Cloud in human-readable (README) and JSON form.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-02-28"
   },
+  "documentationOverview": "product documentation, administrator guides and API documentation on the public documentation site; security documentation, the FedRAMP Certification Package, the SOC 2 materials and the policies and procedures listing in the trust center",
   "contactInformation": [
     {
       "contactType": "Security",
@@ -62,15 +74,15 @@
       "contactEmail": "sales@samsara.com"
     }
   ],
-  "documentationOverview": "Samsara provides customer-facing product documentation, administrator guides, API documentation, and security documentation via its public documentation site and trust center.",
   "certifiedServices": [
     {
       "serviceName": "Connected Operations Cloud",
-      "serviceDescription": "The Samsara Connected Operations Cloud platform, including fleet telematics, video-based safety, equipment monitoring, driver workflows, and compliance applications, with dashboards, alerting, reporting, and open APIs.",
+      "serviceDescription": "fleet telematics, video-based safety, equipment monitoring, driver workflows and compliance applications, with dashboards, alerting, reporting and open APIs.",
       "dateAvailable": "2021-04-20",
       "securityCategory": "Low"
     }
   ],
+  "notIncluded": "Samsara mobile apps on customer-managed phones, and Samsara's separate EU and Canadian regional deployments.",
   "ZD_frid_retro": "FR2700857493",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

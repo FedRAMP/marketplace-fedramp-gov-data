@@ -212,11 +212,67 @@
       ]
     }
   ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Primary cloud infrastructure (compute, storage, networking, databases, and managed encryption) hosting Grok Build and Grok Bot production services, isolated Cloud Agent and Grok Bot runner environments, and customer-owned BYOC/self-hosted data plane accounts."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
+        "useCase": "FedRAMP certification package management, assessment workspace, and public and controlled FedRAMP Trust Center repository for FR2631054484."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Cloudflare",
+        "provider": "Cloudflare, Inc.",
+        "website": "https://www.cloudflare.com",
+        "useCase": "Edge WAF, CDN, DNS, and DDoS protection for selected web and API ingress routes, plus mTLS egress proxy support for runner environments."
+      },
+      {
+        "name": "WorkOS",
+        "provider": "WorkOS, Inc.",
+        "website": "https://workos.com",
+        "useCase": "Customer enterprise SSO (SAML 2.0 and OIDC) identity federation and SCIM directory provisioning into Grok Build and Grok Bot."
+      },
+      {
+        "name": "Temporal Cloud",
+        "provider": "Temporal Technologies, Inc.",
+        "website": "https://temporal.io",
+        "useCase": "Managed durable workflow orchestration for Cloud Agents and Grok Bot agent-loop execution with KMS-encrypted payloads."
+      },
+      {
+        "name": "OpenAI API",
+        "provider": "OpenAI, L.L.C.",
+        "website": "https://openai.com",
+        "useCase": "Third-party model inference for customer-selected OpenAI models under Zero Data Retention (ZDR) arrangements where supported."
+      },
+      {
+        "name": "Anthropic API",
+        "provider": "Anthropic, PBC",
+        "website": "https://www.anthropic.com",
+        "useCase": "Third-party model inference for customer-selected Claude models under Zero Data Retention (ZDR) arrangements where supported."
+      },
+      {
+        "name": "Google Vertex AI",
+        "provider": "Google LLC",
+        "website": "https://cloud.google.com/vertex-ai",
+        "useCase": "Third-party model inference for customer-selected Gemini and partner models under Zero Data Retention (ZDR) arrangements where supported."
+      },
+      {
+        "name": "xAI Grok Inference",
+        "provider": "xAI Corp.",
+        "website": "https://x.ai",
+        "useCase": "Model inference and routing for Grok models; SpaceXSI inference data centers are outside the FR2631054484 AWS boundary."
+      }
+    ]
+  },
   "documentationOverview": {
     "status": "Ongoing Certification",
-    "version": "2026-12-10",
-    "lastUpdated": "2026-12-10T23:45:00Z",
-    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. The December 10, 2026 revision adds Agent SDK / Deployed Agents (@grok/agent-sdk) as a listed service running on the already-assessed production AWS accounts and runner infrastructure with no new subprocessors. The December 7, 2026 revision updated the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor) and retained the December 15, 2026 Quarterly Review target. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN's Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
+    "version": "2026-12-11",
+    "lastUpdated": "2026-12-11T14:45:00Z",
+    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. The December 11, 2026 revision populates thirdPartyInformationResources with FedRAMP Certified (AGENCYAMAZONEW, FR2428769635XL) and non-FedRAMP Certified vendor-hosted third-party information resources that process federal customer data within the Minimum Assessment Scope. The December 10, 2026 revision added Agent SDK / Deployed Agents (@grok/agent-sdk) as a listed service running on the already-assessed production AWS accounts and runner infrastructure with no new subprocessors. The December 7, 2026 revision updated the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor) and retained the December 15, 2026 Quarterly Review target. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN’s Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
     "responsibleOfficial": {
       "name": "Ethan Troy",
       "title": "Senior Security Engineer",
@@ -272,7 +328,7 @@
     "assessorID": "138665"
   },
   "classCProgress": {
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "certificationStatus": "Grok Build (formerly Cursor Commercial Platform) became FedRAMP Certified under the 20x Program Class A (Pilot) profile on October 29, 2026, as recorded on the FedRAMP Marketplace. Class C certification is in progress and has not been granted.",
     "goal": "Obtain FedRAMP 20x Class C certification for Grok Build (formerly Cursor Commercial Platform) and Grok Bot and maintain ongoing certification reporting and quarterly reviews.",
     "updateCadence": "Updated at least quarterly and after each Quarterly Review.",

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-11T05:03:01.714Z",
-    "total_entries": 2546,
+    "export_timestamp": "2026-12-11T20:51:58.606Z",
+    "total_entries": 2547,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -28011,6 +28011,17 @@
         "to_status": "Initial Implementation",
         "transition_date": "2026-12-10T21:52:35.000Z",
         "recorded_date": "2026-12-10T21:56:26.317Z"
+      },
+      {
+        "unique_id": "CBDAFD36-DF9D-4F10-8D28-617DF6623F85",
+        "product_id": "FR2410560133",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class C",
+        "from_status": "Agency Authorization In Process",
+        "to_status": "FedRAMP In Process",
+        "transition_date": "2026-12-11T05:00:00.000Z",
+        "recorded_date": "2026-12-11T20:36:08.000Z"
       }
     ]
   }
