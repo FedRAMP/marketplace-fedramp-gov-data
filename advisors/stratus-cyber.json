@@ -1,0 +1,33 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-advisor-information-schema-2026-06-24.json",
+  "advisorName": "Stratus Cyber",
+  "logo": "https://stratuscyber.com/fedramp/stratus-cyber-logo.png",
+  "serviceDescription": "Stratus GRC-ITSM is a single platform to operate your FedRAMP environment, with IT service management and GRC built together, not bolted on. We built it because we lived and felt the operational pain. Across 10+ FedRAMP environments, we tracked inventory and tickets in spreadsheets, chased approvals through email and chat, collected evidence by hand, rebuilt the SSP every time something changed, and hand-assembled ConMon packages every month. Now the work runs in one place: documentation guides people, people own assets, assets raise tickets, and tickets run workflows that produce the machine-readable data sent to FedRAMP and agencies. The ticket is the audit trail, the approval is the evidence, and audit prep stops being an event. AI agents built on the FedRAMP Consolidated Rules work on those same tickets and approvals alongside your team. Our managed services run on the same platform, so you watch our engineers' work as it happens. Stratus GRC-ITSM is FedRAMP 20x Class C Certified, listed on the FedRAMP Marketplace as Halo, and the system that got us certified is the system we operate from. Our whole cloud environment runs on it, and a frontier AI lab runs its FedRAMP, IL5, and cloud operations on it too. Talk to the engineers who build and operate Rev5 and 20x environments, including our own.",
+  "contactInformation": {
+    "pointOfContactName": "Ajay Chandhok",
+    "jobTitle": "Founder and CEO",
+    "email": "ajay@stratuscyber.com",
+    "phone": "+1-443-292-2966",
+    "companyWebsite": "https://stratuscyber.com"
+  },
+  "servicesOffered": [
+    {
+      "serviceName": "FedRAMP Programs on Stratus GRC-ITSM",
+      "serviceDescription": "Run your cloud and FedRAMP operations on one platform, instead of a separate ticketing system, a GRC tool, a vulnerability tracker, spreadsheets, and the integrations between them. Asset inventory, change management, access requests, vulnerability evaluation, KSI checks, and Certification Data Sharing are the records your team works every day. Ready-made KSI checks pull data from AWS, Azure, Okta, GitHub, and GitLab. The VDR/VER engine takes findings from your existing scanners, supports your evaluation of each finding's Potential Agency Impact N-rating (PAIN), internet reachability, and likely exploitability, and raises tickets with SLAs. Your team records false positives and accepted vulnerabilities on those tickets and adds custom checks where you need them."
+    },
+    {
+      "serviceName": "Managed Cloud and FedRAMP Operations",
+      "serviceDescription": "Our engineers run your whole cloud and FedRAMP operations inside your Stratus GRC-ITSM platform, with every change, approval, and incident on record where you can see it. They handle infrastructure operations; incident and change management; access requests; vulnerability detection and evaluation under VDR and VER, including accepted and false positive vulnerabilities; Significant Change Notifications; and Ongoing Certification Reports generated from live platform data."
+    },
+    {
+      "serviceName": "FedRAMP Engineering",
+      "serviceDescription": "We engineer and build your cloud environment and operations in AWS GovCloud and Azure Government to meet FedRAMP 20x or Rev5 requirements. That covers your Minimum Assessment Scope, KSI and control implementation, and automated KSI checks, with a Certification Package generated from live Stratus GRC-ITSM data. We prepare you for independent assessment by a FedRAMP Recognized assessor, and we bring the same engineering to DoD Impact Level environments under the DoD Cloud Computing SRG."
+    },
+    {
+      "serviceName": "Transitions to the 2026 Rules",
+      "serviceDescription": "We move Rev5 programs onto the Consolidated Rules for 2026, take them from Rev5 to 20x, and bring both onto VDR and VER. The rules put clocks on vulnerability detection, evaluation, and reporting. They also set deadlines for Significant Change Notifications, Ongoing Certification Reports, and Certification Data Sharing. We build each of these as a workflow in Stratus GRC-ITSM, so when the rules change, a workflow changes, not a stack of documents."
+    }
+  ],
+  "advisor_id": "stratus-cyber",
+  "fedramp_listing_timestamp": "2026-12-11T20:59:06.506Z"
+}
