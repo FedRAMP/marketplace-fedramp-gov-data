@@ -33,8 +33,8 @@
       "repositoryType": [
         "Secure Configuration Guidance"
       ],
-      "url": "https://cursor.com/docs/enterprise/security-hardening",
-      "repositoryDescription": "Public guidance for configuring identity, privacy, agent controls, network access, extensions, and monitoring for a secure Grok Build (formerly Cursor Commercial) deployment.",
+      "url": "https://cursor.com/fedramp/secure-configuration-guide",
+      "repositoryDescription": "Public FedRAMP Secure Configuration Guide (v1.3) for Grok Build (formerly Cursor Commercial Platform) and Grok Bot covering administrative account lifecycles, 52 security controls, 16 Admin API checks, NIST SP 800-53 Rev 5 mappings, and architecture diagrams. Machine-readable copies are published publicly without sign-in as JSON (https://cursor.com/fedramp/secure-configuration-guide.json), Markdown (https://cursor.com/fedramp/secure-configuration-guide.md), and OSCAL 1.1.2 Component Definition JSON (https://cursor.com/fedramp/secure-configuration-guide.oscal.json).",
       "authenticationRequired": false
     },
     "securityCategoryNote": "The adopting federal agency determines the applicable FIPS 199 security category for its intended use of each service. This package does not assert a provider-wide Low, Moderate, or High impact level.",
@@ -271,8 +271,8 @@
   "documentationOverview": {
     "status": "Ongoing Certification",
     "version": "2026-12-11",
-    "lastUpdated": "2026-12-11T14:45:00Z",
-    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. The December 11, 2026 revision populates thirdPartyInformationResources with FedRAMP Certified (AGENCYAMAZONEW, FR2428769635XL) and non-FedRAMP Certified vendor-hosted third-party information resources that process federal customer data within the Minimum Assessment Scope. The December 10, 2026 revision added Agent SDK / Deployed Agents (@grok/agent-sdk) as a listed service running on the already-assessed production AWS accounts and runner infrastructure with no new subprocessors. The December 7, 2026 revision updated the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor) and retained the December 15, 2026 Quarterly Review target. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN’s Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
+    "lastUpdated": "2026-12-11T21:00:00Z",
+    "updateSource": "Provider public metadata update: Anysphere, Inc. identifies this offering as Grok Build (formerly Cursor Commercial Platform) and Grok Bot, FedRAMP ID FR2631054484, following the November 30, 2026 rebrand of Cursor to Grok Build. The December 11, 2026 revision also points secureConfigurationGuidance and availableDocumentation to the dedicated public FedRAMP Secure Configuration Guide at https://cursor.com/fedramp/secure-configuration-guide and its public JSON, Markdown, and OSCAL 1.1.2 endpoints, and populates thirdPartyInformationResources with FedRAMP Certified (AGENCYAMAZONEW, FR2428769635XL) and non-FedRAMP Certified vendor-hosted third-party information resources that process federal customer data within the Minimum Assessment Scope. The December 10, 2026 revision added Agent SDK / Deployed Agents (@grok/agent-sdk) as a listed service running on the already-assessed production AWS accounts and runner infrastructure with no new subprocessors. The December 7, 2026 revision updated the offering name, service descriptions, and Trust Center repository links to https://trust.paramify.com/spacexsi/grok-20x (replacing https://trust.paramify.com/spacexsi/cursor) and retained the December 15, 2026 Quarterly Review target. Earlier public updates recorded the Class A (Pilot) certification dated October 29, 2026 and A-LIGN’s Class C assessment completion dated October 22, 2026. Trust Center repository links moved to the SpaceXSI workspace on November 3, 2026. The Grok Bot service URL changed to docs.x.ai on November 11, 2026, replacing the retired cursor.com Grok Bot documentation. The full Certification Package Overview and assessment materials remain in the controlled repository.",
     "responsibleOfficial": {
       "name": "Ethan Troy",
       "title": "Senior Security Engineer",
@@ -283,6 +283,30 @@
         "name": "Public offering metadata (Certification Package Overview)",
         "url": "https://cursor.com/fedramp/certification-package-overview.json",
         "format": "JSON",
+        "access": "Public"
+      },
+      {
+        "name": "FedRAMP Secure Configuration Guide (v1.3)",
+        "url": "https://cursor.com/fedramp/secure-configuration-guide",
+        "format": "HTML",
+        "access": "Public"
+      },
+      {
+        "name": "FedRAMP Secure Configuration Guide (machine-readable JSON)",
+        "url": "https://cursor.com/fedramp/secure-configuration-guide.json",
+        "format": "JSON",
+        "access": "Public"
+      },
+      {
+        "name": "FedRAMP Secure Configuration Guide (Markdown)",
+        "url": "https://cursor.com/fedramp/secure-configuration-guide.md",
+        "format": "Markdown",
+        "access": "Public"
+      },
+      {
+        "name": "FedRAMP Secure Configuration Guide (OSCAL 1.1.2 Component Definition)",
+        "url": "https://cursor.com/fedramp/secure-configuration-guide.oscal.json",
+        "format": "OSCAL JSON",
         "access": "Public"
       },
       {

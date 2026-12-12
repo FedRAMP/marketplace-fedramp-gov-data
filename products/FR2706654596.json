@@ -1,7 +1,14 @@
 {
+  "certificationPackageOverviewUri": "https://paramify-gov-prod-trust-s3.s3-fips.us-gov-west-1.amazonaws.com/2b0fa365-34d9-46a5-9442-e4dfc705f195/deliverables/7475cd6f-ea90-4fd4-b487-0a206f2ca2fe/Envoy-1.0.3-Certification_Package_Overview.json",
+  "reportPeriod": {
+    "from": "2026-12-01T00:00:00Z",
+    "to": "2026-12-11T23:59:59Z"
+  },
+  "acceptedVulnerabilities": [],
+  "acceptedVulnerabilitiesNote": "No vulnerabilities were formally accepted through a FedRAMP acceptance process during this period. Vulnerability detection is operational; formal acceptance tracking and reporting begin when FedRAMP's Vulnerability Detection & Response and Vulnerability Evaluation & Reporting requirements (VER / VDR) activate on 2026-12-07 (CISA BOD 26-04). This is not an assertion that no vulnerabilities exist. Full accepted-vulnerability records will be reported per VER-RPT-AVI.",
   "metadata": {
-    "version": "1.0.3",
-    "lastUpdated": "2026-12-05T00:00:00.000Z",
+    "version": "1.0.4",
+    "lastUpdated": "2026-12-11T00:00:00.000Z",
     "updateSource": "Jason Monroe",
     "responsibleOfficial": {
       "name": "Ben Ede",
@@ -11,7 +18,7 @@
     }
   },
   "serviceIdentification": {
-    "fedRampPackageId": "Envoy CSP",
+    "fedRampPackageId": "FR2706654596",
     "ueiNumber": "KHJYUF8RLVL4",
     "providerName": "Envoy",
     "serviceName": "Envoy Production",
@@ -145,5 +152,5 @@
     }
   ],
   "ZD_frid_retro": "FR2706654596",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }
