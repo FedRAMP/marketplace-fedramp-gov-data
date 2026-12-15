@@ -1,0 +1,148 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Cimplifi CIGOV",
+    "ueiNumber": "M4Y3Q63MDP38",
+    "providerName": "Cimplifi, LLC",
+    "serviceName": "Cimplifi Government",
+    "serviceAcronym": "CIGOV",
+    "serviceDescription": "Cimplifi Government delivers end-to-end eDiscovery and legal data management services to federal agencies, covering litigation, investigations, FOIA and public records response, and contract analysis. As a longstanding Relativity partner, Cimplifi delivers and manages Relativity aiR Government environments and supports them with its own Azure-hosted applications for secure large-file transfer, administration and reporting, giving legal and records teams one continuously monitored environment from collection through production. Security category: Low (Confidentiality: Low, Integrity: Low, Availability: Low).",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "B",
+    "website": "https://www.cimplifi.com",
+    "logo": "https://static.cimplifi.com/wp-content/uploads/cimplifi_logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Legal & Policy"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.cimplifi.com",
+      "repositoryDescription": "Cimplifi's trust center, where Cimplifi stores and shares its FedRAMP Certification Data. Its public information can be read by anyone without signing in. The certification package is shared with the parties Cimplifi has given access.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "The first page of the trust center says how to ask Cimplifi for access to the certification package. A person who has been given access signs in there through Cimplifi's identity provider, and a system reads the same material through the API the trust center describes."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Cimplifi security contact",
+      "contactEmail": "security@cimplifi.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Cimplifi sales contact",
+      "contactEmail": "info@cimplifi.com"
+    }
+  ],
+  "assessor": {
+    "name": "A-LIGN",
+    "assessorID": "138665"
+  },
+  "advisors": [
+    {
+      "name": "Coalfire"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "CI Transfer",
+      "serviceDescription": "A Cimplifi application. Secure large-file transfer, intake and manipulation in the browser. Security category: Low."
+    },
+    {
+      "serviceName": "PowerCI",
+      "serviceDescription": "A Cimplifi application. Reporting and analytics across matters, data volumes, and costs. Security category: Low."
+    },
+    {
+      "serviceName": "CI Admin",
+      "serviceDescription": "A Cimplifi application. Centralized administration of users, matters, and workspace provisioning. Security category: Low."
+    },
+    {
+      "serviceName": "CI Reporting",
+      "serviceDescription": "A Cimplifi application that runs inside Relativity aiR Government, Relativity's separately certified platform. Runs saved searches, reports and scripts together and combines the results into one report. Security category: Low."
+    },
+    {
+      "serviceName": "CI Click",
+      "serviceDescription": "A Cimplifi application that runs inside Relativity aiR Government, Relativity's separately certified platform. Single-click coding of several review fields at once. Security category: Low."
+    },
+    {
+      "serviceName": "CI Translate",
+      "serviceDescription": "A Cimplifi application that runs inside Relativity aiR Government, Relativity's separately certified platform. Automated machine translation of documents, returned ready for search and review. Security category: Low."
+    },
+    {
+      "serviceName": "CI Image",
+      "serviceDescription": "A Cimplifi application that runs inside Relativity aiR Government, Relativity's separately certified platform. Image manipulation, watermarks and exhibit stamps. Security category: Low."
+    },
+    {
+      "serviceName": "CI Search",
+      "serviceDescription": "A Cimplifi application that runs inside Relativity aiR Government, Relativity's separately certified platform. Automated normalization and validation of search terms. Security category: Low."
+    },
+    {
+      "serviceName": "eDiscovery",
+      "serviceDescription": "A managed service Cimplifi delivers on Relativity aiR Government (FedRAMP ID FR2004753002), Relativity's separately certified platform. Managed review, analytics, and production, administered and supported by Cimplifi. Security category: Low."
+    },
+    {
+      "serviceName": "FOIA and public records workflows",
+      "serviceDescription": "A managed service Cimplifi delivers on Relativity aiR Government (FedRAMP ID FR2004753002), Relativity's separately certified platform. Request tracking and management; review and redaction; production and release; public reading room hosting; automatic mandatory reporting creation; and integration with FOIA.GOV, Login.GOV and Pay.GOV. Security category: Low."
+    },
+    {
+      "serviceName": "Contracts",
+      "serviceDescription": "A managed service Cimplifi delivers on Relativity aiR Government (FedRAMP ID FR2004753002), Relativity's separately certified platform. AI-assisted contract analysis and extraction. Security category: Low."
+    },
+    {
+      "serviceName": "Data processing",
+      "serviceDescription": "A managed service Cimplifi delivers on Relativity aiR Government (FedRAMP ID FR2004753002), Relativity's separately certified platform. Ingestion, deduplication, filtering, and loading to review. Security category: Low."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Azure Commercial Cloud. Hosts Cimplifi's own applications and their data."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2004753002",
+        "useCase": "Relativity aiR Government (FedRAMP Marketplace: RelativityOne Government). Cimplifi delivers its eDiscovery, FOIA and public records, contract analysis and data processing services on this platform, and its applications CI Reporting, CI Click, CI Translate, CI Image and CI Search run inside it. Relativity operates the platform."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
+        "useCase": "Okta IDaaS Regulated Cloud. Sign-in for Cimplifi Government, in an organization dedicated to it."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2023864279A",
+        "useCase": "Datadog for Government. Receives the logs of Cimplifi's Azure environment and of Cimplifi's applications inside Relativity aiR Government."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1807853629A",
+        "useCase": "CrowdStrike Falcon Platform for Government. Endpoint protection on Cimplifi's laptops and servers."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2308034636A",
+        "useCase": "Wiz for U.S. Government. Scans Cimplifi's Azure environment for vulnerabilities and configuration weaknesses."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "GitHub Enterprise Cloud. Holds the source code of Cimplifi's applications and builds and deploys them."
+      }
+    ]
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "lastUpdated": "2026-12-13T15:56:44Z",
+    "updateSource": "Cimplifi.Compliance build",
+    "responsibleOfficial": {
+      "name": "Ari Perlstein",
+      "title": "Chief Technology Officer",
+      "contact": "ari.perlstein@cimplifi.com"
+    }
+  },
+  "ZD_frid_retro": "FR2707358115",
+  "id_matches_expected": false
+}

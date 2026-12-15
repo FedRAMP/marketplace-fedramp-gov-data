@@ -1,0 +1,277 @@
+{
+  "metadata": {
+    "version": "1.0.3",
+    "lastUpdated": "2026-12-11T00:00:00.000Z",
+    "updateSource": null,
+    "responsibleOfficial": {
+      "name": "Coleman Monroe",
+      "title": "Information System Owner"
+    }
+  },
+  "serviceIdentification": {
+    "fedRampPackageId": "TBD",
+    "ueiNumber": "DHLHAFHM4XS7",
+    "providerName": "Eudia",
+    "serviceName": "EudiaGov",
+    "serviceAcronym": "EudiaGov",
+    "serviceDescription": "Eudia for Government is an SI-powered Software as a Service (SaaS) platform purpose-built for government legal, government acquisition, and defense capture. The platform brings specialized Super Intelligence agents, authoritative research, document intelligence, and project workflows together to accelerate complex, mission-critical work.\nGovernment Legal delivers cited legal research, analysis across case files and document collections, and generation and review of legal work products. Specialized agents execute FOIA and PII redaction, document comparison, translation, and witness statement analysis.\nGovernment Acquisition accelerates the lifecycle from requirements development through contract award with pre-solicitation reviews, vendor screening, SAM.gov validation, technical evaluation, and pre-award review. Project management and portfolio insights give acquisition teams visibility into timelines, spending, and procurement pipelines.\nDefense Capture equips contractors to analyze complex solicitations, extract requirements, assess proposal compliance, and develop win themes informed by FAR/DFARS and solicitation evaluation criteria.\nAcross these offerings, Eudia transforms large volumes of information into actionable analysis and work products, enabling teams to increase capacity and advance mission outcomes. Professionals direct the work, review SI-generated outputs, and retain authority over final decisions.",
+    "certificationType": "20x",
+    "website": "https://www.eudia.com/gov",
+    "logo": "https://cdn.prod.website-files.com/6abc05bab801a1408c7c53b0/6abc05bab801a1408c7c56b5_Logo-Black-26.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Artificial Intelligence (AI)"
+    ],
+    "nextOngoingCertificationReportDate": "2027-09-20",
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.paramify.com/eudia",
+      "repositoryDescription": "Secure website hosting certification and compliance deliverables.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Request access for a given period of time on the home page."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.paramify.com/eudia",
+      "repositoryDescription": "Directions for user management, SSO configuration, and configuring connectors.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Request access on the home page. Once granted, find the guide in the Deliverables tab."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Information System Security Officer",
+      "contactName": "Adam Nada"
+    },
+    {
+      "contactType": "Content Approver",
+      "contactName": "Dylan Mrla"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Dylan Mrla"
+    },
+    {
+      "contactType": "Privacy Point of Contact",
+      "contactName": "Coleman Monroe"
+    },
+    {
+      "contactType": "Prepared For",
+      "contactName": "Federal Risk and Authorization Management Program Program Management Office",
+      "contactEmail": "info@fedramp.gov"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Adam Nada"
+    },
+    {
+      "contactType": "System Point of Contact - Technical",
+      "contactName": "Adam Nada"
+    },
+    {
+      "contactType": "System Owner",
+      "contactName": "Coleman Monroe"
+    },
+    {
+      "contactType": "Authorizing Official Point of Contact",
+      "contactName": "Coleman Monroe"
+    },
+    {
+      "contactType": "Prepared By",
+      "contactName": "Eudia"
+    },
+    {
+      "contactType": "Authorizing Official",
+      "contactName": "Federal Risk and Authorization Management Program Program Management Office",
+      "contactEmail": "info@fedramp.gov"
+    },
+    {
+      "contactType": "System Point of Contact - Management",
+      "contactName": "Dylan Mrla"
+    }
+  ],
+  "assessor": {
+    "name": "Schellman Compliance, LLC",
+    "assessorID": "136571"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "AL2023",
+      "serviceDescription": "Amazon's lastest Linux distribution, optimized for AWS, providing a secure, stable environment for cloud applications. Key features include seamless AWS integration, enhanced performance for EC2, access to the latest Linux innovations, long-term support, and deterministic updates."
+    },
+    {
+      "serviceName": "Amazon CloudTrail",
+      "serviceDescription": "A log management component provided by Amazon Web Services (AWS) that enables users to monitor, log, and retain account activity related to AWS resources."
+    },
+    {
+      "serviceName": "Amazon Firewall Manager",
+      "serviceDescription": "Amazon Firewall Manager simplifies AWS firewall administration, allowing centralized management of firewall rules across accounts and resources to ensure consistent security and compliance."
+    },
+    {
+      "serviceName": "Amazon Network Firewall",
+      "serviceDescription": "A managed service that provides customizable, high-availability firewall protection for your VPCs in AWS, offering intrusion detection and prevention, web filtering, and detailed logging capabilities."
+    },
+    {
+      "serviceName": "Amazon Secrets Manager",
+      "serviceDescription": "Securely encrypt and centrally audit secrets such as database credentials and API keys."
+    },
+    {
+      "serviceName": "Amazon Time Sync",
+      "serviceDescription": "The Amazon Time Sync Service now gives you a way to synchronize time within microseconds of UTC on Amazon infrastructure instances."
+    },
+    {
+      "serviceName": "AWS Config",
+      "serviceDescription": "A security tool used for cloud security posture management that helps monitor and assess the configuration of AWS resources for compliance and security risks."
+    },
+    {
+      "serviceName": "AWS GovCloud",
+      "serviceDescription": "AWS GovCloud (US) is an AWS Region designed to allow US government agencies and customers supporting the US government to move more sensitive workloads into the cloud. In addition to complying with FedRAMP requirements, the AWS GovCloud (US) framework adheres to U.S. International Traffic in Arms Regulations (ITAR) regulations. Additional information is available at http://aws.amazon.com/govcloud-us/. Federal agencies interested in collaborative continuous monitoring with AWS should reach out to: aws-collaborative-conmon@amazon.com"
+    },
+    {
+      "serviceName": "AWS Session Manager",
+      "serviceDescription": "Session Manager, an AWS Systems Manager feature, securely manages EC2 instances, edge devices, servers, and VMs via a browser shell or AWS CLI. It eliminates inbound ports, bastion hosts, and SSH keys, ensuring policy compliance and auditable logs. Access it via the Systems Manager console."
+    },
+    {
+      "serviceName": "DISA STIG",
+      "serviceDescription": "STIG stands for Security Technical Implementation Guide. It is a set of configuration standards developed by the Defense Information Systems Agency (DISA) to secure Department of Defense (DoD) information systems and ensure compliance with DoD security requirements. These guides provide detailed configuration recommendations to help organizations harden systems and minimize vulnerabilities."
+    },
+    {
+      "serviceName": "EBS",
+      "serviceDescription": "Amazon Elastic Block Storage (EBS) provides high-performance block storage for use with Amazon EC2 instances. EBS volumes offer persistent storage that can be attached to EC2 instances for databases, file systems, or storage of any data accessible by a server, supporting both high throughput and high IOPS workloads."
+    },
+    {
+      "serviceName": "EKS",
+      "serviceDescription": "A compute component provided by Amazon Web Services (AWS) that enables users to launch and manage virtual machine instances in the AWS cloud."
+    },
+    {
+      "serviceName": "Elastic Cloud Hosted - High",
+      "serviceDescription": "Elastic Cloud is a fully managed SaaS offering that brings the power of the Elastic Stack - including Elasticsearch, Kibana, and advanced capabilities like machine learning, alerting, and monitoring - to the cloud. Designed for key use cases in Observability, Security, Search (including Vector Search), Elastic Cloud makes it easy to ingest, search, and analyze data from any source in real time. Deployments are preconfigured with use-case-optimized hardware profiles for logging, search, and analytics workloads, and can be customized to meet your performance or compliance needs. Elastic Cloud supports enterprise-grade security with features like role-based access control, SAML authentication, and encryption aligned with FedRAMP High standards. As an open platform, Elastic Cloud also supports cross-cluster search and hybrid data architectures, allowing customers to unify data across Elastic's cloud, self-managed environments, and other Elastic-compatible data sources."
+    },
+    {
+      "serviceName": "ELB",
+      "serviceDescription": "A load balancing component provided by Amazon Web Services (AWS) that enables users to distribute traffic across multiple instances or services."
+    },
+    {
+      "serviceName": "GitHub Enterprise Cloud",
+      "serviceDescription": "GitHub is a collaborative development platform inspired by the way you work. From open source (https://github.com/open-source) to business (https://github.com/business), you can plan, build, review, and ship software at work - all while tracking bugs and discussing ideas. You can securely develop your organization's software on GitHub, whether you work for a small startup or a large agency."
+    },
+    {
+      "serviceName": "GuardDuty",
+      "serviceDescription": "A security tool used for compliance and risk management that helps monitor and detect unauthorized or malicious activities in an AWS environment."
+    },
+    {
+      "serviceName": "Identity Center",
+      "serviceDescription": "A component that enables centralized management of user access and identities across AWS accounts and business applications."
+    },
+    {
+      "serviceName": "Microsoft 365 Government Community Cloud-High",
+      "serviceDescription": "Microsoft 365 (M365) Government Community Cloud-High (GCC-H) is a product family of cloud-hosted messaging and collaboration services. These cloud-based services are designed to provide organizations with streamlined communication, high availability, comprehensive security, and simplified information technology (IT) management. M365 GCC-H provides the interactivity of on-premises client and server applications with the flexibility and scalability of web-based services. M365 leverages Azure as the IaaS/PaaS for the underlying infrastructure and hardware. Therefore, M365 relies on Azure-inherited services. For more information on these Azure services, refer to the Azure ATO package."
+    },
+    {
+      "serviceName": "NAT Gateway",
+      "serviceDescription": "AWS NAT Gateway is a managed network service that enables instances in a private subnet to securely access the internet or other AWS services without exposing those instances to inbound internet traffic. It provides high availability, scalability, and simplified routing, making it essential for secure, outbound-only internet access in VPCs."
+    },
+    {
+      "serviceName": "Okta GHC",
+      "serviceDescription": "Okta for Government High service offering provides centralized identity and access management capabilities to customers who want to manage access across any application or device, whether they are on-premises in the customer's office/data center or in the cloud. The Okta IDaaS platform is the primary application platform provided to customers. The IDaaS application provides several important features/capabilities, which are listed below. - Universal Directory: Okta Universal Directory provides a single view across all these groups with AD and LDAP directory integrations and out-of-the-box connections with HR systems, CSV files, and third-party IdPs. Integration with Applications: Okta comes with pre-integrated applications that customers can select to allow their users to access them through the Okta Integration Network, either in their enterprise or in a cloud - Okta API Integration: Customers can also integrate their own applications with Okta API - Okta Sign-In Widget (SIW): SIW is the out of the box end user experience that our customers can deploy in an Okta hosted environment. SIW provides configurable user registration, sign in and recovery experience. - Okta Software Development Kit (SDKs): SDKs allow customers to build their own identity experience using Okta as a back end. - Okta Customer Organization Logging: Okta's prebuilt monitoring, logging, and reporting tools make it easy to analyze security posture, user access events, lifecycle management transitions, security risks and other identity-related data. - Okta Admin Dashboard: Okta's Admin Dashboard provides central administration and provisioning of users and the applications they can access. - Adaptive Multi-Factor Authentication (aMFA): Adaptive MFA provides an additional layer of security for access control, which gives Okta customers the ability to create contextual access policies that assess risk factors such as device, network, location, travel, IP, and other context at each step of the authentication process. Single Sign-On (SSO): Okta SSO creates a seamless user experience by providing single sign-on to all the web and mobile applications users need to access. - Okta Verify: Okta Verify is Okta's native desktop and mobile application that can be used for mobile client-based MFA authentication. Okta Verify supports the following authentication mechanisms against a customers' organization: Time-based One-time Password (TOTP), Okta Push Challenge-Response, and Okta FastPass (signed once challenge) - Okta FastPass - NIST 800-63B AAL2/AAL3 authenticator"
+    },
+    {
+      "serviceName": "Paramify Cloud - High",
+      "serviceDescription": "The Paramify Cloud (Paramify) is a software platform that automates risk management processes-including compliance planning, solution implementation, gap assessments, and documentation-for cloud service providers, government agencies, and members of the Defense Industrial Base (DIB). Paramify supports adherence to control catalog requirements including NIST 800-53 (FedRAMP, FISMA, GovRAMP, TX-RAMP), NIST 800-171 (CMMC), and standards such as SOC 2, HIPAA, and ISO 27001, with support for additional catalogs and profiles continually expanding. SSP and ATO Package Management - Fast and Easy Setup: Upload previous SSPs or use the intake process to identify your system's elements and security capabilities. Paramify then generates a roadmap to support your risk management and compliance objectives. - Streamlined Control Implementation & Optimization: Visualize progress and manage security program capabilities through a unified dashboard that tracks system elements and responsibilities. - ATO Package Generation: Produce accurate SSP documentation in both digital (OSCAL) and human-readable formats, with flexible export options that support various file types, including but not limited to OSCAL, PDF, Word, and Excel. - Incorporate Changes Efficiently: As your risk management approach evolves, maintaining stack profiles in Paramify reduces manual update errors across documentation. Paramify automatically synchronizes updates to your SSP, CRM, CIS, policies, procedures, and other records to support compliance with evolving data protection requirements. Continuous Monitoring and Issue Management - Automated POA&M Documentation: Automatically manage and update POA&M documentation via a centralized task-priority view, eliminating the need to manage from multiple spreadsheets or scan files. - Vulnerability Management with Duplicate Detection: Automatically close resolved vulnerabilities and employ duplicate detection to ensure accurate issue tracking. - Automated Risk Adjustment: Apply risk adjustments across multiple issues automatically to support consistent prioritization of remediation efforts. - Automated Inventory Reconciliation: Configure and maintain inventory reconciliation rules to generate accurate workbooks automatically, without manual review of scan files-including those for ephemeral virtual hosts. Integration with Your Organization's Processes - Workflow Management: Integrate with issue management tools (e.g., Jira, ServiceNow, GitLab) to facilitate collaboration between DevOps and security teams for timely issue remediation. - Evidence Management: Unified evidence approach that minimizes or eliminates duplicate collection efforts. - API Integrations: Paramify's open API supports custom integrations with system components to facilitate connectivity and interoperability. Available in SaaS and self-hosted implementations."
+    },
+    {
+      "serviceName": "RDS (MySQL)",
+      "serviceDescription": "A SQL database-as-a-service component provided by Amazon Web Services (AWS) that enables users to set up, operate, and scale a relational database in the cloud."
+    },
+    {
+      "serviceName": "RDS (Postgres)",
+      "serviceDescription": "A SQL database-as-a-service component provided by Amazon Web Services (AWS) that enables users to set up, operate, and scale a relational database in the cloud."
+    },
+    {
+      "serviceName": "Route 53",
+      "serviceDescription": "A highly available and scalable cloud domain name system (DNS) service. Enables to customize DNS routing policies to reduce latency."
+    },
+    {
+      "serviceName": "S3",
+      "serviceDescription": "A cloud storage component provided by Amazon Web Services (AWS) that enables users to store and retrieve large amounts of data in the cloud."
+    },
+    {
+      "serviceName": "Salesforce Government Cloud Plus",
+      "serviceDescription": "Salesforce is the #1 CRM, enabling public sector organizations to modernize service. Salesforce helps public sector organizations to transform digital service delivery, achieve faster time to value, and improve mission success with automation tools, purpose-built solutions, and smart insights that help move the mission forward - all within a compliant cloud environment. Government Cloud Plus is a dedicated instance of Salesforce's industry leading Platform as a Service (PaaS) and Software as a Service (SaaS) applications, enabling organizations to scale and secure apps on an authorized government cloud so they can accelerate mission success. Government Cloud Plus has been designed to provide high levels of performance, reliability, and security."
+    },
+    {
+      "serviceName": "SSM Agent",
+      "serviceDescription": "Enables least privilege access, ends shared/persistent access, logs actions for audit, eliminates open ports, securely runs commands, manages patches, and integrates with AWS Secrets Manager for secure data handling."
+    },
+    {
+      "serviceName": "Tenable Government Solutions",
+      "serviceDescription": "Tenable One for Government is a SaaS platform that protects customers from advanced attacks by providing visibility into and assessment of the entire attack surface spanning IT, cloud, identities, hybrid apps, OT, IoT and unseen assets. The platform includes vulnerability management and enumeration, compliance management, cyber risk analysis and inventory capabilities. Included in this platform are Tenable Vulnerability Management FedRAMP, Tenable Web App Scanning FedRAMP, Tenable Identity Exposure (on-prem), Tenable Cloud Security FedRAMP (in process), Tenable OT Security (on-prem), Asset Inventory FedRAMP and Lumin Exposure View FedRAMP. These Tenable solutions can be licensed as part of Tenable One for Government, or individually to meet customers' unique requirements."
+    },
+    {
+      "serviceName": "Wiz for U.S. Government",
+      "serviceDescription": "Wiz for U.S. Government Wiz for U.S. Government (\"Wiz for Gov\") is a cloud-native environment and product line that delivers a unified view of risk across a customer's full cloud environment, from code to production. Wiz for Gov helps public sector agencies meet FedRAMP and FISMA compliance needs by focusing on the issues that matter most. The Wiz for Gov unified product line has three different components to secure your stack: Wiz Cloud for Gov Wiz Cloud focuses on assessing and prioritizing risk by analyzing vulnerabilities, misconfigurations, malware, identities, network paths, data, and AI risks. At its core is the Wiz Security Graph, which maps relationships between cloud resources to find \"toxic combinations\" that represent real risk. This approach automates risk assessments in alignment with OMB A-130's definition of risk as a function of the magnitude of harm and the likelihood of occurrence. It prioritizes these risks and routes them to relevant teams, providing a clear view of the attack path, blast radius, and recommended remediation steps. Wiz Code for Gov Wiz Code extends visibility into the development lifecycle to help enforce secure-by-design practices. By connecting directly to code repositories, Wiz provides full traceability from production issues back to the corresponding source code and owner. Wiz also integrates with CI/CD pipelines to enforce policies during image scanning and Infrastructure as Code (IaC) reviews, helping to identify risks earlier and accelerate time to production readiness. This shared view helps security and development teams collaborate, ensuring accountability and reducing mean time to remediation (MTTR). Wiz Defend for Gov Wiz Defend modernizes cloud threat detection and response by reducing alert fatigue and surfacing the root cause of issues faster. It leverages a cloud native runtime sensor, logs, and threat intelligence to identify malicious activity and enrich detected events with cloud context, providing SOC analysts with the information needed to assess threat impact and blast radius. This enhances active cyber defense across the full environment-including identity, workload runtime, network, data, and control plane components-and helps teams align response actions with the MITRE ATT&CK framework."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "AWS GovCloud (US) is an AWS Region designed to allow US government agencies and customers supporting the US government to move more sensitive workloads into the cloud. In addition to complying with FedRAMP requirements, the AWS GovCloud (US) framework adheres to U.S. International Traffic in Arms Regulations (ITAR) regulations. Additional information is available at http://aws.amazon.com/govcloud-us/. Federal agencies interested in collaborative continuous monitoring with AWS should reach out to: aws-collaborative-conmon@amazon.com"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2523939103",
+        "useCase": "Elastic Cloud is a fully managed SaaS offering that brings the power of the Elastic Stack - including Elasticsearch, Kibana, and advanced capabilities like machine learning, alerting, and monitoring - to the cloud. Designed for key use cases in Observability, Security, Search (including Vector Search), Elastic Cloud makes it easy to ingest, search, and analyze data from any source in real time. Deployments are preconfigured with use-case-optimized hardware profiles for logging, search, and analytics workloads, and can be customized to meet your performance or compliance needs. Elastic Cloud supports enterprise-grade security with features like role-based access control, SAML authentication, and encryption aligned with FedRAMP High standards. As an open platform, Elastic Cloud also supports cross-cluster search and hybrid data architectures, allowing customers to unify data across Elastic's cloud, self-managed environments, and other Elastic-compatible data sources."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "GitHub is a collaborative development platform inspired by the way you work. From open source (https://github.com/open-source) to business (https://github.com/business), you can plan, build, review, and ship software at work - all while tracking bugs and discussing ideas. You can securely develop your organization's software on GitHub, whether you work for a small startup or a large agency."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2201340492",
+        "useCase": "The KnowBe4 Platform includes KSAT (KnowBe4 Security Awareness Training) / PhishER / PhishER Plus. KSAT, which includes security awareness training and simulated phishing, is designed to provide users with an interactive platform to better manage IT security problems of social engineering, spear-phishing, and ransomware attacks. PhishER (and its add-on PhishER Plus) is a Security Orchestration, Automation, and Response (SOAR) platform that can be used to manage emails that KSAT users report as suspicious or malicious. The purpose of this platform is to provide an organization with a way to evaluate suspicious emails making it through to the inbox of users. The ModStore and Compliance Plus are libraries of available training modules that can be used within the KSAT platform or in external learning management systems. The Phish Alert Button (PAB) is an optional component placed in the inbox of a customer end user. This allows end users to report a suspected phishing simulation and any suspicious email message to their security team. The PAB integrates with KSAT and PhishER / PhishER Plus. KnowBe4 products and features in scope are: KSAT Learning Management System and all included training content (ModStore, Compliance Plus), KSAT Simulated Phishing Platform, PhishER / PhishER Plus, Phish Alert Button (optional). KnowBe4 Products currently excluded from scope: SecurityCoach, and Free Tools (SecondChance, RanSim, Password Exposure Test, Weak Password Test, Breached Password Test, Browser Password Inspector). KnowBe4 products share a central configuration and authentication settings area located within the KSAT Platform. This is included in scope and is used throughout the KnowBe4 suite of products."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1824057433",
+        "useCase": "Microsoft 365 (M365) Government Community Cloud-High (GCC-H) is a product family of cloud-hosted messaging and collaboration services. These cloud-based services are designed to provide organizations with streamlined communication, high availability, comprehensive security, and simplified information technology (IT) management. M365 GCC-H provides the interactivity of on-premises client and server applications with the flexibility and scalability of web-based services. M365 leverages Azure as the IaaS/PaaS for the underlying infrastructure and hardware. Therefore, M365 relies on Azure-inherited services. For more information on these Azure services, refer to the Azure ATO package."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2131856836",
+        "useCase": "Okta for Government High service offering provides centralized identity and access management capabilities to customers who want to manage access across any application or device, whether they are on-premises in the customer's office/data center or in the cloud. The Okta IDaaS platform is the primary application platform provided to customers. The IDaaS application provides several important features/capabilities, which are listed below. - Universal Directory: Okta Universal Directory provides a single view across all these groups with AD and LDAP directory integrations and out-of-the-box connections with HR systems, CSV files, and third-party IdPs. Integration with Applications: Okta comes with pre-integrated applications that customers can select to allow their users to access them through the Okta Integration Network, either in their enterprise or in a cloud - Okta API Integration: Customers can also integrate their own applications with Okta API - Okta Sign-In Widget (SIW): SIW is the out of the box end user experience that our customers can deploy in an Okta hosted environment. SIW provides configurable user registration, sign in and recovery experience. - Okta Software Development Kit (SDKs): SDKs allow customers to build their own identity experience using Okta as a back end. - Okta Customer Organization Logging: Okta's prebuilt monitoring, logging, and reporting tools make it easy to analyze security posture, user access events, lifecycle management transitions, security risks and other identity-related data. - Okta Admin Dashboard: Okta's Admin Dashboard provides central administration and provisioning of users and the applications they can access. - Adaptive Multi-Factor Authentication (aMFA): Adaptive MFA provides an additional layer of security for access control, which gives Okta customers the ability to create contextual access policies that assess risk factors such as device, network, location, travel, IP, and other context at each step of the authentication process. Single Sign-On (SSO): Okta SSO creates a seamless user experience by providing single sign-on to all the web and mobile applications users need to access. - Okta Verify: Okta Verify is Okta's native desktop and mobile application that can be used for mobile client-based MFA authentication. Okta Verify supports the following authentication mechanisms against a customers' organization: Time-based One-time Password (TOTP), Okta Push Challenge-Response, and Okta FastPass (signed once challenge) - Okta FastPass - NIST 800-63B AAL2/AAL3 authenticator"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2428769635",
+        "useCase": "The Paramify Cloud (Paramify) is a software platform that automates risk management processes-including compliance planning, solution implementation, gap assessments, and documentation-for cloud service providers, government agencies, and members of the Defense Industrial Base (DIB). Paramify supports adherence to control catalog requirements including NIST 800-53 (FedRAMP, FISMA, GovRAMP, TX-RAMP), NIST 800-171 (CMMC), and standards such as SOC 2, HIPAA, and ISO 27001, with support for additional catalogs and profiles continually expanding. SSP and ATO Package Management - Fast and Easy Setup: Upload previous SSPs or use the intake process to identify your system's elements and security capabilities. Paramify then generates a roadmap to support your risk management and compliance objectives. - Streamlined Control Implementation & Optimization: Visualize progress and manage security program capabilities through a unified dashboard that tracks system elements and responsibilities. - ATO Package Generation: Produce accurate SSP documentation in both digital (OSCAL) and human-readable formats, with flexible export options that support various file types, including but not limited to OSCAL, PDF, Word, and Excel. - Incorporate Changes Efficiently: As your risk management approach evolves, maintaining stack profiles in Paramify reduces manual update errors across documentation. Paramify automatically synchronizes updates to your SSP, CRM, CIS, policies, procedures, and other records to support compliance with evolving data protection requirements. Continuous Monitoring and Issue Management - Automated POA&M Documentation: Automatically manage and update POA&M documentation via a centralized task-priority view, eliminating the need to manage from multiple spreadsheets or scan files. - Vulnerability Management with Duplicate Detection: Automatically close resolved vulnerabilities and employ duplicate detection to ensure accurate issue tracking. - Automated Risk Adjustment: Apply risk adjustments across multiple issues automatically to support consistent prioritization of remediation efforts. - Automated Inventory Reconciliation: Configure and maintain inventory reconciliation rules to generate accurate workbooks automatically, without manual review of scan files-including those for ephemeral virtual hosts. Integration with Your Organization's Processes - Workflow Management: Integrate with issue management tools (e.g., Jira, ServiceNow, GitLab) to facilitate collaboration between DevOps and security teams for timely issue remediation. - Evidence Management: Unified evidence approach that minimizes or eliminates duplicate collection efforts. - API Integrations: Paramify's open API supports custom integrations with system components to facilitate connectivity and interoperability. Available in SaaS and self-hosted implementations."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2003061248",
+        "useCase": "Salesforce is the #1 CRM, enabling public sector organizations to modernize service. Salesforce helps public sector organizations to transform digital service delivery, achieve faster time to value, and improve mission success with automation tools, purpose-built solutions, and smart insights that help move the mission forward - all within a compliant cloud environment. Government Cloud Plus is a dedicated instance of Salesforce's industry leading Platform as a Service (PaaS) and Software as a Service (SaaS) applications, enabling organizations to scale and secure apps on an authorized government cloud so they can accelerate mission success. Government Cloud Plus has been designed to provide high levels of performance, reliability, and security."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1814276801",
+        "useCase": "Tenable One for Government is a SaaS platform that protects customers from advanced attacks by providing visibility into and assessment of the entire attack surface spanning IT, cloud, identities, hybrid apps, OT, IoT and unseen assets. The platform includes vulnerability management and enumeration, compliance management, cyber risk analysis and inventory capabilities. Included in this platform are Tenable Vulnerability Management FedRAMP, Tenable Web App Scanning FedRAMP, Tenable Identity Exposure (on-prem), Tenable Cloud Security FedRAMP (in process), Tenable OT Security (on-prem), Asset Inventory FedRAMP and Lumin Exposure View FedRAMP. These Tenable solutions can be licensed as part of Tenable One for Government, or individually to meet customers' unique requirements."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2308034636A",
+        "useCase": "Wiz for U.S. Government Wiz for U.S. Government (\"Wiz for Gov\") is a cloud-native environment and product line that delivers a unified view of risk across a customer's full cloud environment, from code to production. Wiz for Gov helps public sector agencies meet FedRAMP and FISMA compliance needs by focusing on the issues that matter most. The Wiz for Gov unified product line has three different components to secure your stack: Wiz Cloud for Gov Wiz Cloud focuses on assessing and prioritizing risk by analyzing vulnerabilities, misconfigurations, malware, identities, network paths, data, and AI risks. At its core is the Wiz Security Graph, which maps relationships between cloud resources to find \"toxic combinations\" that represent real risk. This approach automates risk assessments in alignment with OMB A-130's definition of risk as a function of the magnitude of harm and the likelihood of occurrence. It prioritizes these risks and routes them to relevant teams, providing a clear view of the attack path, blast radius, and recommended remediation steps. Wiz Code for Gov Wiz Code extends visibility into the development lifecycle to help enforce secure-by-design practices. By connecting directly to code repositories, Wiz provides full traceability from production issues back to the corresponding source code and owner. Wiz also integrates with CI/CD pipelines to enforce policies during image scanning and Infrastructure as Code (IaC) reviews, helping to identify risks earlier and accelerate time to production readiness. This shared view helps security and development teams collaborate, ensuring accountability and reducing mean time to remediation (MTTR). Wiz Defend for Gov Wiz Defend modernizes cloud threat detection and response by reducing alert fatigue and surfacing the root cause of issues faster. It leverages a cloud native runtime sensor, logs, and threat intelligence to identify malicious activity and enrich detected events with cloud context, providing SOC analysts with the information needed to assess threat impact and blast radius. This enhances active cyber defense across the full environment-including identity, workload runtime, network, data, and control plane components-and helps teams align response actions with the MITRE ATT&CK framework."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Eudia",
+        "provider": "Eudia",
+        "useCase": ""
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2707358106",
+  "id_matches_expected": false
+}

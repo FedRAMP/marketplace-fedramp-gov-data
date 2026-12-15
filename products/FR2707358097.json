@@ -1,0 +1,48 @@
+{
+  "serviceIdentification": {
+    "providerName": "AIVONS, Inc.",
+    "serviceName": "Govern360",
+    "serviceAcronym": "G360",
+    "fedRampPackageId": "AIVONS, Inc. (G360)",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
+    "website": "https://govern360.ai/",
+    "logo": "https://catalogartifact.azureedge.net/publicartifacts/aivons.govern360-2afbc182-a31c-4f59-936b-80d7d81be0a9/image0_govern360logo320.png",
+    "serviceDescription": "Govern360 is a SaaS platform for discovering and inventorying AI applications, models, agents, and non-human identities across supported enterprise environments. It helps security and governance teams review ownership, permissions, and exposure, document governance decisions, and retain supporting evidence. The current commercial deployment uses Netlify for application hosting and Supabase for managed database and authentication services. AIVONS is pursuing FedRAMP 20x Class A and seeking an Initial Implementation Marketplace listing for Govern360. Proposed federal use: federal agency security, IT, and governance teams would use Govern360 directly to inventory AI applications and agents in supported environments, review ownership and permissions, document approved use and exceptions, and collect evidence for internal oversight."
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Artificial Intelligence (AI)",
+      "Cybersecurity & Risk Management",
+      "Governance, Risk, and Compliance (GRC)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://govern360.ai/trust.html",
+      "repositoryDescription": "Public Govern360 trust and subprocessors page. Security documentation requests are handled through the contact listed on the page.",
+      "authenticationRequired": false
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Security documentation inquiries",
+      "contactEmail": "legal@aivons.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Govern360 sales",
+      "contactEmail": "info@aivons.com",
+      "contactPhone": "928-612-3841"
+    }
+  ],
+  "ZD_frid_retro": "FR2707358097",
+  "id_matches_expected": false
+}

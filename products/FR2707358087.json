@@ -1,0 +1,87 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "UberEther OBID",
+    "ueiNumber": "TBQ8EKVY9CG4",
+    "providerName": "UberEther",
+    "serviceName": "Onboard.id",
+    "serviceAcronym": "OBID",
+    "serviceDescription": "Onboard.id is a purpose-built platform for onboarding applications into Identity Governance and Administration (IGA). In most agencies, many applications are never connected to the IGA system, so they sit outside access reviews, lifecycle management, and audit. The bottleneck usually is not the IGA tool. It is the manual, expert-dependent work of gathering application details and building each integration.\n\nOnboard.id replaces that work with a guided, structured workflow. Application owners register their application, define connectivity and account schema, and configure approval chains without needing deep IGA expertise. A built-in AI assistant and knowledge base help them through each step, and an IAM Architect tool generates an integration blueprint. The result is a ready-to-use IGA connector configuration file that the agency's identity team reviews and loads into its existing IGA platform.\n\nOnboard.id is IGA vendor-agnostic and works with the governance tools agencies already own. It is built and operated by UberEther, which has delivered ICAM to U.S. federal agencies for more than 15 years.",
+    "certificationType": "20x",
+    "website": "https://onboard.id",
+    "logo": "https://onboard.id/wp-content/uploads/2026/03/logo-scaled-2048x663.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Governance, Risk, and Compliance (GRC)",
+      "Artificial Intelligence (AI)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.onboard.id",
+      "repositoryDescription": "Onboard.id Trust Center.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Additional certification materials are available to federal agencies and FedRAMP. Request access at fedramp-security@uberether.com. No non-disclosure agreement is required."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Trust Center"
+        ],
+        "url": "https://trust.onboard.id",
+        "repositoryDescription": "Provider documentation: Architecture Overview, Networking Guide, Deployment Guide, User Guide, Admin Manual.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Available to federal agencies and FedRAMP. Request access at fedramp-security@uberether.com."
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Sales",
+      "contactEmail": "hello@uberether.com"
+    },
+    {
+      "contactType": "Security",
+      "contactEmail": "fedramp-security@uberether.com"
+    }
+  ],
+  "assessor": {
+    "name": "A-LIGN",
+    "assessorID": "138665"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "AI Vision Pipeline",
+      "serviceDescription": "Analyzes application walkthroughs to extract SAML, OIDC and LDAP settings and role/entitlement structures",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "DoD Mandate-Aligned Intake",
+      "serviceDescription": "Guided, self-service intake capturing application data aligned with federal guidance",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "Automated Configuration Generation",
+      "serviceDescription": "Generates ready-to-load configuration files for IGA systems such as SailPoint IdentityIQ",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "Joiner/Mover/Leaver & Birthright Automation",
+      "serviceDescription": "Lifecycle automation and birthright role assignments for onboarded applications",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "Pre-flight Compliance Checks",
+      "serviceDescription": "Validates configurations against requirements before they are loaded",
+      "securityCategory": "Moderate"
+    }
+  ],
+  "ZD_frid_retro": "FR2707358087",
+  "id_matches_expected": false
+}
