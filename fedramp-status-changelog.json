@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-15T05:02:26.112Z",
-    "total_entries": 2554,
+    "export_timestamp": "2026-12-15T17:14:29.626Z",
+    "total_entries": 2556,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -10980,7 +10980,7 @@
         "cert_path": "JAB",
         "cert_class": "Class C",
         "from_status": "FedRAMP Ready",
-        "to_status": "JAB Review",
+        "to_status": "FedRAMP In Process",
         "transition_date": "2023-04-25T04:00:00.000Z",
         "recorded_date": "2026-04-22T18:26:43.629Z"
       },
@@ -15366,12 +15366,12 @@
         "unique_id": "191fcdbc-2a30-4ff7-a54e-eb4adbf363f0",
         "product_id": "FR2206159758",
         "cert_type": "Rev5",
-        "cert_path": "JAB",
+        "cert_path": "Agency",
         "cert_class": "Class C",
-        "from_status": "JAB Review",
+        "from_status": "FedRAMP Certified",
         "to_status": "FedRAMP Certified",
         "transition_date": "2026-02-17T05:00:00.000Z",
-        "recorded_date": "2026-04-22T18:26:43.629Z"
+        "recorded_date": "2026-02-17T19:26:43.000Z"
       },
       {
         "unique_id": "f124ebc5-cec2-4ba4-b77b-cadda97c6b56",
@@ -28099,6 +28099,28 @@
         "to_status": "Initial Implementation",
         "transition_date": "2026-12-14T21:08:28.000Z",
         "recorded_date": "2026-12-14T21:13:01.573Z"
+      },
+      {
+        "unique_id": "0885CDE4-777F-41F8-AE36-93697C9B3716",
+        "product_id": "FR2206159758",
+        "cert_type": "Rev5",
+        "cert_path": "JAB",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2023-11-24T05:00:00.000Z",
+        "recorded_date": "2023-11-24T14:04:22.000Z"
+      },
+      {
+        "unique_id": "B3113567-AAEF-4E3D-91A6-259D193C34E7",
+        "product_id": "FR2206159758",
+        "cert_type": "Rev5",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP Certified",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2024-10-24T04:00:00.000Z",
+        "recorded_date": "2024-10-24T13:07:29.000Z"
       }
     ]
   }
