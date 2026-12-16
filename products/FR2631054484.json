@@ -6,7 +6,7 @@
     "providerName": "Anysphere, Inc.",
     "serviceName": "Grok Build (formerly Cursor Commercial Platform)",
     "serviceAcronym": "GROK20X",
-    "serviceDescription": "Grok Build (formerly Cursor Commercial Platform) and Grok Bot make up Anysphere, Inc. / SpaceXSI's AI-powered software development platform. It helps developers and teams understand, write, review, and maintain software through the Grok Build desktop app and terminal interface, Cloud Agents, Agent SDK / Deployed Agents, Grok Bot, Bugbot, Security Agents, PR Routing & Approval, and Enterprise Administration.\n\nFedRAMP granted 20x Program Class A (Pilot) certification on October 29, 2026. A-LIGN completed its independent Class C assessment on October 22, 2026, and Class C certification is currently under FedRAMP review (not yet granted). Each adopting federal agency determines its own FIPS 199 security category and issues its own authorization to use. Origin (SpaceXSI's Git hosting product) and Grok API are outside this offering and excluded from the assessed boundary.",
+    "serviceDescription": "Grok Build (formerly Cursor Commercial Platform) and Grok Bot make up Anysphere, Inc. (SpaceXSI)'s AI-powered software development platform. It covers 10 in-scope services: Grok Build Desktop, Grok Build TUI / CLI, Cloud Agents, Grok Build SDK, Agent SDK / Deployed Agents, Grok Bot, Bugbot, Security Agents, PR Routing & Approval, and Enterprise Administration.\n\nFedRAMP granted 20x Program Class A (Pilot) certification on October 29, 2026. A-LIGN completed its independent Class C assessment on October 22, 2026, and Class C certification is currently under FedRAMP review (not yet granted). Each adopting federal agency determines its own FIPS 199 security category and issues its own authorization to use. Origin (SpaceXSI's Git hosting product) and Grok API are outside this offering and excluded from the assessed boundary.",
     "certificationType": "20x",
     "certificationPath": "Program",
     "certificationClass": "C",
@@ -36,7 +36,7 @@
         "Secure Configuration Guidance"
       ],
       "url": "https://cursor.com/fedramp/secure-configuration-guide",
-      "repositoryDescription": "Public FedRAMP Secure Configuration Guide (v1.3) for Grok Build and Grok Bot covering 52 agency-configurable security settings, 10 admin lifecycle tasks, 16 Admin API checks, NIST SP 800-53 Rev 5 mappings, and architecture diagrams. Machine-readable versions are published publicly without sign-in as JSON (https://cursor.com/fedramp/secure-configuration-guide.json), Markdown (https://cursor.com/fedramp/secure-configuration-guide.md), and OSCAL 1.1.2 Component Definition JSON (https://cursor.com/fedramp/secure-configuration-guide.oscal.json).",
+      "repositoryDescription": "Public FedRAMP Secure Configuration Guide (v1.3) for Grok Build and Grok Bot helping agency admins configure secure defaults, admin roles, and API checks. Machine-readable formats are published publicly without sign-in as JSON (https://cursor.com/fedramp/secure-configuration-guide.json), Markdown (https://cursor.com/fedramp/secure-configuration-guide.md), and OSCAL 1.1.2 (https://cursor.com/fedramp/secure-configuration-guide.oscal.json).",
       "authenticationRequired": false
     },
     "additionalRepositories": [
@@ -173,7 +173,7 @@
         "name": "xAI Grok Inference",
         "provider": "xAI Corp.",
         "website": "https://x.ai",
-        "useCase": "Model inference and routing for Grok models; SpaceXSI inference data centers are outside the FR2631054484 AWS boundary."
+        "useCase": "Model inference and routing for customer-selected Grok models. These requests are processed in SpaceXSI (xAI) inference data centers, which are outside the FR2631054484 AWS boundary and were not part of the assessed boundary."
       }
     ]
   },

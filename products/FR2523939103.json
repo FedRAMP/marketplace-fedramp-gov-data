@@ -1,12 +1,12 @@
 {
   "serviceIdentification": {
     "fedRampPackageId": "FR2523939103",
-    "providerName": "Elastic Cloud Hosted",
+    "providerName": "Elastic",
     "serviceName": "Elastic Cloud Hosted - High",
-    "serviceAcronym": "Elastic Cloud Hosted - High",
-    "serviceDescription": "Elastic Cloud is a fully managed SaaS offering that brings the power of the Elastic Stack — including Elasticsearch, Kibana, and advanced capabilities like machine learning, alerting, and monitoring — to the cloud.\n\nDesigned for key use cases in Observability, Security, Search (including Vector Search), Elastic Cloud makes it easy to ingest, search, and analyze data from any source in real time.\nDeployments are preconfigured with use-case-optimized hardware profiles for logging, search, and analytics workloads, and can be customized to meet your performance or compliance needs. Elastic Cloud supports enterprise-grade security with features like role-based access control, SAML authentication, and encryption aligned with FedRAMP High standards.\n\nAs an open platform, Elastic Cloud also supports cross-cluster search and hybrid data architectures, allowing customers to unify data across Elastic’s cloud, self-managed environments, and other Elastic-compatible data sources.",
+    "serviceAcronym": "ECH",
+    "serviceDescription": "Elastic Cloud is Elastic's cloud-based offering of the Elastic Stack, including Elasticsearch and Kibana. It runs in AWS GovCloud (US-East) and is available only to U.S. federal, state, local, and tribal government customers on an Enterprise subscription. U.S. persons on U.S. soil deliver all support.\n\nElastic Cloud supports Search (including vector search), Observability, and Security use cases. Customers can ingest, search, and analyze data in real time, with built-in machine learning, alerting, and monitoring. Deployments use preconfigured hardware profiles for logging, search, and analytics workloads.\n\nSecurity features include, but are not limited to, role-based access control, SAML single sign-on, private connectivity, and encryption of data in transit and at rest. Connections use TLS 1.2 with FIPS-approved cipher suites.\n\nCustomers can use cross-cluster search to query data across deployments. Connecting to a cluster outside the authorization boundary is a customer responsibility, and customers must connect only to authorized systems.\n\nSome features that depend on Elastic-managed services outside the authorization boundary are not available. For the current list of supported features, see [Elastic Cloud FedRAMP documentation](https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/fedramp).",
     "certificationType": "Rev5",
-    "website": "https://elastic.co",
+    "website": "https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/fedramp",
     "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Elastic%20Logo.png"
   },
   "serviceProperties": {
@@ -25,7 +25,15 @@
       "Research",
       "Storage",
       "System Administration"
-    ]
+    ],
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://www.elastic.co/docs/deploy-manage/security",
+      "repositoryDescription": "Public Elastic documentation for securing Elastic deployments, including authentication, authorization, network security, and encryption settings.",
+      "authenticationRequired": false
+    }
   },
   "contactInformation": [
     {

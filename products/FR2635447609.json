@@ -4,7 +4,7 @@
     "providerName": "MyEvaluations.com Inc.",
     "serviceName": "MyEvaluations",
     "serviceAcronym": "MYEVAL",
-    "serviceDescription": "MyEvaluations is an integrated SaaS platform for medical education\nmanagement, supporting assessments and competency management,\ncurriculum, scheduling and clinical hours, procedure and patient logs,\nonboarding and credentialing, accreditation workflows, institutional\nreporting, analytics, and continuous educational improvement.",
+    "serviceDescription": "MyEvaluations is an integrated SaaS platform for health professions education, competency assessment, and medical readiness. It supports graduate medical education (GME), physician assistant (PA) training, and other clinical and military medical training programs. Capabilities include configurable assessments, competency and Individual Critical Task List (ICTL) tracking, post-mission debriefing assessments, curriculum and scheduling, clinical hours, procedure and patient logs, onboarding and credentialing, accreditation workflows, and institutional reporting and analytics for continuous improvement. MyEvaluations holds FedRAMP 20x Class A Certification and is actively pursuing Class C Certification, with submission of its updated Certification Package targeted for 2027.",
     "certificationType": "20x",
     "website": "https://www.myevaluations.com/",
     "logo": "https://site-assets.plasmic.app/e0d717efc79e1714572b0ff755fc9dba.svg",
@@ -108,11 +108,19 @@
   "certifiedServices": [
     {
       "serviceName": "MyEvaluations",
-      "serviceDescription": "Integrated medical education management SaaS platform\nsupporting assessments and competencies, educational\noperations, learning and development, analytics, accreditation and\ninstitutional reporting, onboarding and credentialing, and related\nadministrative workflows."
+      "serviceDescription": "MyEvaluations is an integrated SaaS platform for health professions education, competency assessment, and medical readiness. It supports graduate medical education (GME), physician assistant (PA) training, and other clinical and military medical training programs. Capabilities include configurable assessments, competency and Individual Critical Task List (ICTL) tracking, post-mission debriefing assessments, curriculum and scheduling, clinical hours, procedure and patient logs, onboarding and credentialing, accreditation workflows, and institutional reporting and analytics for continuous improvement. MyEvaluations holds FedRAMP 20x Class A Certification and is actively pursuing Class C Certification, with submission of its updated Certification Package targeted for 2027."
     },
     {
-      "serviceName": "NA",
-      "serviceDescription": "NA"
+      "serviceName": "Evaluations and Competency Management",
+      "serviceDescription": "Configurable assessments, competency tracking, milestones, narrative feedback, and performance improvement workflows within the MyEvaluations SaaS Public Cloud offering."
+    },
+    {
+      "serviceName": "Medical Readiness and ICTL Tracking",
+      "serviceDescription": "Tracking of Individual Critical Task List requirements, skills assessments, and completion of medical readiness training requirements within the MyEvaluations SaaS Public Cloud offering."
+    },
+    {
+      "serviceName": "Mission Debriefing Assessments",
+      "serviceDescription": "Configurable assessments for documenting post-mission debriefing feedback and evaluating individual or team performance within the MyEvaluations SaaS Public Cloud offering."
     }
   ],
   "ZD_frid_retro": "FR2635447609",

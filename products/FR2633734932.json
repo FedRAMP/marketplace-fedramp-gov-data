@@ -32,7 +32,7 @@
       "repositoryDescription": "FedRAMP 20x Class A certification data for Alira: rule and control status, automated validation evidence, and the Ongoing Certification Report.",
       "accessRequestInstructions": "To request access to the gated portions of the Trust Center, email security@alira.tech with your name, organization, and the reason for your request. An administrator will provision an account and respond with login instructions."
     },
-    "nextOngoingCertificationReportDate": "2026-12-15"
+    "nextOngoingCertificationReportDate": "2027-01-20"
   },
   "contactInformation": [
     {
@@ -56,7 +56,7 @@
   "certifiedServices": [
     {
       "serviceName": "Requester Portal",
-      "serviceDescription": "Public-facing interface for submitting Freedom of Information Act requests and receiving sanitized, redacted documents. Authenticated with Login.gov at IAL2.",
+      "serviceDescription": "Public-facing interface for submitting Freedom of Information Act requests and receiving sanitized, redacted documents. Sign-in is through an Amazon Cognito user pool with required MFA.",
       "dateAvailable": "2026-06-30",
       "securityCategory": {
         "confidentiality": "Moderate",
@@ -67,7 +67,7 @@
     },
     {
       "serviceName": "Analyst Portal",
-      "serviceDescription": "Agency case management for FOIA processing: access to unredacted records, document ingestion, redaction tooling, workflow and disposition tracking; not publicly routable. Sign-in is password-based today; agency SSO/IdP federation with PIV/CAC and required MFA is built and infrastructure-ready, pending application cutover.",
+      "serviceDescription": "Agency case management for FOIA processing: access to unredacted records, document ingestion, redaction tooling, workflow and disposition tracking; not publicly routable. Sign-in is through an Amazon Cognito user pool with required MFA.",
       "dateAvailable": "2026-06-30",
       "securityCategory": {
         "confidentiality": "Moderate",
@@ -78,7 +78,7 @@
     },
     {
       "serviceName": "External Stakeholder Portal",
-      "serviceDescription": "Collaborative document review for authorized external parties such as consultants and inter-agency reviewers. Role-based access limits visibility to assigned matters only. Sign-in is password-based today; required MFA is built and infrastructure-ready, pending application cutover.",
+      "serviceDescription": "Collaborative document review for authorized external parties such as consultants and inter-agency reviewers. Role-based access limits visibility to assigned matters only. Sign-in is through an Amazon Cognito user pool with required MFA.",
       "dateAvailable": "2026-06-30",
       "securityCategory": {
         "confidentiality": "Moderate",
@@ -111,7 +111,7 @@
     },
     {
       "serviceName": "Authentication and Access Management",
-      "serviceDescription": "Role-based access control across all portals. The Requester Portal authenticates with Login.gov at IAL2 today. Staff (analyst and contributor) sign-in is password-based today; Cognito-based sign-in with agency SSO/IdP federation, PIV/CAC and required MFA is built and infrastructure-ready, pending application cutover.",
+      "serviceDescription": "Role-based access control across all portals. Requesters sign in through the requester Amazon Cognito user pool; analysts and contributors sign in through the staff Amazon Cognito user pool. Both pools require MFA. Roles are held in the application database.",
       "dateAvailable": "2026-06-30",
       "securityCategory": {
         "confidentiality": "High",
