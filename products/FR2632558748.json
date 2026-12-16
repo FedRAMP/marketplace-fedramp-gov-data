@@ -9,7 +9,7 @@
     "serviceDescription": "A cloud-based AI inference platform that provides managed model deployment, autoscaling, and serving infrastructure for production machine learning workloads.",
     "certificationType": "20x",
     "website": "https://www.baseten.co",
-    "logo": "https://www.baseten.co/brand/svg/Baseten_Logotype-9.svg"
+    "logo": "https://y6ocbfncblqcvi7q.public.blob.vercel-storage.com/baseten-logo-light%20%282%29.svg"
   },
   "serviceProperties": {
     "serviceType": [
@@ -83,16 +83,16 @@
     "schemaNote": "FRC-CLA-ASF requires providers to identify their Approved Alternative Security Framework. The published Overview schema defines no property for it, so it is carried here as a declared object."
   },
   "packageMetadata": {
-    "programStatus": "No FedRAMP ID has been assigned and no submission has been made to FedRAMP or any agency. This offering has an active FedRAMP Marketplace listing (Package ID FR2632558748; Phase: Initial Implementation; Status: Not yet certified). The Security Decision Record covers all 40 FedRAMP rules applicable to Class A (mandatory, recommended, and relevant optional) per the FedRAMP 20x Class A Ruleset Reference, and includes sample Initial/Ongoing Incident Report artifacts plus a Final Incident Report template. The Security Decision Record and Ongoing Certification Report conform to the published FedRAMP JSON schemas, confirmed by structural validation against each schema's required fields, types, and enums. As of 2026-10-21: 31 of 40 items are Implemented, 3 are Partially Implemented, and 6 are Not Implemented (predominantly optional practices Baseten has deliberately not adopted). Baseten's SOC 2 Type II report is the designated FRC-CLA-ASF Approved Alternative Security Framework, serving as the independent assessment source wherever its scope covers an item. One open item remains outside the rule set itself: the Marketplace listing shows Class 'Unknown', which Baseten is reconciling with FedRAMP against this package's documented Class A path.",
+    "programStatus": "No FedRAMP ID has been assigned and no submission has been made to FedRAMP or any agency. This offering has an active FedRAMP Marketplace listing (Package ID FR2632558748; Phase: Initial Implementation; Status: Not yet certified). The Security Decision Record covers all 44 FedRAMP rules applicable to Class A per the FedRAMP 20x Class A Ruleset Reference — including the General Provider Responsibilities rules (FRC-CSO-FCP, FRC-CSO-PKG, FRC-CSO-JSN, FRC-CSO-MRA, FRC-CSO-POP) and FRC-CLA-EAM — and includes sample Initial/Ongoing Incident Report artifacts plus a Final Incident Report template. As of 2026-10-26: 35 of 44 items are Implemented, 3 are Partially Implemented, and 6 are Not Implemented. Baseten's updated SOC 2 Type II report and associated bridge letter are confirmed available via the Trust Center, satisfying FRC-CLA-EAM. Baseten's SOC 2 Type II report is the designated FRC-CLA-ASF Approved Alternative Security Framework, serving as the independent assessment source wherever its scope covers an item. One open item remains outside the rule set itself: the Marketplace listing shows Class 'Unknown', which Baseten is reconciling with FedRAMP against this package's documented Class A path.",
     "accountableOfficial": {
       "name": "",
       "title": "Security Team",
       "email": "security@baseten.co",
       "note": "Baseten's Security Team (security@baseten.co) serves as the accountable point of contact for the FedRAMP program."
     },
-    "version": "1.0",
-    "dateAndTimeOfLastUpdate": "2026-10-21T00:00:00Z",
-    "sourceOfUpdate": "Assembled from Baseten's live Vanta FedRAMP 20x:2026 compliance program and SOC 2 Type II report (Sensiba LLP) by the Baseten Security and Compliance team.",
+    "version": "1.2",
+    "dateAndTimeOfLastUpdate": "2026-10-26T00:00:00Z",
+    "sourceOfUpdate": "Assembled from Baseten's live Vanta FedRAMP 20x:2026 compliance program and SOC 2 Type II report (Sensiba LLP) by the Baseten Security and Compliance team. Updated 2026-10-24 to address FedRAMP PMO feedback that CPO-CSX-CPM, FRC-CSO-FCP, FRC-CSO-MRA, and FRC-CLA-EAM were not populating in this record.",
     "schemaNote": "CPO-CSO-MTD requires this metadata in the Certification Package Overview. The published Overview schema defines no property for it, so it is carried here as a declared object, consistent with the approach used in comparable Class A packages."
   },
   "documentationOverview": {
@@ -114,7 +114,7 @@
           "PDF"
         ],
         "access": "Internal",
-        "summary": "Implementation, validation, and assessment status for all 40 FedRAMP rules applicable to Class A per the FedRAMP 20x Class A Ruleset Reference — the 23 mandatory FRC-CLA-MFR items (16 supporting FedRAMP requirements plus the 7 Key Security Indicators) plus all applicable Recommended and relevant Optional rules — drawn from live Vanta control and test data and Baseten's SOC 2 Type II report."
+        "summary": "Implementation, validation, and assessment status for all 44 FedRAMP rules applicable to Class A per the FedRAMP 20x Class A Ruleset Reference — the 23 mandatory FRC-CLA-MFR items (16 supporting FedRAMP requirements plus the 7 Key Security Indicators), FRC-CLA-EAM, CPO-CSX-CPM, and all other applicable Recommended and relevant Optional rules — validated against Baseten's SOC 2 Type II report (Sensiba LLP), the designated FRC-CLA-ASF Approved Alternative Security Framework and primary independent assessment source for this Class A Certification."
       },
       {
         "name": "Ongoing Certification Report",

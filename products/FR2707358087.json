@@ -7,7 +7,7 @@
     "serviceAcronym": "OBID",
     "serviceDescription": "Onboard.id is a purpose-built platform for onboarding applications into Identity Governance and Administration (IGA). In most agencies, many applications are never connected to the IGA system, so they sit outside access reviews, lifecycle management, and audit. The bottleneck usually is not the IGA tool. It is the manual, expert-dependent work of gathering application details and building each integration.\n\nOnboard.id replaces that work with a guided, structured workflow. Application owners register their application, define connectivity and account schema, and configure approval chains without needing deep IGA expertise. A built-in AI assistant and knowledge base help them through each step, and an IAM Architect tool generates an integration blueprint. The result is a ready-to-use IGA connector configuration file that the agency's identity team reviews and loads into its existing IGA platform.\n\nOnboard.id is IGA vendor-agnostic and works with the governance tools agencies already own. It is built and operated by UberEther, which has delivered ICAM to U.S. federal agencies for more than 15 years.",
     "certificationType": "20x",
-    "website": "https://onboard.id",
+    "website": "https://onboard.id/",
     "logo": "https://onboard.id/wp-content/uploads/2026/03/logo-scaled-2048x663.png"
   },
   "serviceProperties": {
@@ -18,7 +18,9 @@
     "businessCategory": [
       "Cybersecurity & Risk Management",
       "Governance, Risk, and Compliance (GRC)",
-      "Artificial Intelligence (AI)"
+      "System Administration",
+      "Operations Management",
+      "Data Management"
     ],
     "trustCenter": {
       "repositoryType": [
@@ -29,22 +31,20 @@
       "authenticationRequired": true,
       "accessRequestInstructions": "Additional certification materials are available to federal agencies and FedRAMP. Request access at fedramp-security@uberether.com. No non-disclosure agreement is required."
     },
-    "additionalRepositories": [
-      {
-        "repositoryType": [
-          "Trust Center"
-        ],
-        "url": "https://trust.onboard.id",
-        "repositoryDescription": "Provider documentation: Architecture Overview, Networking Guide, Deployment Guide, User Guide, Admin Manual.",
-        "authenticationRequired": true,
-        "accessRequestInstructions": "Available to federal agencies and FedRAMP. Request access at fedramp-security@uberether.com."
-      }
-    ]
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.onboard.id/offerings/onboard-id/secure-configuration-guide.pdf",
+      "repositoryDescription": "Onboard.id Secure Configuration Guide.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": []
   },
   "contactInformation": [
     {
       "contactType": "Sales",
-      "contactEmail": "hello@uberether.com"
+      "contactEmail": "fedramp@uberether.com"
     },
     {
       "contactType": "Security",
@@ -57,28 +57,33 @@
   },
   "certifiedServices": [
     {
-      "serviceName": "AI Vision Pipeline",
-      "serviceDescription": "Analyzes application walkthroughs to extract SAML, OIDC and LDAP settings and role/entitlement structures",
+      "serviceName": "IGA Config Generator",
+      "serviceDescription": "Download a ready-to-load IGA configuration file directly from intake data, compatible with major IGA platforms. No manual coding required at any step.",
       "securityCategory": "Moderate"
     },
     {
-      "serviceName": "DoD Mandate-Aligned Intake",
-      "serviceDescription": "Guided, self-service intake capturing application data aligned with federal guidance",
+      "serviceName": "DoD-Mandate-Aligned Intake",
+      "serviceDescription": "Structured forms capturing system owners, classification levels, connector types, entitlements, and risk, built exactly to DoD guidance requirements.",
       "securityCategory": "Moderate"
     },
     {
-      "serviceName": "Automated Configuration Generation",
-      "serviceDescription": "Generates ready-to-load configuration files for IGA systems such as SailPoint IdentityIQ",
+      "serviceName": "Birthright Roles and Pre-Flight Checks",
+      "serviceDescription": "Auto-assign access by position code. Verify training, clearance, and citizenship before granting access, every time, for every application.",
       "securityCategory": "Moderate"
     },
     {
-      "serviceName": "Joiner/Mover/Leaver & Birthright Automation",
-      "serviceDescription": "Lifecycle automation and birthright role assignments for onboarded applications",
+      "serviceName": "DD Form 2875 Approval Workflows",
+      "serviceDescription": "Define chains matching supervisor, ISSO, data owner, and security manager, or simplify based on role attributes and organizational structure.",
       "securityCategory": "Moderate"
     },
     {
-      "serviceName": "Pre-flight Compliance Checks",
-      "serviceDescription": "Validates configurations against requirements before they are loaded",
+      "serviceName": "Joiner / Mover / Leaver Automation",
+      "serviceDescription": "Provision on day one, update on role change, revoke within 24 hours of separation. Lifecycle governance applied to every onboarded application.",
+      "securityCategory": "Moderate"
+    },
+    {
+      "serviceName": "Kanban Project Pipeline",
+      "serviceDescription": "A single pane of glass for every application in flight: submitted, approved, in-progress, complete. Real-time visibility for teams and stakeholders.",
       "securityCategory": "Moderate"
     }
   ],

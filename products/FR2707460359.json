@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "version": "1.2",
+    "lastUpdated": "2026-12-15T22:00:00Z",
+    "updateSource": "Maven AGI, Inc. (L. Ganti, Head of Compliance): v1.2 aligns third-party information resources with the in-boundary list submitted to A-LIGN (MAS-CSO-TPR, Nov 2026) and uses Azure's FedRAMP ID. v1.1 (2026-12-15): added metadata, accountable official and third-party information resources; Secure Configuration Guide timing updated to Q1 2027. v1.0 (2026-12-14): initial public listing information.",
+    "accountableOfficial": {
+      "name": "Lakshminarayana Ganti",
+      "title": "Head of Compliance",
+      "organization": "Maven AGI, Inc.",
+      "email": "fedramp-security@mavenagi.com"
+    }
+  },
+  "serviceIdentification": {
+    "fedRampPackageId": "Maven AGI, Inc. / Maven AGI Platform",
+    "ueiNumber": "WVA5X6YTGR45",
+    "providerName": "Maven AGI, Inc.",
+    "serviceName": "Maven AGI Conversational and Agentic AI Platform",
+    "serviceAcronym": "Maven AGI Platform",
+    "serviceDescription": "The Maven AGI Platform is an AI-native, cloud-based (SaaS) enterprise customer experience platform that enables organizations to automate and enhance customer support at scale through AI-powered agents. Agents integrate with existing CRM, ticketing and knowledge systems to resolve inquiries across digital (chat, email) and voice channels, and escalate to the organization's human agents when needed. Administrators configure, test and monitor agents in Agent Designer, with role-based access and analytics. All services are software-delivered (no human agents, BPO or call center staffing) and hosted on Microsoft Azure in the United States.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "C",
+    "website": "https://www.mavenagi.com",
+    "logo": "https://www.mavenagi.com/brand/maven-logo.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Artificial Intelligence (AI)",
+      "Customer Service",
+      "Contact Center",
+      "Communication"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.mavenagi.com",
+      "repositoryDescription": "Maven AGI Trust Center (Secureframe): security, privacy and compliance information, including the FedRAMP 20x Class C progress page. Holds the SOC 2 Type II + HIPAA/HITECH report, ISO/IEC 27001, 27017, 27018, 27701 and 42001 certificates, PCI DSS v4.0.1 Level 1 AOC, GDPR and CCPA/CPRA assessments, CSA STAR and CSA AI STAR, penetration test letter of attestation, DPA and security documentation.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "The Trust Center is public. Restricted documents (for example audit reports and the FedRAMP Mini SDR) can be requested from the Resources page and are released after review, which may require an NDA."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guide"
+      ],
+      "url": "https://trust.mavenagi.com",
+      "repositoryDescription": "Secure configuration guidance for the Maven AGI Platform. Currently available on request; a full public guide is planned for Q1 2027.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "Request through the Maven AGI Trust Center or by emailing fedramp-security@mavenagi.com."
+    },
+    "nextOngoingCertificationReportDate": "2027-03-16"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Maven AGI FedRAMP Security Inbox",
+      "contactEmail": "fedramp-security@mavenagi.com",
+      "contactPhone": "+1 (617) 237-6046"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Lakshminarayana Ganti, Head of Compliance",
+      "contactEmail": "ganti@mavenagi.com",
+      "contactPhone": "+1 (617) 237-6046"
+    }
+  ],
+  "assessor": {
+    "name": "A-LIGN Compliance and Security, Inc. dba A-LIGN",
+    "assessorID": "138665"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Maven AGI Platform",
+      "serviceDescription": "The Maven AGI Platform is an AI-native, cloud-based (SaaS) enterprise customer experience platform that enables organizations to automate and enhance customer support at scale through AI-powered agents. Agents integrate with existing CRM, ticketing and knowledge systems to resolve inquiries across digital (chat, email) and voice channels, and escalate to the organization's human agents when needed. Administrators configure, test and monitor agents in Agent Designer, with role-based access and analytics. All services are software-delivered (no human agents, BPO or call center staffing) and hosted on Microsoft Azure in the United States."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Microsoft Azure Commercial Cloud (FedRAMP High): hosting for the Maven AGI Platform in US regions (compute, storage, databases, networking), including Azure OpenAI Service for AI model inference."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Cloudflare",
+        "provider": "Cloudflare, Inc.",
+        "useCase": "Edge network, TLS termination and secure tunnel for inbound traffic to the platform.",
+        "website": "https://www.cloudflare.com"
+      },
+      {
+        "name": "Datadog",
+        "provider": "Datadog, Inc.",
+        "useCase": "Monitoring, logging and security event management (SIEM) for the platform.",
+        "website": "https://www.datadoghq.com"
+      },
+      {
+        "name": "GitHub",
+        "provider": "GitHub, Inc.",
+        "useCase": "Source code management, CI/CD and dependency scanning.",
+        "website": "https://github.com"
+      },
+      {
+        "name": "Pulumi",
+        "provider": "Pulumi Corporation",
+        "useCase": "Infrastructure as code for platform deployment.",
+        "website": "https://www.pulumi.com"
+      },
+      {
+        "name": "Elastic Cloud",
+        "provider": "Elastic N.V.",
+        "useCase": "Knowledge and conversation search that agents answer from.",
+        "website": "https://www.elastic.co"
+      },
+      {
+        "name": "Temporal Cloud",
+        "provider": "Temporal Technologies, Inc.",
+        "useCase": "Workflow orchestration for knowledge ingestion.",
+        "website": "https://temporal.io"
+      },
+      {
+        "name": "OpenAI API",
+        "provider": "OpenAI",
+        "useCase": "AI model inference, including realtime voice and call summaries, under zero data retention.",
+        "website": "https://openai.com"
+      },
+      {
+        "name": "Anthropic API",
+        "provider": "Anthropic",
+        "useCase": "AI model inference for text agents, available as an alternate model provider.",
+        "website": "https://www.anthropic.com"
+      },
+      {
+        "name": "Google Vertex AI",
+        "provider": "Google LLC",
+        "useCase": "AI model inference for text agents, available as an alternate model provider.",
+        "website": "https://cloud.google.com/vertex-ai"
+      },
+      {
+        "name": "Vercel AI Gateway",
+        "provider": "Vercel Inc.",
+        "useCase": "AI model routing for specific features (Intelligent Fields and voice tool selection).",
+        "website": "https://vercel.com"
+      },
+      {
+        "name": "Auth0",
+        "provider": "Okta, Inc.",
+        "useCase": "Customer administrator sign-in and authentication.",
+        "website": "https://auth0.com"
+      },
+      {
+        "name": "PlanetScale",
+        "provider": "PlanetScale, Inc.",
+        "useCase": "Application metadata lookups for authentication (no conversation content).",
+        "website": "https://planetscale.com"
+      },
+      {
+        "name": "Sentry",
+        "provider": "Functional Software, Inc. (Sentry)",
+        "useCase": "Application error monitoring.",
+        "website": "https://sentry.io"
+      },
+      {
+        "name": "Apify",
+        "provider": "Apify Technologies",
+        "useCase": "Crawling of public web pages for knowledge ingestion (public content only).",
+        "website": "https://apify.com"
+      },
+      {
+        "name": "Phonic",
+        "provider": "Phonic",
+        "useCase": "Voice (speech-to-speech) model for voice conversations.",
+        "website": "https://phonic.co"
+      },
+      {
+        "name": "Twilio",
+        "provider": "Twilio Inc.",
+        "useCase": "Telephony for voice conversations.",
+        "website": "https://www.twilio.com"
+      },
+      {
+        "name": "Inngest",
+        "provider": "Inngest, Inc.",
+        "useCase": "Background job processing for voice workflows.",
+        "website": "https://www.inngest.com"
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2707460359",
+  "id_matches_expected": false
+}

@@ -1,0 +1,68 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Medeloop Analytics (MLA)",
+    "providerName": "Medeloop",
+    "serviceName": "Medeloop Analytics",
+    "serviceAcronym": "MLA",
+    "serviceDescription": "Medeloop Analytics is an AI research platform for healthcare data. A researcher asks a clinical or public-health question in plain English; Medeloop's AI research agent designs the study with the researcher, builds the patient cohort, runs the biostatistics, verifies its own results against an independent check, and returns an auditable report with figures, tables and a journal-style abstract. The researcher does not write code.\n\nAnalysis runs inside the cloud account where the data already resides, in isolated microVMs with no internet access, reached only over private cloud networking. Each job receives short-lived, read-only credentials scoped to a single researcher and a single dataset. Raw records are not copied out of the customer environment; what returns to the platform are the results of each analysis step, designed to be aggregate statistics and screened before release.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
+    "website": "https://medeloop.ai",
+    "logo": "https://medeloop.ai/fedramp/medeloop-analytics-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Hybrid Cloud",
+    "businessCategory": [
+      "Analytics",
+      "Artificial Intelligence (AI)",
+      "Research"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://medeloop.ai/trust",
+      "repositoryDescription": "Public Trust Center. Sets out the independent attestations Medeloop holds, the regulations it operates under, the control frameworks its controls map to, how customer data is protected, and the status of this FedRAMP certification effort. Certification documents and the SOC 2 report are available on request through the contacts listed there.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Public Certification Data"
+        ],
+        "url": "https://medeloop.ai/fedramp/",
+        "repositoryDescription": "Public FedRAMP certification data for Medeloop Analytics, including this Certification Package Overview in machine-readable form.",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Primary",
+      "contactName": "Medeloop FedRAMP Program",
+      "contactEmail": "fedramp@medeloop.ai"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Medeloop Security",
+      "contactEmail": "security@medeloop.ai"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Medeloop Sales",
+      "contactEmail": "sales@medeloop.ai"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Medeloop Analytics",
+      "serviceDescription": "The complete Medeloop Analytics platform: the research agent that designs a study with the researcher, builds the patient cohort, runs the biostatistics, verifies its results against an independent check, and returns an auditable report. Includes the web application, the research agent and supporting services, and the analysis sandbox deployed into the customer cloud account."
+    }
+  ],
+  "ZD_frid_retro": "FR2707460378",
+  "id_matches_expected": false
+}

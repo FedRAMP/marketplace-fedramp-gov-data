@@ -1,0 +1,54 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Pluto Security Inc. (Pluto)",
+    "providerName": "Pluto Security Inc.",
+    "serviceName": "Pluto AI Workspace Security Platform",
+    "serviceAcronym": "Pluto",
+    "serviceDescription": "Agentless AI workspace and endpoint security platform that helps organizations discover, assess, govern, and enforce controls over the AI tools, agents, MCP servers, integrations, and AI-generated applications their employees use.",
+    "certificationType": "20x",
+    "website": "https://pluto.security",
+    "logo": "https://pluto.security/wp-content/uploads/2025/11/footer-logo.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management",
+      "Artificial Intelligence (AI)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.pluto.security/",
+      "repositoryDescription": "Pluto Security Trust Center with security and compliance documentation.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Visit https://trust.pluto.security/ and submit an access request. Requests are reviewed by Pluto's security team."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://docs.pluto.security/getting-started/security-best-practices",
+      "repositoryDescription": "Recommended settings for securely configuring a Pluto tenant: access control, identity (SSO, SCIM, MFA), API keys, integrations, and monitoring.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "The guide is part of the Pluto documentation site. Pluto customers sign in with their Pluto account. Federal agencies evaluating Pluto can request access from the Security contact listed in this file."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Gil Maman",
+      "contactEmail": "gil@pluto.security"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Omer Bejerano",
+      "contactEmail": "omer.be@pluto.security"
+    }
+  ],
+  "ZD_frid_retro": "FR2707460403",
+  "id_matches_expected": false
+}

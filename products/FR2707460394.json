@@ -1,0 +1,86 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Pynecone, Inc. - Reflex Cloud Platform (RXC) - FedRAMP ID pending",
+    "ueiNumber": "USVHDMHKCRP5",
+    "providerName": "Pynecone, Inc. (Reflex)",
+    "serviceName": "Reflex Cloud Platform",
+    "serviceAcronym": "RXC",
+    "serviceDescription": "The Reflex Cloud Platform is a hosted platform for building, deploying and running internal and public web applications written in Python. It includes Reflex Build, an AI-assisted application-generation service at build.reflex.dev, and managed hosting that compiles, deploys and runs the applications customers create. The Reflex platform lets agencies connect all their data and build tools or websites from it. The platform handles deployment, access audit logs and more. The Reflex Cloud Platform is intended for direct use by agency customers, who integrate it into federal information systems that will receive an agency Authorization to Operate (ATO). The open-source Reflex framework used independently, and customer-operated self-hosted or on-premises deployments, are not part of this offering.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
+    "website": "https://reflex.dev",
+    "logo": "https://reflex.dev/fedramp/reflex-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS",
+      "PaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Development Tools",
+      "Artificial Intelligence (AI)"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.reflex.dev",
+      "repositoryDescription": "Reflex trust center: certification data, SOC 2 reports, penetration test summary and policy index, with a documented API.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Public materials need no sign-in. For restricted materials, request access on the trust center (https://trust.reflex.dev) or by email to security@reflex.dev. FedRAMP and federal agencies get access without signing an agreement. Each grant is a personal or system access token that works in the browser and the documented API."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Public FedRAMP Information"
+        ],
+        "url": "https://reflex.dev/fedramp/",
+        "repositoryDescription": "Human-readable FedRAMP information, service list and documentation overview.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Availability Status"
+        ],
+        "url": "https://status.reflex.dev",
+        "repositoryDescription": "Current and historical availability of Reflex Cloud services.",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Reflex Security Team",
+      "contactEmail": "security@reflex.dev"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Reflex Sales",
+      "contactEmail": "sales@reflex.dev"
+    }
+  ],
+  "advisors": [
+    {
+      "name": "Usul"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Reflex Build",
+      "serviceDescription": "AI-assisted generation of Python web applications from prompts, with an in-browser editor. Proposed security category: Moderate. Not authorized by FedRAMP yet."
+    },
+    {
+      "serviceName": "Reflex Hosting",
+      "serviceDescription": "Managed build, deployment and runtime hosting for applications created with Reflex Build or the Reflex framework. Proposed security category: Moderate. Not authorized by FedRAMP yet."
+    },
+    {
+      "serviceName": "Reflex Cloud Platform control plane and account management",
+      "serviceDescription": "Organization, user, SSO (SAML and OIDC), role-based permissions, audit logs and billing. Proposed security category: Moderate. Not authorized by FedRAMP yet."
+    }
+  ],
+  "ZD_frid_retro": "FR2707460394",
+  "id_matches_expected": false
+}

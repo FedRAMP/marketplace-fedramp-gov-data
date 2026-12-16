@@ -1,14 +1,17 @@
 {
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "fedRampPackageId": "FR2332984245",
+    "ueiNumber": "E3Y8C7CU9RD8",
     "providerName": "ChargePoint, Inc.",
     "serviceName": "CP Fed Cloud",
-    "serviceAcronym": "CP Fed Cloud",
-    "serviceDescription": "The information system manages the use of and processes the transactions/ sessions for electric vehicle charging for stations sold to US federal and associated customers. The cloud information system communicates with charging stations located at client sites, facilitating interactions between public and government users and the charging infrastructure, establishes/ initiates charging sessions, and accepts payments and/or account authorization for station use. The system stores customer/ organizational information to provide services to the end user/ customer/ organization. The system identifies and validates authorized users of the charging infrastructure and updates user/ organizational account with usage statistics.",
+    "serviceAcronym": "CP FED CLOUD",
+    "serviceDescription": "The information system manages the use of and processes the transactions/sessions for electric vehicle charging for stations sold to US federal and associated customers. The cloud information system communicates with charging stations located at client sites, facilitating interactions between public and government users and the charging infrastructure, establishes/initiates charging sessions, and accepts payments and/or account authorization for station use. The system identifies and validates authorized users of the charging infrastructure and updates user/organizational account with usage statistics.",
     "certificationType": "Rev5",
+    "certificationPath": "Agency",
+    "certificationClass": "B",
     "website": "https://www.chargepoint.com",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/ChargePoint%20Logo.png",
-    "ueiNumber": "E3Y8C7CU9RD8"
+    "logo": "https://www.chargepoint.com/app/uploads/2026/10/ChargePoint-Logo.svg"
   },
   "serviceProperties": {
     "serviceType": [
@@ -22,17 +25,25 @@
   "contactInformation": [
     {
       "contactType": "Security",
+      "contactName": "Johanna Marie Terronez Smith",
+      "contactEmail": "johanna.terronez@chargepoint.com"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Rupali Bali",
+      "contactEmail": "rupali.bali@chargepoint.com"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "ChargePoint Information Security",
       "contactEmail": "infosec@chargepoint.com"
     },
     {
       "contactType": "Sales",
+      "contactName": "ChargePoint Federal Sales",
       "contactEmail": "fedramp@chargepoint.com"
     }
   ],
-  "assessor": {
-    "name": "First Information Technology Services, Inc.",
-    "assessorID": "137801"
-  },
   "ZD_frid_retro": "FR2332984245",
   "id_matches_expected": true
 }

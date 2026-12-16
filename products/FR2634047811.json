@@ -5,10 +5,12 @@
     "providerName": "86Borders LLC",
     "serviceName": "86Borders ConnectAllCare",
     "serviceAcronym": "86B-CAC",
-    "serviceDescription": "86Borders is the trusted partner for health plans seeking measurable outcomes and quality improvement through human-first member engagement. By pairing local Care Coordinators with our ConnectAllCare (CAC) platform, we help payers and other risk-bearing entities reach hard-to-engage members, overcome social and behavioral barriers, and translate genuine connection into improved outcomes, higher quality scores, and healthier communities. 86Borders ConnectAllCare is a cloud-based healthcare coordination platform managing patient engagement and social care, deployed on AWS Commercial infrastructure.\n\n### Certification Package Metadata [CPO-CSO-MTD]\n- **Accountable Official:** Dan McDonald, Chief Executive Officer (CEO) (dmcdonald@86borders.com)\n- **Version:** 1.0.7\n- **Date and Time of Last Update:** 2026-12-07T17:40:00.000Z\n- **Source of Update:** Manual",
+    "serviceDescription": "86Borders is the trusted partner for health plans seeking measurable outcomes and quality improvement through human-first member engagement. By pairing local Care Coordinators with our ConnectAllCare (CAC) platform, we help payers and other risk-bearing entities reach hard-to-engage members, overcome social and behavioral barriers, and translate genuine connection into improved outcomes, higher quality scores, and healthier communities. 86Borders ConnectAllCare is a cloud-based healthcare coordination platform managing patient engagement and social care, deployed on AWS Commercial infrastructure.\n\n### Certification Package Metadata [CPO-CSO-MTD]\n- **Accountable Official:** Dan McDonald, Chief Executive Officer (CEO) (dmcdonald@86borders.com)\n- **Version:** 1.0.8\n- **Date and Time of Last Update:** 2026-12-15T17:19:00.000Z\n- **Source of Update:** Manual",
     "certificationType": "20x",
     "website": "https://www.86borders.com",
-    "logo": "https://www.86borders.com/wp-content/uploads/2026/07/86Borders-Logo-scaled-2.png"
+    "logo": "https://www.86borders.com/wp-content/uploads/2026/07/86Borders-Logo-scaled-2.png",
+    "certificationPath": "Program",
+    "certificationClass": "C"
   },
   "serviceProperties": {
     "serviceType": [
@@ -62,7 +64,7 @@
           "Cryptographic Modules"
         ],
         "url": "https://trust.paramify.com/86borders/connectallcare/deliverables",
-        "repositoryDescription": "FIPS 140-3 Cryptographic Modules inventory, NIST CMVP validation statuses, and FedRAMP boundary alignment across the Cloud Service Offering and supporting third-party resources",
+        "repositoryDescription": "FIPS 140-3 Cryptographic Modules inventory, NIST CMVP validation statuses, and FedRAMP boundary alignment across the Cloud Service Offering and supporting third-party resources.",
         "authenticationRequired": true,
         "accessRequestInstructions": "Access is restricted, if you wish to gain access select the 'Request Access' button on the Cryptographic Modules Table document(s) and follow the prompts."
       }
@@ -87,210 +89,28 @@
   },
   "certifiedServices": [
     {
-      "serviceName": "3rd Degree",
-      "serviceDescription": "Pre-employment background screening and credential verification platform. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
       "serviceName": "86Borders/ConnectAllCare",
       "serviceDescription": "Healthcare coordination platform managing patient engagement and social care. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "A-LIGN (A-SCEND)",
-      "serviceDescription": "Cybersecurity compliance automation and audit portal; configured for evidence collection and continuous monitoring. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon CloudFront",
-      "serviceDescription": "Global Content Delivery Network (CDN) service for fast web asset delivery. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon EC2 Container Registry (ECR)",
-      "serviceDescription": "Managed Docker container image registry service. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Elastic Compute Cloud (EC2)",
-      "serviceDescription": "Scalable virtual server infrastructure providing compute capacity. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Elastic Container Service (ECS)",
-      "serviceDescription": "Highly scalable container orchestration service for running Docker containers. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Elastic File System (EFS)",
-      "serviceDescription": "Network File System (NFS) storage service for scalable file-sharing. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon GuardDuty",
-      "serviceDescription": "Intelligent threat detection and continuous security monitoring service. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Inspector",
-      "serviceDescription": "Automated vulnerability management and security assessment service. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Key Management Service (KMS)",
-      "serviceDescription": "Managed encryption key lifecycle and cryptographic operations service. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Keyspaces",
-      "serviceDescription": "Managed Apache Cassandra-compatible database service. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Lightsail",
-      "serviceDescription": "Simplified, pre-configured cloud virtual private server (VPS) hosting service. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon RDS (MySQL)",
-      "serviceDescription": "Managed relational database service configured with MySQL engine, automated backups, and encryption. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Route 53",
-      "serviceDescription": "Highly available and scalable Cloud Domain Name System (DNS) web service. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Secrets Manager",
-      "serviceDescription": "Key and credential management service for rotating and retrieving database/API secrets. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Simple Storage Service (S3)",
-      "serviceDescription": "Scalable cloud object storage for data archiving, backup, and application data. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Amazon Web Services (AWS)",
-      "serviceDescription": "Cloud Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) provider. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Backup",
-      "serviceDescription": "Centralized, policy-driven backup service for AWS cloud resources. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Certificate Manager",
-      "serviceDescription": "Managed provisioning and renewal of SSL/TLS certificates for AWS resources. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS CloudTrail",
-      "serviceDescription": "Governance and API audit trail logging service across AWS accounts. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS CloudWatch",
-      "serviceDescription": "Monitoring and observability service for AWS cloud resources and applications. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Config",
-      "serviceDescription": "Resource inventory tracking, compliance monitoring, and audit history engine. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Fargate",
-      "serviceDescription": "Serverless compute engine for running containers without managing servers. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Linux",
-      "serviceDescription": "Linux operating system distribution optimized for AWS cloud instances (AL2023). (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Security Hub",
-      "serviceDescription": "Security posture management and aggregated security alerts platform. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Transfer Family",
-      "serviceDescription": "Fully managed SFTP, FTPS, and FTP transfer service into AWS storage. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Virtual Private Cloud (VPC)",
-      "serviceDescription": "Isolated cloud network framework for deploying secure AWS resources. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "AWS Web Application Firewall (WAF) & Shield",
-      "serviceDescription": "Web application protection and DDoS defense security services. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Atlassian (Jira/Confluence)",
-      "serviceDescription": "Enterprise documentation knowledge base (Confluence) and issue/task tracking platform (Jira); hosts compliance policies, system architecture, and incident tracking. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Google Workspace (Mail & Drive)",
-      "serviceDescription": "Enterprise cloud productivity, corporate email (Gmail), and cloud file storage (Drive) platform. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Kafka",
-      "serviceDescription": "Distributed event streaming platform used for high-performance data pipelines. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Ninjio",
-      "serviceDescription": "Security awareness training and simulated phishing platform. (FIPS 199 Category: Low)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "OneLogin",
-      "serviceDescription": "Identity and Access Management (IAM) and Single Sign-On (SSO) solution. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "OpenVPN Server",
-      "serviceDescription": "Centralized Virtual Private Network host application managing encrypted network tunnels. (FIPS 199 Category: High)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Paramify",
-      "serviceDescription": "Automated cybersecurity compliance and documentation platform (FedRAMP/NIST). (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Terraform",
-      "serviceDescription": "Infrastructure-as-Code (IaC) provisioning software for managing cloud infrastructure state. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Twilio",
-      "serviceDescription": "Cloud communications platform for SMS, voice, and messaging APIs. (FIPS 199 Category: Moderate)",
-      "dateAvailable": "2026-08-26"
-    },
-    {
-      "serviceName": "Udemy Business",
-      "serviceDescription": "Enterprise online learning and workforce up-skilling platform. (FIPS 199 Category: Low)",
       "dateAvailable": "2026-08-26"
     }
   ],
   "thirdPartyInformationResources": {
     "certified": [
       {
-        "fedRampCertifiedThirdPartyInformationResource": "F1603087812",
-        "useCase": "Resource Name: Amazon Web Services (AWS Commercial)\nGeneral Usage & Configuration: Cloud Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) configured using AWS Organizations, IAM Identity Center, isolated VPCs, and centralized encryption.\nJustification for Use: Delivers scalable, highly available compute, storage, networking, and managed database services to host critical workloads.\nMitigation Measures: Implement AWS KMS encryption at rest and in transit, GuardDuty threat monitoring, CloudTrail audit logging, AWS WAF, and multi-factor authentication for all IAM identities.\nCompensating Controls: AWS Control Tower posture guardrails, automated compliance drift evaluation via AWS Config, and mandatory egress filtering through centralized firewalls."
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Resource Name: Amazon Web Services, Inc (AWS Commercial)\nGeneral Usage & Configuration: Cloud Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) configured using AWS Organizations, IAM Identity Center, isolated VPCs, and centralized encryption.\nJustification for Use: Delivers scalable, highly available compute, storage, networking, and managed database services to host critical workloads.\nMitigation Measures: Implement AWS KMS encryption at rest and in transit, GuardDuty threat monitoring, CloudTrail audit logging, AWS WAF, and multi-factor authentication for all IAM identities.\nCompensating Controls: Automated compliance drift evaluation via AWS Config, and mandatory egress filtering through centralized firewalls."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
         "useCase": "Resource Name: Paramify Cloud\nGeneral Usage & Configuration: Automated cybersecurity documentation and GRC platform configured to auto-generate and maintain OSCAL-based System Security Plans (SSPs) and compliance artifacts.\nJustification for Use: Automates compliance documentation drafting for NIST SP 800-53 and FedRAMP baselines, reducing manual oversight and documentation drift.\nMitigation Measures: Enforce RBAC for platform access, mandate SSO/MFA for all users, enforce AES-256 encryption at rest for generated compliance files, and sanitize operational details.\nCompensating Controls: Internal technical lead and CISO manual sign-off on all system boundaries, control implementations, and generated SSP artifacts before submission."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2532557612",
+        "useCase": "Resource Name: A-LIGN (A-SCEND)\nGeneral Usage & Configuration: Automated compliance management and audit portal (A-SCEND) configured for automated evidence collection, continuous control monitoring, and audit submission.\nJustification for Use: Streamlines SOC 2, ISO 27001, HITRUST, and FedRAMP assessment workflows, centralizing audit artifacts and continuous posture evaluation.\nMitigation Measures: Restrict portal access to compliance staff via SSO/MFA, apply least-privilege read-only permissions to audit integrations, and scrub sensitive PII/PHI from uploaded artifacts.\nCompensating Controls: Continuous manual review of all compliance evidence prior to auditor release; annual review of A-LIGN’s SOC 2 Type II assessment reports."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Resource Name: Google Workspace\nGeneral Usage & Configuration: Cloud productivity, corporate email (Gmail), and document collaboration (Drive) configured with Client-Side Encryption (CSE), context-aware access controls, and strict DLP rules.\nJustification for Use: Provides enterprise email, communication, and document sharing required for business operations.\nMitigation Measures: Enforce SSO with hardware-token MFA, implement strict Data Loss Prevention (DLP) rules blocking external sharing of sensitive data, and restrict OAuth app authorizations.\nCompensating Controls: Endpoint detection and response (EDR) software on all enterprise devices; continuous automated email security gateway scanning to filter phishing attempts."
       }
     ],
     "nonCertified": [
@@ -307,22 +127,10 @@
         "website": "https://www.3rddegreescreening.com"
       },
       {
-        "name": "A-LIGN",
-        "provider": "A-LIGN Compliance and Security, Inc.",
-        "useCase": "General Usage & Configuration: Automated compliance management and audit portal (A-SCEND) configured for automated evidence collection, continuous control monitoring, and audit submission.\nJustification for Use: Streamlines SOC 2, ISO 27001, and FedRAMP assessment workflows, centralizing audit artifacts and continuous posture evaluation.\nMitigation Measures: Restrict portal access to compliance staff via SSO/MFA, apply least-privilege read-only permissions to audit integrations, and scrub sensitive PII/PHI from uploaded artifacts.\nCompensating Controls: Continuous manual review of all compliance evidence prior to auditor release; annual review of A-LIGN’s SOC 2 Type II assessment reports.",
-        "website": "https://www.a-lign.com"
-      },
-      {
         "name": "Atlassian (Confluence & Jira)",
         "provider": "Atlassian Corporation",
         "useCase": "General Usage & Configuration: Enterprise cloud documentation knowledge base and issue tracking configured with SAML 2.0 SSO, strict space/project permissions, and encrypted storage.\nJustification for Use: Centralizes compliance policy management, technical documentation, and security ticket tracking across operational teams.\nMitigation Measures: Enforce OneLogin SSO with hardware-token MFA, restrict public space/project sharing, enforce IP allowlisting, and sanitize sensitive PII/PHI from wiki pages.\nCompensating Controls: Mandatory SIEM log ingestion for admin activity; annual SOC 2 Type II review of Atlassian Cloud controls.",
         "website": "https://www.atlassian.com"
-      },
-      {
-        "name": "Google Workspace",
-        "provider": "Google LLC",
-        "useCase": "General Usage & Configuration: Cloud productivity, corporate email (Gmail), and document collaboration (Drive) configured with Client-Side Encryption (CSE), context-aware access controls, and strict DLP rules.\nJustification for Use: Provides enterprise email, communication, and document sharing required for business operations.\nMitigation Measures: Enforce SSO with hardware-token MFA, implement strict Data Loss Prevention (DLP) rules blocking external sharing of sensitive data, and restrict OAuth app authorizations.\nCompensating Controls: Endpoint detection and response (EDR) software on all enterprise devices; continuous automated email security gateway scanning to filter phishing attempts.",
-        "website": "https://workspace.google.com"
       },
       {
         "name": "Ninjio",

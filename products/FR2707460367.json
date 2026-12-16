@@ -1,0 +1,56 @@
+{
+  "serviceIdentification": {
+    "providerName": "DAIS INC (DBA Regroup)",
+    "serviceName": "Regroup Mass Notification",
+    "serviceAcronym": "Regroup",
+    "ueiNumber": "E4TYFWAC29Z3",
+    "fedRampPackageId": "DAIS INC (DBA Regroup) (Regroup)",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "C",
+    "website": "https://www.regroup.com/industries/government/",
+    "logo": "https://app.regroup.com/fedramp/regroup-logo.svg",
+    "serviceDescription": "Regroup is a cloud-based Software-as-a-Service (SaaS) platform that provides U.S. federal agencies, state and local governments, and other organizations with centralized mass notification, incident management, and threat intelligence capabilities. The platform supports emergency preparedness, incident response, public safety, situational awareness, operational coordination, continuity of operations (COOP), and routine organizational communications.\n\n**Mass Communications**\n\nAuthorized users can create and distribute notifications through a web-based console or mobile application. Notifications can be delivered simultaneously across SMS text messaging, voice calls to mobile and landline phones, email, mobile push notifications, desktop alerts, social media, websites, and digital signage. Two-way messaging enables recipients to acknowledge notifications, report their status, and provide field information.\n\n**Audience Targeting and Geofencing**\n\nNotifications can be directed to specific individuals, groups, departments, facilities, or geographic areas. Geofencing enables authorized users to define notification zones using a radius or custom geographic boundaries. Agencies can expand community reach through verified resident contact data and text-to-join enrollment.\n\n**Automated Weather Alerting**\n\nRegroup automatically receives severe weather watches, warnings, and advisories from the National Oceanic and Atmospheric Administration (NOAA) and the National Weather Service (NWS). Notifications can be automatically distributed to designated recipients and geographic areas based on predefined configurations.\n\n**IPAWS Public Alerting**\n\nRegroup integrates with the Federal Emergency Management Agency's (FEMA) Integrated Public Alert and Warning System (IPAWS) through IPAWS-OPEN. Authorized alerting authorities can create, distribute, update, and cancel public alerts. Supported alerting channels include Wireless Emergency Alerts (WEA), the Emergency Alert System (EAS), and NOAA Weather Radio Non-Weather Emergency Messages (NWEM). Collaborative Operating Group (COG)-to-COG messaging supports information sharing between authorized jurisdictions.\n\n**Threat Intelligence and Situational Awareness**\n\nRegroup provides threat intelligence and situational awareness capabilities that help agencies monitor potential threats, emerging incidents, and external events that may affect personnel, facilities, infrastructure, and operations. Relevant threat information supports informed decision-making, proactive notifications, and coordinated incident response.\n\n**System Integrations**\n\nRegroup supports the Common Alerting Protocol (CAP) and provides APIs that enable integration with computer-aided dispatch (CAD), geographic information systems (GIS), human resources systems, and other operational and public safety technologies. Optional integrations include warning sirens, highway signage, and other notification infrastructure.\n\n**Incident Management**\n\nRegroup provides a centralized workspace for managing incident communications from initial notification through resolution. Preconfigured templates, real-time incident dashboards, recipient management, and on-demand, scheduled, or externally triggered incidents support coordinated response activities and operational decision-making.\n\n**Business Continuity and Cyber Incident Response**\n\nRegroup supports continuity of operations during cybersecurity incidents, IT system outages, infrastructure disruptions, natural disasters, and other operational emergencies. Authorized personnel can distribute incident updates, communicate recovery instructions, collect personnel status information, and coordinate response and recovery activities through multiple communication channels.\n\n**Security, Reporting, and Accountability**\n\nRegroup implements encryption in transit and at rest, multi-factor authentication, and role-based access controls. Message tracking, delivery reporting, incident reports, and audit logs support operational accountability, recordkeeping, and after-action reviews.\n\nRegroup enables government agencies to communicate with personnel, communities, and relevant stakeholders during both emergency events and routine operations. Common use cases include emergency management, public safety, severe weather, evacuations, utility outages, correctional facility lockdowns, cybersecurity incidents, interagency coordination, and continuity of government operations."
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Communication",
+      "Cybersecurity & Risk Management",
+      "Operations Management",
+      "Law Enforcement",
+      "Governance, Risk, and Compliance (GRC)",
+      "Collaboration",
+      "Human Resources",
+      "Travel Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.regroup.com/",
+      "repositoryDescription": "Regroup Trust Center for Regroup Mass Notification. Provides FedRAMP certification data, security policies, compliance reports, and quarterly progress updates toward FedRAMP Certification.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Select **Get access** at https://trust.regroup.com/ and register with a .gov or .mil email address. Federal agency and FedRAMP requests are approved automatically and do not require an NDA. For questions, contact security@regroup.com."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Regroup Security Team",
+      "contactEmail": "security@regroup.com",
+      "contactPhone": "917-551-6933"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Regroup Sales Team",
+      "contactEmail": "sales@regroup.com",
+      "contactPhone": "917-525-2211"
+    }
+  ],
+  "ZD_frid_retro": "FR2707460367",
+  "id_matches_expected": false
+}

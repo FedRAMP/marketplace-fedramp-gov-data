@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "version": "0.4",
+    "lastUpdated": "2026-12-14T00:00:00.000Z",
+    "updateSource": "EarthSoft, Inc.",
+    "responsibleOfficial": {
+      "name": "Mathew Weaver",
+      "title": "Information System Management Point of Contact",
+      "email": "mweaver@earthsoft.com"
+    }
+  },
+  "serviceIdentification": {
+    "fedRampPackageId": "Initial Certification",
+    "ueiNumber": "KMJHFUD8JMN8",
+    "providerName": "EarthSoft, Inc.",
+    "serviceName": "EQuIS Online",
+    "serviceAcronym": "EQuIS Online",
+    "serviceDescription": "EQuIS Online is a cloud-based environmental and geotechnical data management platform developed by EarthSoft, Inc. The service enables organizations to securely collect, store, manage, validate, analyze, visualize, and report environmental and geotechnical data.\n\nEQuIS Online supports centralized data management, automated workflows, role-based access controls, data quality assurance, and reporting capabilities.\n\nThe federal offering is designed to operate in Microsoft Azure Government and support federal agency environmental data management operations.",
+    "certificationType": "20x",
+    "website": "https://www.earthsoft.com",
+    "logo": "https://download.earthsoft.com/FedRAMP/globe-logo-variations-05-scaled.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government-Only Cloud",
+    "businessCategory": [
+      "Analytics",
+      "Data Management",
+      "Governance, Risk, and Compliance (GRC)"
+    ],
+    "nextOngoingCertificationReportDate": "2027-04-15",
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.paramify.com/earthsoft",
+      "repositoryDescription": "EarthSoft maintains a centralized Trust Center to provide customers, federal agencies, assessors, and other authorized stakeholders with access to security and compliance information related to EarthSoft and EQuIS Online.\n\nThe Trust Center serves as a central location for sharing relevant security documentation, compliance information, policies, procedures, and supporting evidence associated with EarthSoft's information security and risk management program.\n\nAccess to restricted documentation is managed through an authorization process to ensure that sensitive security information is made available to appropriate parties.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Visit the EarthSoft Trust Center at https://trust.paramify.com/earthsoft to review available security and compliance documentation. For restricted documents, submit an access request through the Trust Center's designated process. Access will be provided to authorized reviewers in accordance with applicable FedRAMP requirements."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Trust Center"
+        ],
+        "url": "https://trust.paramify.com/earthsoft/equis-online",
+        "repositoryDescription": "EarthSoft maintains documented information security policies governing the security and operation of EQuIS Online. These include policies addressing access control, risk management, incident response, change management, vulnerability management, data protection, and other applicable security requirements. Policies are maintained through EarthSoft's governance, risk, and compliance program and made available to authorized reviewers.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Request access to EarthSoft's Drata security policies through the EarthSoft Trust Center. Access is provided to authorized parties subject to applicable confidentiality requirements and approval."
+      },
+      {
+        "repositoryType": [
+          "Trust Center"
+        ],
+        "url": "https://trust.paramify.com/earthsoft/equis-online",
+        "repositoryDescription": "EarthSoft maintains documentation describing information flows within EQuIS Online and between its supporting Microsoft Azure services, client applications, and applicable external systems. The repository will provide updated data flow diagrams identifying how information is transmitted, processed, and stored, including relevant communication pathways, system boundaries, external dependencies, and security categories applicable to the federal deployment.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Request access to EQuIS Online data flow diagrams through EarthSoft's designated Trust Center access process."
+      },
+      {
+        "repositoryType": [
+          "Trust Center"
+        ],
+        "url": "https://trust.paramify.com/earthsoft/equis-online",
+        "repositoryDescription": "EarthSoft maintains system architecture and network documentation describing the infrastructure supporting EQuIS Online, including Microsoft Azure hosting services, application components, databases, storage resources, network connectivity, and relevant external dependencies. Architecture documentation will be updated to accurately represent the federal deployment, including applicable staging and production environments and the defined FedRAMP authorization boundary.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Request access to EQuIS Online system architecture documentation through EarthSoft's designated Trust Center access process."
+      },
+      {
+        "repositoryType": [
+          "Policies"
+        ],
+        "url": "https://trust.paramify.com/earthsoft",
+        "repositoryDescription": "EarthSoft's security policies and procedures supporting FedRAMP 20x Class A certification for EQuIS Online, including human-readable and JSON policy indexes.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Authorized federal agencies and FedRAMP personnel may request access to restricted policies and procedures through the EarthSoft Trust Center."
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Prepared By",
+      "contactName": "EarthSoft, Inc."
+    },
+    {
+      "contactType": "System Owner",
+      "contactName": "Rian Weaver",
+      "contactEmail": "rian.weaver@earthsoft.com"
+    },
+    {
+      "contactType": "System Point of Contact - Technical",
+      "contactName": "Evrim Icoz",
+      "contactEmail": "evrim.icoz@earthsoft.com"
+    },
+    {
+      "contactType": "Authorizing Official",
+      "contactName": "Federal Risk and Authorization Management Program Program Management Office",
+      "contactEmail": "info@fedramp.gov"
+    },
+    {
+      "contactType": "Content Approver",
+      "contactName": "Mathew Weaver",
+      "contactEmail": "mweaver@earthsoft.com"
+    },
+    {
+      "contactType": "Prepared For",
+      "contactName": "EarthSoft, Inc."
+    },
+    {
+      "contactType": "Information System Security Officer",
+      "contactName": "Jacob Hector",
+      "contactEmail": "jacob.hector@earthsoft.com"
+    },
+    {
+      "contactType": "Privacy Point of Contact",
+      "contactName": "Susan Ibanga",
+      "contactEmail": "susan.ibanga@earthsoft.com"
+    },
+    {
+      "contactType": "System Point of Contact - Management",
+      "contactName": "Mathew Weaver",
+      "contactEmail": "mweaver@earthsoft.com"
+    },
+    {
+      "contactType": "Authorizing Official Point of Contact",
+      "contactName": "Mathew Weaver",
+      "contactEmail": "mweaver@earthsoft.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Sales",
+      "contactEmail": "sales@earthsoft.com"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Mathew Weaver",
+      "contactEmail": "mweaver@earthsoft.com"
+    }
+  ],
+  "assessor": {
+    "name": "A-Lign",
+    "assessorID": "138665"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "EQuIS Online",
+      "serviceDescription": "EQuIS Online is a cloud-based environmental and geotechnical data management platform developed by EarthSoft, Inc. The service enables organizations to securely collect, store, manage, validate, analyze, visualize, and report environmental and geotechnical data.\n\nEQuIS Online supports centralized data management, automated workflows, role-based access controls, data quality assurance, and reporting capabilities. The federal offering is designed to operate in Microsoft Azure Government and support federal agency environmental data management operations."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603087869",
+        "useCase": "Microsoft Azure Government is an open and flexible cloud platform that enables customers to quickly build, test, deploy, and manage their applications, services, and product development across a network of Microsoft-managed datacenters within the United States. The Microsoft Azure Government exports savings to the customer by delivering the software, platform, and information technology infrastructure resources where and when it is needed via the Internet. Microsoft Azure Government is used for building, deploying, and managing applications and services through a network of Microsoft-managed data centers. It provides Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) and supports many different programming languages, tools, and frameworks, including both Microsoft-specific and third-party software and systems. The advantages of using Microsoft Azure Government include the ability to build large scalable applications serving large populations of users by scaling up or scaling down in relatively short periods of time. EarthSoft leverages Microsoft Azure Government to host the federal EQuIS Online offering, including application services, virtual machines, databases, networking, storage, and supporting infrastructure services."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
+        "useCase": "The Paramify Cloud (Paramify) is a software platform that automates risk management processes - including compliance planning, solution implementation, gap assessments, and continuous reporting - for cloud service providers, government agencies, and members of the Defense Industrial Base (DIB). Trusted by leading CSPs like Adobe, Cisco, Trellix, Palo Alto Networks, and Flock Safety. Living Gap Assessment Visualize compliance progress with Paramify's intuitive real-time dashboard. Track controls, manage gaps, and easily organize people, places, and components, ensuring audit readiness for FedRAMP 20X, GovRAMP, and other frameworks. Instant Audit-Ready Documentation Automate compliance, generate audit-ready deliverables like System Security Plans (SSPs), POA&Ms, and Customer Responsibility Matrices in days, not months. Continuously validate compliance with real-time automated validation tools for FedRAMP 20X and other frameworks. Fast, Cost-Effective Monitoring Continuously monitor, validate, and report compliance 90% faster at a quarter of the cost. Paramify's automated tools and Evidence Repository simplify compliance, reducing costs and enhancing efficiency. Integrated with issue management tools like Jira, it streamlines workflows, helping you meet tight deadlines. EarthSoft leverages Paramify Cloud to manage FedRAMP Class A compliance documentation, control implementations, supporting evidence, certification package generation, and the Trust Center for EQuIS Online."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Azure DevOps",
+        "provider": "Microsoft",
+        "website": "https://azure.microsoft.com/en-us",
+        "useCase": "EarthSoft uses Azure DevOps to support software development lifecycle activities, source code management, work item tracking, change management, and build and release processes for EQuIS Online."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2707460387",
+  "id_matches_expected": false
+}
