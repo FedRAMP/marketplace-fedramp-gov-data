@@ -1,0 +1,97 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "HV",
+    "providerName": "Hyperview Inc.",
+    "serviceName": "Hyperview DCIM",
+    "serviceAcronym": "HV",
+    "serviceDescription": "Hyperview is a cloud-based digital infrastructure management platform that helps infrastructure and operations teams discover, inventory, monitor, and optimize IT assets across data centers, colocation facilities, and edge locations. It provides visibility into infrastructure changes, capacity, rack and floor space, power, and temperature.",
+    "certificationType": "20x",
+    "website": "https://www.hyperviewhq.com/",
+    "logo": "https://hyperviewhq.com/wp-content/uploads/2024/05/hyperview-logo-black-1000px.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Operations Management",
+      "Analytics"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.hyperviewhq.com",
+      "repositoryDescription": "Hyperview Inc. Trust Center for security and compliance resources.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Authentication is required, except that users with *.gov and *.mil domains can bypass authentication."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guide"
+      ],
+      "url": "https://trust.hyperviewhq.com",
+      "repositoryDescription": "Secure Configuration Guide for Hyperview DCIM.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Authentication is required, except that users with *.gov and *.mil domains can bypass authentication."
+    },
+    "nextOngoingCertificationReportDate": "2027-03-15"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Security Team",
+      "contactEmail": "security@hyperviewhq.com",
+      "contactPhone": "866-612-3637"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Sales Team",
+      "contactEmail": "sales@hyperviewhq.com",
+      "contactPhone": "866-612-3637"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Hyperview DCIM",
+      "serviceDescription": "Hyperview is a cloud platform that helps teams discover, monitor, and optimize IT assets across data centers, colocation facilities, and edge locations, providing visibility into infrastructure changes, capacity, space, power, and temperature."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Provides production infrastructure IaaS, internal communication, and productivity tools."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "AccuWeather",
+        "provider": "AccuWeather",
+        "website": "https://accuweather.com",
+        "useCase": "Provides current weather forecasts and weather alerts."
+      },
+      {
+        "name": "Atlassian",
+        "provider": "Atlassian",
+        "website": "https://www.atlassian.com/software",
+        "useCase": "Supports source-code management, internal ticketing, and the internal knowledge base."
+      },
+      {
+        "name": "Google Maps",
+        "provider": "Google",
+        "website": "https://maps.google.com",
+        "useCase": "Geocodes user-provided addresses for locations."
+      },
+      {
+        "name": "Odoo",
+        "provider": "Odoo",
+        "website": "https://www.odoo.com",
+        "useCase": "Supports customer invoicing and subscription management, external support and ticketing, and employee and HR management."
+      }
+    ]
+  },
+  "ZD_frid_retro": "FR2707651312",
+  "id_matches_expected": false
+}

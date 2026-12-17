@@ -1,0 +1,76 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "Verify Swiftly LLC TSG",
+    "ueiNumber": "C7SJPE48R338",
+    "cageCode": "9JE90",
+    "providerName": "Verify Swiftly LLC",
+    "serviceName": "Trust Swiftly for Government",
+    "serviceAcronym": "TSG",
+    "serviceDescription": "Trust Swiftly for Government is an identity verification service built around attended, supervised identity proofing aligned to NIST SP 800-63A-4 Identity Assurance Level 3 (IAL3). It is designed for screening high-risk workforce, contractor and privileged-access users.\n\nProofing sessions are conducted remotely or in person on provider-controlled hardware: shipped kits or deployable kiosks. Each session combines document and NFC ePassport evidence, biometric comparison, liveness checks and chain-of-custody evidence capture. The same platform also supports lower-assurance workflows, which are outside the certification scope.\n\nThe offering supports direct use by federal agencies and use as an identity-assurance component within another provider's agency-facing cloud service. Trust Swiftly is pursuing FedRAMP 20x Certification, starting with Class A, with Class C to follow.",
+    "certificationType": "20x",
+    "website": "https://trustswiftly.com",
+    "logo": "https://trust.trustswiftly.com/assets/trust-swiftly-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "fips199SecurityCategorization": "Moderate",
+    "businessCategory": [
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.trustswiftly.com",
+      "repositoryDescription": "Trust Swiftly public trust center. Public information under CDS-CSO-PUB is published here in human-readable and machine-readable (JSON) formats, including the service list (CDS-CSO-SVC) in this package overview. Trust Swiftly is pursuing FedRAMP 20x Certification, starting with Class A, with Class C to follow.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "All information on this trust center is public. No account, access request, or authentication is required. Machine-readable datasets are available via HTTP GET at the URLs listed at https://trust.trustswiftly.com/#machine-readable."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.trustswiftly.com/secure-configuration/",
+      "repositoryDescription": "Recommended hardening settings for organizations deploying Trust Swiftly for Government: administrative identity and access (SSO, enforced MFA, phishing-resistant passkeys, SCIM, least-privilege roles, IP allowlists), API and integration security, data minimization and retention, and monitoring, alerting, and audit. Published in human-readable and machine-readable (JSON) formats.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Documentation"
+        ],
+        "url": "https://docs.trustswiftly.com",
+        "repositoryDescription": "Public product documentation: setup and integration, API reference, webhooks, single sign-on (SAML 2.0), notifications, and supported identity documents. An overview of all documentation supplied for this offering, including material shared only with federal agency customers, is published at https://trust.trustswiftly.com/#documentation in human-readable and machine-readable (JSON) formats.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-03-31"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "NIST IAL3 Verification Solution",
+      "serviceDescription": "In scope: attended IAL3 identity proofing, remote or in person, including live video, the kits and kiosks we provide, and the admin portal and API used to run it.\n\nNot in scope: lower-assurance workflows, storage supplied by the customer, and our public website.",
+      "securityCategory": "Moderate",
+      "fedRampCertificationStatus": "Pursuing FedRAMP 20x Certification",
+      "dateAvailable": "2024-11-19"
+    }
+  ],
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Trust Swiftly FedRAMP Security",
+      "contactEmail": "fedramp-security@trustswiftly.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Trust Swiftly Sales",
+      "contactEmail": "sales@trustswiftly.com",
+      "contactPhone": "312-945-0121"
+    }
+  ],
+  "ZD_frid_retro": "FR2707651290",
+  "id_matches_expected": false
+}

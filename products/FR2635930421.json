@@ -2,34 +2,33 @@
   "certifiedServices": [
     {
       "assessmentScope": {
-        "environmentDescription": "Each subscriber receives a production instance and, at the subscriber's discretion, a separate sandbox instance. A sandbox is a customer evaluation environment, not a production clone, and may contain customer data including PII; it is included in the assessment scope on that basis.",
+        "environmentDescription": "Each subscriber receives separate production and sandbox instances. The sandbox is a customer evaluation environment, not a production clone, and may contain customer data including PII; it is included in the assessment scope on that basis.",
         "excluded": [
           "Internal development environments",
-          "FORGE™ installed and operated on customer networks or on premises",
+          "FORGE installed and operated on customer networks or on premises",
           "Ruggedized Standalone (ANVIL) kits",
-          "Classified-network deployments",
-          "FORGE™ instances that are not on SOFware's FedRAMP deployment",
-          "Any other FORGE™ deployment option not hosted and operated by SOFware in AWS GovCloud (US)"
+          "Classified (SIPR) deployments",
+          "Any other FORGE deployment option not hosted and operated by SOFware in AWS GovCloud (US)"
         ],
         "included": [
-          "FORGE™ production instances that SOFware deploys and operates in AWS GovCloud (US) on its FedRAMP deployment",
-          "FORGE™ sandbox instances that SOFware deploys and operates in AWS GovCloud (US) on its FedRAMP deployment"
+          "All FORGE production instances hosted and operated by SOFware in AWS GovCloud (US)",
+          "All FORGE sandbox instances hosted and operated by SOFware in AWS GovCloud (US)"
         ]
       },
       "fips199SecurityCategorization": {
-        "assessmentBasis": "The FORGE™ Information Type Survey marks the PII information type as applicable and assigns it Moderate impact for confidentiality, integrity, and availability; the system summary rolls up to Moderate for all three objectives.",
+        "assessmentBasis": "The FORGE Information Type Survey marks the PII information type as applicable and assigns it Moderate impact for confidentiality, integrity, and availability; the system summary rolls up to Moderate for all three objectives.",
         "availability": "Moderate",
         "confidentiality": "Moderate",
         "integrity": "Moderate",
         "overallImpact": "Moderate"
       },
       "privacyImpact": {
-        "assessmentBasis": "The Privacy Impact Assessment states that FORGE™ is willing to host PII and assesses potential harm to individuals from disclosure as Moderate.",
+        "assessmentBasis": "The Privacy Impact Assessment states that FORGE is willing to host PII and assesses potential harm to individuals from disclosure as Moderate.",
         "impactLevel": "Moderate",
-        "piiHandling": "FORGE™ supports processing customer-provided PII in production and sandbox instances. Sandbox instances are separate customer evaluation environments, not production clones, and may contain customer data including PII. A federal agency's use of the service for federal information remains subject to the agency's system authorization, selected configuration, and applicable requirements."
+        "piiHandling": "FORGE supports processing customer-provided PII in production and sandbox instances. Sandbox instances are separate customer evaluation environments, not production clones, and may contain customer data including PII. A federal agency's use of the service for federal information remains subject to the agency's system authorization, selected configuration, and applicable requirements."
       },
-      "serviceDescription": "Enterprise data management for personnel assessment, selection and talent management, with the related workflows, documents, reporting and team coordination.",
-      "serviceName": "FORGE™"
+      "serviceDescription": "Integrated SaaS capabilities for workflow automation, structured document and data management, team collaboration, workforce assessment, reporting and analytics, and audit, compliance, and operational-readiness workflows.",
+      "serviceName": "FORGE"
     }
   ],
   "contactInformation": [
@@ -50,30 +49,29 @@
       "name": "Joe Driscoll",
       "title": "Director of Operations"
     },
-    "fedRampRulesVersion": "CR26.v33",
-    "lastUpdated": "2026-12-14T05:03:00+00:00",
-    "sourceOfUpdate": "Updated 2026-12-13 by the Director of Operations - the package names the FedRAMP rules version it was built against (CR26.v33), the FedRAMP incident communication and security inbox procedures are in the policy library, incident report timings are stated, FedRAMP and agencies receive controlled materials without an NDA, and the application target is 2026-12-16.",
-    "version": "0.1.16"
+    "lastUpdated": "2026-12-06T04:01:00+00:00",
+    "sourceOfUpdate": "Service scope clarified 2026-12-06 by Erik B. Cass (registered approver) - the included instances are those SOFware hosts and operates in AWS GovCloud (US); customer-operated, on-premises, ANVIL and classified deployments and any other deployment option are excluded.",
+    "version": "0.1.14"
   },
   "informationResourceAndFlowSummary": {
-    "categorizationBasis": "The FORGE™ system-level FIPS 199 categorization is Moderate for confidentiality, integrity, and availability (M/M/M). This summary does not assign an independent security category to each resource or flow.",
+    "categorizationBasis": "The FORGE system-level FIPS 199 categorization is Moderate for confidentiality, integrity, and availability (M/M/M). This summary does not assign an independent security category to each resource or flow.",
     "flows": [
       {
-        "destination": "FORGE™ application",
+        "destination": "FORGE application",
         "information": "Requests and responses may contain customer records and PII.",
         "name": "User access",
         "purpose": "Application access over HTTPS.",
         "source": "Customer users"
       },
       {
-        "destination": "FORGE™ database and object storage",
+        "destination": "FORGE database and object storage",
         "information": "Customer records, uploaded files, generated artifacts, and associated metadata.",
         "name": "Application persistence",
         "purpose": "Store and retrieve application records, uploaded files, and generated artifacts.",
-        "source": "FORGE™ application and background processing"
+        "source": "FORGE application and background processing"
       },
       {
-        "destination": "FORGE™ identity service and application",
+        "destination": "FORGE identity service and application",
         "information": "Certificate-derived identity material and authentication or session data.",
         "name": "CAC-based authentication",
         "purpose": "Authenticate the user and provide the resulting identity assertion to the application.",
@@ -83,80 +81,69 @@
         "destination": "Configured email delivery provider and intended recipients",
         "information": "Recipient name and address, sign-in links, and survey notification content from fixed templates. Application records and uploaded files are not sent by email.",
         "name": "Application email",
-        "purpose": "Deliver sign-in messages and application notifications.",
-        "source": "FORGE™ application"
+        "purpose": "Deliver sign-in messages and, where enabled, application survey/grading invitations, reminders and result-availability notifications.",
+        "source": "FORGE application"
       },
       {
-        "destination": "FORGE™ logging and monitoring services",
+        "destination": "FORGE logging and monitoring services",
         "information": "Logs, metrics, request metadata, diagnostics, and failed-event metadata.",
         "name": "Operational telemetry",
         "purpose": "Operational monitoring, troubleshooting, and security oversight.",
-        "source": "FORGE™ application and supporting components"
+        "source": "FORGE application and supporting components"
       },
       {
-        "destination": "Release artifact stores and infrastructure-as-code managed application infrastructure",
+        "destination": "AWS ECR/S3 artifacts and CloudFormation-managed application infrastructure",
         "information": "Source/deployment code, image and artifact references, deployment configuration and management-plane activity.",
         "name": "Deployment and release control plane",
         "purpose": "Validate and deliver controlled release artifacts and deployment configuration.",
-        "source": "FORGE™ delivery pipeline (AWS-hosted)"
+        "source": "AWS CodeCommit, CodeBuild and CodePipeline"
       }
     ],
     "resourceGroups": [
       {
-        "description": "FORGE™ application and background-processing components receive and process customer requests within the assessed service boundary.",
-        "name": "FORGE™ application and background processing"
+        "description": "FORGE application and background-processing components receive and process customer requests within the assessed service boundary.",
+        "name": "FORGE application and background processing"
       },
       {
         "description": "Relational database and object-storage services retain application records, uploaded files, and generated artifacts for production and sandbox instances.",
-        "name": "FORGE™ application data stores"
+        "name": "FORGE application data stores"
       },
       {
-        "description": "The identity service that supports CAC-based authentication is within the FORGE™ boundary and supports authentication to the application.",
-        "name": "FORGE™ identity and access services"
+        "description": "The CAC-based OIDC identity service is within the FORGE boundary and supports authentication to the application.",
+        "name": "FORGE identity and access services"
       },
       {
         "description": "Cloud-hosted logging, monitoring, secrets, cryptographic, and network services support operation and security of the assessed service.",
-        "name": "FORGE™ operational support services"
+        "name": "FORGE operational support services"
       }
     ]
   },
   "serviceIdentification": {
-    "certificationClass": "A",
-    "certificationPath": "Program",
     "certificationType": "20x",
     "fedRampPackageId": "FR2635930421",
     "logo": "https://trust.sofwarellc.com/fedramp/forge/forge-logo/forge.png",
     "providerName": "SOFware LLC",
-    "serviceAcronym": "FORGE™",
-    "serviceDescription": "FORGE™ is SOFware's enterprise data management application for U.S. government organizations. It helps units manage and visualize the data used in personnel assessment, selection and talent management, from initial hire through retirement, and supports the related workflows, documents, reporting and team coordination. FORGE™ is an adaptable platform that each organization configures to its own mission. SOFware delivers FORGE™ as software as a service in AWS GovCloud (US): each subscriber receives its own production instance and, if it chooses, a separate sandbox instance for evaluation. Users sign in over HTTPS with a Common Access Card (CAC), their own credentials, or another identity provider their organization configures. Customer data may include personally identifiable information, controlled unclassified information, and mission or operational records. FORGE™ sends transactional email through Mailgun; application records and uploaded files are never sent by email.",
-    "serviceName": "FORGE™",
+    "serviceAcronym": "FORGE",
+    "serviceDescription": "FORGE is a software-as-a-service platform deployed in AWS GovCloud (US) that provides workflow automation, workforce assessment, talent development, document management, and organizational coordination for U.S. government customers. Each subscriber receives separate production and sandbox instances: production supports operational use, while sandbox provides a customer evaluation environment and is not a clone of production. Sandbox instances may nevertheless contain customer data, including PII. Users access the application over HTTPS. CAC-based OIDC authentication is provided by an identity service within the FORGE boundary; customer credentials or other configured identity providers may also be used. Application and background-processing services run on Amazon ECS with AWS Fargate. FORGE stores application records in Amazon RDS for PostgreSQL and uploaded files and generated artifacts in Amazon S3. Amazon CloudWatch collects operational logs and metrics used for monitoring. FORGE uses Mailgun to deliver transactional email: authentication sign-in links and system-generated survey notifications sent from fixed templates. Application records and uploaded files are not sent by email. Customer data may include personally identifiable information, controlled unclassified information, and mission or operational records, depending on the customer's use and handling requirements.",
+    "serviceName": "FORGE",
     "ueiNumber": "LEBYGUQX4297",
     "website": "https://sofwarellc.com/forge.html"
   },
   "serviceProperties": {
     "additionalRepositories": [
       {
-        "authenticationRequired": false,
-        "repositoryDescription": "Public, no login: this Certification Package Overview, the Security Decision Record, an example Ongoing Certification Report and sample Initial, Ongoing and Final incident reports, each as JSON with a human-readable page, linked from the Trust Center home page.",
-        "repositoryType": [
-          "Certification Package",
-          "Example Reports"
-        ],
-        "url": "https://trust.sofwarellc.com/"
-      },
-      {
-        "accessRequestInstructions": "The FORGE™ Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com. SOFware verifies each request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
         "authenticationRequired": true,
-        "repositoryDescription": "The FORGE™ Policy Library: security and operational policies, procedures and the Application Security Configuration Settings guide, each with title, summary, version, last-updated date and word count, plus a machine-readable manifest.",
+        "repositoryDescription": "The FORGE Policy Library: 26 security and operational policies, 3 procedures and the Application Security Configuration Settings guide, each with title, summary, version, last-updated date and word count, plus a machine-readable manifest.",
         "repositoryType": [
           "Policies and Procedures"
         ],
         "url": "https://trust.sofwarellc.com/"
       },
       {
-        "accessRequestInstructions": "The FORGE™ Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com. SOFware verifies each request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
         "authenticationRequired": true,
-        "repositoryDescription": "Ongoing Certification Reports. Until the first report, an example report shows the format.",
+        "repositoryDescription": "Ongoing Certification Reports. Until the first report (due January 31, 2027), an example report shows the format.",
         "repositoryType": [
           "Ongoing Certification Reports",
           "Example Reports"
@@ -164,16 +151,16 @@
         "url": "https://trust.sofwarellc.com/"
       },
       {
-        "accessRequestInstructions": "The FORGE™ Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com. SOFware verifies each request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
         "authenticationRequired": true,
-        "repositoryDescription": "Cryptographic module documentation for FORGE™.",
+        "repositoryDescription": "Cryptographic module documentation for FORGE.",
         "repositoryType": [
           "Cryptographic Module Documentation"
         ],
         "url": "https://trust.sofwarellc.com/"
       },
       {
-        "accessRequestInstructions": "The FORGE™ Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com. SOFware verifies each request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+        "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
         "authenticationRequired": true,
         "repositoryDescription": "Vulnerability detection and response reports and machine-readable vulnerability history.",
         "repositoryType": [
@@ -191,21 +178,14 @@
     ],
     "deploymentModel": "Government-Only Cloud",
     "nextOngoingCertificationReportDate": "2027-01-31",
-    "secureConfigurationGuidance": {
-      "accessRequestInstructions": "The guide is access-controlled. Request access by emailing fedramp@sofwarellc.com; once granted, the guide is in the FORGE™ Trust Center under Policies.",
-      "authenticationRequired": true,
-      "repositoryDescription": "The Application Security Configuration Settings guide for FORGE™ (SCG-CSO-RSC), in the Policy Library of the FORGE™ Trust Center.",
-      "repositoryType": [
-        "Secure Configuration Guidance"
-      ],
-      "url": "https://trust.sofwarellc.com/"
-    },
     "secureConfigurationGuide": {
-      "accessInstructions": "Request access by emailing fedramp@sofwarellc.com; once granted, the guide is in the FORGE™ Trust Center under Policies.",
+      "accessInstructions": "Request access by emailing fedramp@sofwarellc.com; once granted, the guide is in the FORGE Trust Center under Policies.",
       "documentId": "application-security-configuration-settings",
       "documentSha256": "05a98fc613b1748416e8741e595bcc9d3fe59f6b5d4e3f5db871ba63b18f2dc4",
+      "humanReadablePath": "/trust-center/policies/application-security-configuration-settings",
+      "manifestPath": "trust-data/documents/manifest.json",
       "reviewStatus": "source-reviewed",
-      "sharingPolicy": "Restricted to authorized customers, prospective customers and reviewers whose request is verified under SOFware's Assessment Materials Access and Sharing policy, because the guide contains operational and security configuration details not intended for unrestricted public disclosure. Request access at fedramp@sofwarellc.com.",
+      "sharingPolicy": "Restricted to authorized customers, prospective customers and reviewers because the guide contains operational and security configuration details not intended for unrestricted public disclosure. Obtain access through the Trust Center or contact fedramp@sofwarellc.com.",
       "title": "Application Security Configuration Settings",
       "usageInstructions": "Confirm the instance, application version and enabled settings; read account lifecycle and security-setting implications; use approved changes and verify results in a suitable test instance before production use.",
       "version": "1.1"
@@ -214,9 +194,9 @@
       "SaaS"
     ],
     "trustCenter": {
-      "accessRequestInstructions": "The FORGE™ Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com. SOFware verifies each request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
+      "accessRequestInstructions": "The FORGE Trust Center is access-controlled. Agencies and other necessary parties request access by emailing fedramp@sofwarellc.com with their name, organization and purpose. SOFware verifies the request and grants access, or explains a denial, under its Assessment Materials Access and Sharing policy (SOF-POL-ACCESS).",
       "authenticationRequired": true,
-      "repositoryDescription": "The FORGE™ Trust Center provides the Certification Package Overview and Security Decision Record in human-readable and JSON formats, plus a Policy Library with human-readable security and operational policies and the Application Security Configuration Settings guide, with a machine-readable manifest.",
+      "repositoryDescription": "The FORGE Trust Center provides the Certification Package Overview and Security Decision Record in human-readable and JSON formats, plus a Policy Library with human-readable security and operational policies and the Application Security Configuration Settings guide, with a machine-readable manifest.",
       "repositoryType": [
         "Trust Center"
       ],
@@ -227,19 +207,14 @@
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
-        "useCase": "AWS GovCloud (US) hosts FORGE™ production and sandbox infrastructure using applicable AWS compute, database, storage, networking, cryptographic, logging, monitoring, and management services."
+        "useCase": "AWS GovCloud (US) hosts FORGE production and sandbox infrastructure using applicable AWS compute, database, storage, networking, cryptographic, logging, monitoring, and management services."
       }
     ],
     "nonCertified": [
       {
         "name": "Mailgun",
         "provider": "Mailgun Technologies",
-        "useCase": "Delivers FORGE™'s transactional email: authentication sign-in links and system-generated survey notifications sent from fixed templates. Application records and uploaded files are not sent by email."
-      },
-      {
-        "name": "DNSimple",
-        "provider": "DNSimple Corporation",
-        "useCase": "Authoritative public DNS for the service's domain. It holds only public DNS records; no federal customer data passes through it."
+        "useCase": "Delivers FORGE's transactional email: authentication sign-in links and system-generated survey notifications sent from fixed templates. Application records and uploaded files are not sent by email."
       }
     ]
   },
