@@ -6,7 +6,7 @@
     "serviceAcronym": "IGNIS",
     "serviceDescription": "IGNIS is a field-first common operating picture (COP) for wildland fire and emergency response, developed by IGNIS Inc., a Bridger Aerospace company. IGNIS gives incident management teams, ground firefighters, aviation and air attack operations, and dispatch centers a shared, live operational map across iOS, Android, and web.\n\nWith IGNIS Pro, users create and manage incidents and bring resources in by incident code or QR code. Invited responders, including those on free IGNIS accounts, can join and contribute to an incident without a paid license, so local and cooperating agencies can take part in managed incidents at no cost. Participants contribute field-built mapping such as fire perimeters, dozer and hand lines, helicopter dip sites, and drop targets, share personnel locations, and distribute incident documents including Incident Action Plans and comms plans. IGNIS integrates authoritative fire data and aerial intelligence, including georeferenced imagery, aircraft position and track, and livestream video from multi-mission aircraft, and continues to operate in low-connectivity environments through offline synchronization.\n\nThe overall FIPS 199 security categorization of the cloud service offering is Moderate (confidentiality Moderate, integrity Moderate, availability Moderate), the high-water mark across its services.",
     "certificationType": "20x",
-    "fedRampPackageId": "IGNIS Inc. - IGNIS",
+    "fedRampPackageId": "FR2704958436",
     "ueiNumber": "NDDRGN467NV7",
     "website": "https://www.bridgeraerospace.com/technology/ignis/",
     "logo": "https://trust.ignistech.io/assets/ignis-logo.png"
@@ -28,33 +28,16 @@
       ],
       "url": "https://trust.ignistech.io",
       "repositoryDescription": "Ignis FedRAMP trust center (landing page includes access instructions).",
-      "authenticationRequired": true,
-      "accessRequestInstructions": "Public materials are available without sign-in. Federal agency staff and systems can obtain just-in-time access to FedRAMP Certification Data by registering at the trust center landing page with a .gov or .mil email address, or by emailing the security contact listed below. Programmatic access and API documentation are published on the landing page. Access requests are normally granted the same business day. Denials are reported to FedRAMP within 5 business days."
-    },
-    "secureConfigurationGuidance": {
-      "repositoryType": [
-        "Secure Configuration Guidance"
-      ],
-      "url": "https://trust.ignistech.io/secure-configuration-guide",
-      "repositoryDescription": "Ignis Secure Configuration Guide.",
-      "authenticationRequired": false
+      "authenticationRequired": false,
+      "accessRequestInstructions": "The draft overview and public resources are available without signing in. Agency registration, restricted certification materials and authenticated API access are not yet available."
     },
     "additionalRepositories": [
       {
         "repositoryType": [
           "Documentation"
         ],
-        "url": "https://trust.ignistech.io/documentation",
-        "repositoryDescription": "Overview of documentation supplied for the Ignis offering.",
-        "authenticationRequired": false
-      },
-      {
-        "repositoryType": [
-          "Availability",
-          "Status Page"
-        ],
-        "url": "https://status.ignistech.io",
-        "repositoryDescription": "Availability service with 30-day history and JSON feed.",
+        "url": "https://trust.ignistech.io/resources/",
+        "repositoryDescription": "Public draft overview, service list, historical logging examples and certification milestones.",
         "authenticationRequired": false
       }
     ]
@@ -203,5 +186,5 @@
     ]
   },
   "ZD_frid_retro": "FR2704958436",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }
