@@ -1,12 +1,19 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "metadata": {
+    "responsibleOfficial": "Ethan Troy, FedRAMP 20x Lead (Designated Senior Security Official)",
+    "contact": "fedramp@cursor.com",
+    "version": "2.2.0",
+    "lastUpdated": "2026-12-17T22:56:00Z",
+    "updateSource": "Anysphere, Inc. (SpaceXSI) Security and Compliance Team"
+  },
   "serviceIdentification": {
     "fedRampPackageId": "FR2631054484",
     "ueiNumber": "YK4LNCE1L847",
     "providerName": "Anysphere, Inc.",
     "serviceName": "Grok Build (formerly Cursor Commercial Platform)",
     "serviceAcronym": "GROK20X",
-    "serviceDescription": "Grok Build (formerly Cursor Commercial Platform) and Grok Bot make up Anysphere, Inc. (SpaceXSI)'s AI-powered software development platform. It covers 10 in-scope services: Grok Build Desktop, Grok Build TUI / CLI, Cloud Agents, Grok Build SDK, Agent SDK / Deployed Agents, Grok Bot, Bugbot, Security Agents, PR Routing & Approval, and Enterprise Administration.\n\nFedRAMP granted 20x Program Class A (Pilot) certification on October 29, 2026. A-LIGN completed its independent Class C assessment on October 22, 2026, and Class C certification is currently under FedRAMP review (not yet granted). Each adopting federal agency determines its own FIPS 199 security category and issues its own authorization to use. Origin (SpaceXSI's Git hosting product) and Grok API are outside this offering and excluded from the assessed boundary. The FedRAMP assessed boundary covers our AWS Public Cloud SaaS backend, cloud APIs, and isolated cloud agent and bot runtime environments; it does not include client-side desktop or command-line binaries, mobile device applications, or external foundation or super-intelligence models.",
+    "serviceDescription": "Grok Build (formerly Cursor Commercial Platform) and Grok Bot make up Anysphere, Inc. (SpaceXSI)'s AI-powered software development platform. This overview lists 10 services, 8 of them inside the Minimum Assessment Scope. Grok Build Desktop and Grok Build TUI / CLI are client-side tools installed on a user's device and sit outside the Minimum Assessment Scope; the cloud backend services they call sit inside it.\n\nFedRAMP granted 20x Program Class A (Pilot) certification on October 29, 2026. A-LIGN completed its independent Class C assessment on October 22, 2026. Class C certification is in progress and has not been granted; we are updating our Class C certification package ahead of submission. Each adopting federal agency determines its own FIPS 199 security category and issues its own authorization to use. Our FedRAMP Minimum Assessment Scope covers our AWS Public Cloud SaaS backend, cloud APIs, and isolated cloud agent and bot runtime environments. It does not include client-side desktop or command-line software, mobile device applications, or external foundation or super-intelligence models. Origin (SpaceXSI's Git hosting product) and Grok API are outside this offering.",
     "certificationType": "20x",
     "certificationPath": "Program",
     "certificationClass": "C",
@@ -72,60 +79,80 @@
   "certifiedServices": [
     {
       "serviceName": "Grok Build Desktop (formerly Cursor IDE)",
-      "serviceDescription": "Desktop code editor with AI-assisted code generation, review, navigation, Tab autocomplete, integrated terminal, extensions, MCP integrations, and agent workflows.",
-      "dateAvailable": "2023-03-14"
+      "serviceDescription": "Client-side desktop application installed on user devices for AI-assisted code generation, review, navigation, Tab autocomplete, and agent workflows. The desktop software itself sits outside the FedRAMP Minimum Assessment Scope. The AWS Public Cloud SaaS backend services, cloud APIs, and orchestration it calls are part of the Grok Build cloud backend that this overview places inside the Minimum Assessment Scope, and the enterprise policy controls it applies sit inside the Minimum Assessment Scope under Enterprise Administration.",
+      "dateAvailable": "2023-03-14",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": false
     },
     {
       "serviceName": "Grok Build TUI / CLI (formerly Cursor Agent CLI)",
-      "serviceDescription": "Interactive and headless terminal coding agent for reading, editing, searching, and reviewing codebases with rules, skills, hooks, and MCP integrations.",
-      "dateAvailable": "2025-08-07"
+      "serviceDescription": "Client-side text user interface and command-line software installed on user devices for interactive and headless Grok Build coding workflows. The command-line software itself sits outside the FedRAMP Minimum Assessment Scope. The AWS Public Cloud SaaS backend services, cloud APIs, and agent orchestration it calls are part of the Grok Build cloud backend that this overview places inside the Minimum Assessment Scope.",
+      "dateAvailable": "2025-08-07",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": false
     },
     {
       "serviceName": "Grok Build Cloud Agents (formerly Cursor Cloud Agents)",
-      "serviceDescription": "Isolated cloud development environments that run parallel, long-running, scheduled, and event-driven software engineering workflows via web, mobile, API, webhooks, or self-hosted runners.",
-      "dateAvailable": "2025-06-04"
+      "serviceDescription": "Isolated AWS cloud development environments that run parallel, long-running, scheduled, and event-driven software engineering workflows via web, API, and webhooks. Client-side applications and customer-hosted runners are outside the Minimum Assessment Scope.",
+      "dateAvailable": "2025-06-04",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Grok Build SDK (formerly Cursor SDK)",
-      "serviceDescription": "TypeScript and Python SDKs for programmatically launching, steering, streaming, and composing local and cloud Grok Build agent runs.",
-      "dateAvailable": "2026-04-29"
+      "serviceDescription": "AWS Public Cloud SaaS backend APIs for programmatically launching, steering, streaming, and composing Grok Build agent runs. SDK requests run through Grok Build cloud infrastructure, including Grok Build Cloud Agents, inside the Minimum Assessment Scope.",
+      "dateAvailable": "2026-04-29",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Agent SDK / Deployed Agents (@grok/agent-sdk)",
-      "serviceDescription": "Framework and managed hosting for versioned Markdown and TypeScript agents across HTTP, Slack, GitHub, Teams, and MCP channels, running inside the assessed AWS production accounts with no-training Privacy Mode, named secrets, and customer-configured egress allowlists.",
-      "dateAvailable": "2026-10-23"
+      "serviceDescription": "Framework and managed hosting for versioned Markdown and TypeScript agents across HTTP, Slack, GitHub, Teams, and MCP channels, running inside the AWS production accounts in our Minimum Assessment Scope with no-training Privacy Mode, named secrets, and customer-configured egress allowlists.",
+      "dateAvailable": "2026-10-23",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Grok Bot",
-      "serviceDescription": "AI teammates with isolated cloud computers that work across connected tools and MCP integrations, run persistent routines, and hand off tasks to Grok Build Cloud Agents.",
-      "dateAvailable": "2026-08-10"
+      "serviceDescription": "AI teammates with isolated cloud computers in AWS that work across connected tools and MCP integrations, run persistent routines, and hand off tasks to Grok Build Cloud Agents.",
+      "dateAvailable": "2026-08-10",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Bugbot",
       "serviceDescription": "Automated pull request reviewer that flags potential software defects in supported source control systems and can propose fixes through Cloud Agents.",
-      "dateAvailable": "2025-06-04"
+      "dateAvailable": "2025-06-04",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Security Agents",
       "serviceDescription": "Provider-managed security reviewer and vulnerability scanner agents that inspect pull requests and codebases for security bugs, risky patterns, and vulnerabilities.",
-      "dateAvailable": "2026-04-30"
+      "dateAvailable": "2026-04-30",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "PR Routing & Approval",
       "serviceDescription": "Policy-driven pull request routing and risk-based approval automation using Bugbot and Security Agents review context.",
-      "dateAvailable": "2026-06-12"
+      "dateAvailable": "2026-06-12",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     },
     {
       "serviceName": "Enterprise Administration",
       "serviceDescription": "Organization and team administration, SAML/OIDC SSO, SCIM provisioning, RBAC, MDM policies, privacy and model controls, audit logging, OpenTelemetry export, and Admin APIs.",
-      "dateAvailable": "2025-12-18"
+      "dateAvailable": "2025-12-18",
+      "securityCategory": "Agency-determined (Moderate-equivalent Class C target)",
+      "includedInMinimumAssessmentScope": true
     }
   ],
   "thirdPartyInformationResources": {
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "Primary cloud infrastructure (compute, storage, networking, databases, and managed encryption) hosting Grok Build and Grok Bot production services, isolated Cloud Agent and Grok Bot runners, and customer-owned BYOC/self-hosted data plane accounts."
+        "useCase": "Primary cloud infrastructure (compute, storage, networking, databases, and managed encryption) hosting Grok Build and Grok Bot production services, isolated Cloud Agent and Grok Bot runners, and dedicated AWS accounts that run vendor database software."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR2428769635XL",
@@ -173,7 +200,7 @@
         "name": "xAI Grok Inference",
         "provider": "xAI Corp.",
         "website": "https://x.ai",
-        "useCase": "Model inference and routing for customer-selected Grok models. These requests are processed in SpaceXSI (xAI) inference data centers, which are outside the FR2631054484 AWS boundary and were not part of the assessed boundary."
+        "useCase": "Model inference and routing for customer-selected Grok models. These requests are processed in SpaceXSI (xAI) inference data centers, which are outside the FR2631054484 Minimum Assessment Scope and were not assessed."
       }
     ]
   },

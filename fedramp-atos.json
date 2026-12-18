@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-17T05:02:31.724Z",
-    "total_entries": 6158,
+    "export_timestamp": "2026-12-18T05:12:00.104Z",
+    "total_entries": 6162,
     "description": "FedRAMP data ATOs export from GSA system"
   },
   "data": {
@@ -6718,7 +6718,7 @@
         "uuid": "846d6acf-a143-4f34-b3b7-e7b22cba8e80",
         "product_id": "FR2028958787",
         "agency_id": "22-036",
-        "is_active": true,
+        "is_active": false,
         "is_reuse": false,
         "is_uplift": false,
         "ato_date": "2025-12-12T05:00:00.000Z",
@@ -73901,6 +73901,54 @@
         "exp_date": "",
         "log_date": "2026-12-16T05:00:00.000Z",
         "log_reason": ""
+      },
+      {
+        "uuid": "d18af1fd",
+        "product_id": "FR2028958787",
+        "agency_id": "22-036",
+        "is_active": true,
+        "is_reuse": false,
+        "is_uplift": false,
+        "ato_date": "2026-12-14T05:00:00.000Z",
+        "exp_date": "2028-12-14T05:00:00.000Z",
+        "log_date": "2026-12-17T05:00:00.000Z",
+        "log_reason": "Updated ATO - Initial Authorization Agency"
+      },
+      {
+        "uuid": "42bf965a",
+        "product_id": "FR2533155773",
+        "agency_id": "22-039",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2026-12-17T05:00:00.000Z",
+        "exp_date": "2027-02-09T05:00:00.000Z",
+        "log_date": "2026-12-17T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "2f9f1fdd",
+        "product_id": "FR2627211780",
+        "agency_id": "22-040",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2026-12-16T05:00:00.000Z",
+        "exp_date": "",
+        "log_date": "2026-12-17T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "4c738c9f",
+        "product_id": "FR1812058188",
+        "agency_id": "22-027-01",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2026-12-04T05:00:00.000Z",
+        "exp_date": "",
+        "log_date": "2026-12-17T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
       }
     ]
   }

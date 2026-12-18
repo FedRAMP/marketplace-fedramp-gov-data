@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "version": "1.2",
-    "lastUpdated": "2026-12-15T22:00:00Z",
-    "updateSource": "Maven AGI, Inc. (L. Ganti, Head of Compliance): v1.2 aligns third-party information resources with the in-boundary list submitted to A-LIGN (MAS-CSO-TPR, Nov 2026) and uses Azure's FedRAMP ID. v1.1 (2026-12-15): added metadata, accountable official and third-party information resources; Secure Configuration Guide timing updated to Q1 2027. v1.0 (2026-12-14): initial public listing information.",
+    "version": "1.4",
+    "lastUpdated": "2026-12-18T00:33:42Z",
+    "updateSource": "Maven AGI, Inc. (L. Ganti, Head of Compliance): v1.4 (2026-12-18) publishes the certification package: machine-readable JSON (Security Decision Record v1.2 and sample reports) at https://www.mavenagi.com/fedramp/ and human-readable PDFs as public items on the Trust Center, and confirms FedRAMP and federal personnel can access it without an NDA. Maven AGI, Inc. (L. Ganti, Head of Compliance): v1.3 adds the FedRAMP ID assigned by FedRAMP on Dec 15, 2026 (FR2707460359). v1.2 (2026-12-15): aligned third-party information resources with the in-boundary list submitted to A-LIGN (MAS-CSO-TPR, Nov 2026) and used Azure's FedRAMP ID. v1.1 (2026-12-15): added metadata, accountable official and third-party information resources; Secure Configuration Guide timing updated to Q1 2027. v1.0 (2026-12-14): initial public listing information.",
     "accountableOfficial": {
       "name": "Lakshminarayana Ganti",
       "title": "Head of Compliance",
@@ -11,7 +11,7 @@
     }
   },
   "serviceIdentification": {
-    "fedRampPackageId": "Maven AGI, Inc. / Maven AGI Platform",
+    "fedRampPackageId": "FR2707460359",
     "ueiNumber": "WVA5X6YTGR45",
     "providerName": "Maven AGI, Inc.",
     "serviceName": "Maven AGI Conversational and Agentic AI Platform",
@@ -41,7 +41,7 @@
       "url": "https://trust.mavenagi.com",
       "repositoryDescription": "Maven AGI Trust Center (Secureframe): security, privacy and compliance information, including the FedRAMP 20x Class C progress page. Holds the SOC 2 Type II + HIPAA/HITECH report, ISO/IEC 27001, 27017, 27018, 27701 and 42001 certificates, PCI DSS v4.0.1 Level 1 AOC, GDPR and CCPA/CPRA assessments, CSA STAR and CSA AI STAR, penetration test letter of attestation, DPA and security documentation.",
       "authenticationRequired": false,
-      "accessRequestInstructions": "The Trust Center is public. Restricted documents (for example audit reports and the FedRAMP Mini SDR) can be requested from the Resources page and are released after review, which may require an NDA."
+      "accessRequestInstructions": "The Trust Center is public. The FedRAMP certification package is published without authentication: machine-readable JSON (this overview, the Security Decision Record and sample reports) at https://www.mavenagi.com/fedramp/, and human-readable PDFs as public items on the Trust Center Resources page. All are listed under additional repositories below. FedRAMP and federal agency personnel are never asked to sign an NDA or accept terms to access FedRAMP materials. Other restricted documents (for example third-party audit reports) can be requested from the Trust Center Resources page."
     },
     "secureConfigurationGuidance": {
       "repositoryType": [
@@ -52,7 +52,117 @@
       "authenticationRequired": false,
       "accessRequestInstructions": "Request through the Maven AGI Trust Center or by emailing fedramp-security@mavenagi.com."
     },
-    "nextOngoingCertificationReportDate": "2027-03-16"
+    "nextOngoingCertificationReportDate": "2027-03-16",
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Security Decision Record",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-security-decision-record.json",
+        "repositoryDescription": "Security Decision Record (SDR) v1.2, including the independent assessment summary (A-LIGN, final package 12/17/2026) for each rule and KSI. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Security Decision Record",
+          "Human-readable"
+        ],
+        "url": "https://trust.mavenagi.com/resources-details",
+        "repositoryDescription": "Security Decision Record (SDR) v1.2, including the independent assessment summary (A-LIGN, final package 12/17/2026) for each rule and KSI. Human-readable PDF, public item \"FedRAMP Security Decision Record v1.2 (Human-Readable)\" on the Trust Center Resources page.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Certification Package Overview",
+          "Human-readable"
+        ],
+        "url": "https://trust.mavenagi.com/resources-details",
+        "repositoryDescription": "Human-readable PDF of this Certification Package Overview, public item \"FedRAMP Certification Package Overview (Human-Readable)\" on the Trust Center Resources page.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Human-readable"
+        ],
+        "url": "https://trust.mavenagi.com/resources-details",
+        "repositoryDescription": "Human-readable PDF of all eight SAMPLE reports listed below, public item \"FedRAMP Sample Reports (Human-Readable)\" on the Trust Center Resources page. Examples only; no such activity has occurred yet.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-ongoing-certification-report.json",
+        "repositoryDescription": "SAMPLE Ongoing Certification Report (CCM-OCR-AVL). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-initial-incident-report.json",
+        "repositoryDescription": "SAMPLE Initial Incident Report (IEC-CSO-IIR). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-ongoing-incident-report.json",
+        "repositoryDescription": "SAMPLE Ongoing Incident Report (IEC-CSO-OIR). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-final-incident-report.json",
+        "repositoryDescription": "SAMPLE Final Incident Report (IEC-CSO-FIR). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-significant-change-notification.json",
+        "repositoryDescription": "SAMPLE Significant Change Notification (SCN-CSO-INF). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-accepted-vulnerability-info.json",
+        "repositoryDescription": "SAMPLE Accepted Vulnerability Info (VER-RPT-AVI). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-vulnerability-detail-report.json",
+        "repositoryDescription": "SAMPLE Vulnerability Detail Report (VER-RPT-VDT). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Sample Report",
+          "Machine-readable"
+        ],
+        "url": "https://www.mavenagi.com/fedramp/maven-agi-fedramp-sample-historical-ver-activity.json",
+        "repositoryDescription": "SAMPLE Historical VER Activity (VER-TFR-MRH). Example only; no such activity has occurred yet. Machine-readable JSON.",
+        "authenticationRequired": false
+      }
+    ]
   },
   "contactInformation": [
     {
@@ -191,5 +301,5 @@
     ]
   },
   "ZD_frid_retro": "FR2707460359",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

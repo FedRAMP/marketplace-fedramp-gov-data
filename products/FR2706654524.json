@@ -1,12 +1,11 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
-    "fedRampPackageId": "TBD",
-    "ueiNumber": "TBD",
+    "fedRampPackageId": "FR2706654524",
     "providerName": "Domu Technology, Inc.",
-    "serviceName": "Domu Platform",
+    "serviceName": "Domu for Government",
     "serviceAcronym": "DOMU",
-    "serviceDescription": "The Domu Platform is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution.",
+    "serviceDescription": "Domu for Government is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution.",
     "certificationType": "20x",
     "website": "https://domu.ai/",
     "logo": "https://static-assets.mycroft.io/production/org_logos/ed47147c-cb16-4ab1-a226-3ed4f57e60cf.png"
@@ -25,7 +24,7 @@
         "Assessment Reports"
       ],
       "url": "https://trust.mycroft.io/domu-ai",
-      "repositoryDescription": "Trust Center containing all the necessary documentation for FedRAMP Certification submission package.",
+      "repositoryDescription": "Domu's Trust Center, hosting FedRAMP certification package documentation, policies, and assessment reports.",
       "authenticationRequired": true,
       "accessRequestInstructions": "Access requests can be submitted by pressing the 'Request FedRAMP access' button on the top right of the Trust Center."
     },
@@ -34,12 +33,13 @@
         "Secure Configuration Guidance"
       ],
       "url": "https://trust.mycroft.io/domu-ai",
-      "repositoryDescription": "Secure configuration guidance for the Domu Platform, currently hosted within the Domu Trust Center.",
+      "repositoryDescription": "Secure configuration guidance for Domu for Government, hosted on the Domu Trust Center.",
       "authenticationRequired": true,
       "accessRequestInstructions": "Access requests can be submitted by pressing the 'Request FedRAMP access' button on the top right of the Trust Center."
-    }
+    },
+    "nextOngoingCertificationReportDate": "2027-03-15"
   },
-  "overallSummaryOfAssessment": "ConstellationGRC CPA P.C. (Seal Beach, California) performed a SOC 2 Type II examination of the Domu Platform, operated by Domu Technology, Inc., for the period May 24, 2026 to August 24, 2026, covering the Security Trust Services Criteria; the report is dated September 11, 2026. The examination resulted in an unqualified opinion with no exceptions noted; one control (incident review process) was not tested due to no security incidents occurring during the period. Amazon Web Services, Microsoft Azure, Supabase, OpenAI, and Anthropic were presented as subservice organizations under the carve-out method. Independent verification and validation of Domu's security controls (per FRC-CLA-MFR/IVV-CSX-AIA) is satisfied through Domu's annual SOC 2 Type II examination.",
+  "overallSummaryOfAssessment": "ConstellationGRC CPA P.C. (Seal Beach, California) performed a SOC 2 Type II examination of the Domu system, operated by Domu Technology, Inc., for the period May 24, 2026 to August 24, 2026, covering the Security Trust Services Criteria; the report is dated September 11, 2026. The examination resulted in an unqualified opinion with no exceptions noted; one control (incident review process) was not tested due to no security incidents occurring during the period. Amazon Web Services, Microsoft Azure, Supabase, OpenAI, and Anthropic were presented as subservice organizations under the carve-out method. Independent verification and validation of Domu's security controls (per FRC-CLA-MFR/IVV-CSX-AIA) is satisfied through Domu's annual SOC 2 Type II examination.",
   "contactInformation": [
     {
       "contactType": "Security",
@@ -54,15 +54,15 @@
   ],
   "certifiedServices": [
     {
-      "serviceName": "Domu Platform",
-      "serviceDescription": "The Domu Platform is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution."
+      "serviceName": "Domu for Government",
+      "serviceDescription": "Domu for Government is a cloud-based behavioral intelligence platform purpose-built for high-stakes financial servicing and account resolution, supporting financial institutions across the servicing lifecycle from loan servicing through collections and recovery. It automates financial servicing interactions across voice, email, and SMS channels using constrained generative AI, with AI-powered voice and messaging agents that handle inbound and outbound customer conversations within client-approved parameters. The platform provides automated post-conversation review that produces a structured record of compliance-relevant findings for each conversation, and a live operations panel that gives operations teams real-time visibility into active calls, compliance flags, and campaigns from first dial to payment. It integrates with customers' existing payment processors, CRMs, loan management systems, and dialing platforms. The platform is hosted on Amazon Web Services (AWS), with supporting services on Microsoft Azure and Supabase in United States regions, and is delivered to customers as a Software-as-a-Service (SaaS) solution."
     }
   ],
   "thirdPartyInformationResources": {
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "Amazon Web Services (AWS). Primary cloud infrastructure provider hosting the Domu Platform in US regions, including Amazon EC2 and AWS Lambda (compute), Amazon RDS for PostgreSQL (relational databases), Amazon S3 (object storage), Amazon EFS (encrypted file storage), Amazon ElastiCache for Redis (in-memory caching), Application Load Balancer (load balancing), Amazon SQS (message queuing), Amazon ECR (container image registry and image scanning), AWS IAM (identity and access management), Amazon CloudWatch (centralized log management and performance monitoring), and Amazon GuardDuty (threat detection)."
+        "useCase": "Amazon Web Services (AWS). Primary cloud infrastructure provider hosting Domu for Government in US regions, including Amazon EC2 and AWS Lambda (compute), Amazon RDS for PostgreSQL (relational databases), Amazon S3 (object storage), Amazon EFS (encrypted file storage), Amazon ElastiCache for Redis (in-memory caching), Application Load Balancer (load balancing), Amazon SQS (message queuing), Amazon ECR (container image registry and image scanning), AWS IAM (identity and access management), Amazon CloudWatch (centralized log management and performance monitoring), and Amazon GuardDuty (threat detection)."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
@@ -157,5 +157,5 @@
     ]
   },
   "ZD_frid_retro": "FR2706654524",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }
