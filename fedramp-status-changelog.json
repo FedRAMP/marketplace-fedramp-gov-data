@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-18T05:12:02.107Z",
-    "total_entries": 2573,
+    "export_timestamp": "2026-12-18T20:59:34.477Z",
+    "total_entries": 2577,
     "description": "FedRAMP data CertProcessStatusChangeLog export from GSA system"
   },
   "data": {
@@ -28308,6 +28308,50 @@
         "to_status": "",
         "transition_date": "2026-12-17T05:00:00.000Z",
         "recorded_date": "2026-12-17T21:18:58.000Z"
+      },
+      {
+        "unique_id": "BAFF3BCE-281E-4384-AEC2-E1F2041E190B",
+        "product_id": "FR2618738935",
+        "cert_type": "Rev5",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2026-12-18T05:00:00.000Z",
+        "recorded_date": "2026-12-18T13:56:11.000Z"
+      },
+      {
+        "unique_id": "363A871F-EB97-4B8F-83B1-A6B667CCFBA9",
+        "product_id": "FR2624215150",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2026-12-18T05:00:00.000Z",
+        "recorded_date": "2026-12-18T14:06:08.000Z"
+      },
+      {
+        "unique_id": "E9A47BB8-E424-49D3-828A-5362E4986061",
+        "product_id": "FR2628650874",
+        "cert_type": "20x",
+        "cert_path": "Program",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP In Process",
+        "to_status": "FedRAMP Certified",
+        "transition_date": "2026-12-18T05:00:00.000Z",
+        "recorded_date": "2026-12-18T15:01:20.000Z"
+      },
+      {
+        "unique_id": "FB6271E7-7C77-4A68-B214-9F8102C2C807",
+        "product_id": "FR2500938675",
+        "cert_type": "Rev5",
+        "cert_path": "Agency",
+        "cert_class": "Class C",
+        "from_status": "FedRAMP Ready",
+        "to_status": "No Status Found (Delisted)",
+        "transition_date": "2026-12-08T05:00:00.000Z",
+        "recorded_date": "2026-12-18T18:10:37.000Z"
       }
     ]
   }
