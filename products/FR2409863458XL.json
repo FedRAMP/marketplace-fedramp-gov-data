@@ -1,13 +1,24 @@
 {
+  "metadata": {
+    "version": "1.0.0",
+    "updateSource": "Initial Certification Package Overview",
+    "responsibleOfficial": {
+      "name": "George Lee",
+      "title": "Staff Security Risk & Compliance Program Manager",
+      "email": "gelee@confluent.io"
+    },
+    "lastUpdated": "2026-12-14T15:24:30.504816+00:00"
+  },
   "serviceIdentification": {
     "fedRampPackageId": "FR2409863458XL",
-    "providerName": "Confluent",
-    "serviceName": "Confluent Cloud for Government (CCG)",
-    "serviceAcronym": "Confluent Cloud for Government (CCG)",
-    "serviceDescription": "Confluent Cloud for Government (CCG) Software-as-a-Service\n(SaaS) is a fully managed, cloud-native Kafka service for connecting\nand processing data using a cloud computing environment. It enables\nits customers to focus on business needs instead of managing the\nunderlying infrastructure supporting their Kafka instances(s). It is\navailable to public, federal, state, local and tribal governments, as well\nas research institutions, federal contractors, government contractors,\netc.\n\nThe CCG offering is comprised of two components – the Cloud\nControl Plane and Data Plane (Kafka clusters). The Cloud Control\nPlane is hosted in Amazon Web Services (AWS) GovCloud and\nGoogle Cloud Platform (GCP) and is used by customers to select and\ndeploy their managed Kafka resources to a Satellite Cluster. The\nSatellite Cluster consists of one or many Kubernetes nodes running\nKafka, with the one or many availability zones (AZs) deployed based\non options selected by the customer. A customer can choose to\ndeploy a Satellite Cluster to AWS GovCloud. The Control Plane is\nused to manage resources in Satellite Clusters using the Control\nPipeline. All customer data is retained in Satellite Clusters and no\ncustomer data from the Satellite Clusters is sent to the Control Plane.",
-    "certificationType": "Rev5",
+    "ueiNumber": "GHN5M5CAYT69",
+    "providerName": "Confluent, Inc.",
+    "serviceName": "Confluent Cloud for Government",
+    "serviceAcronym": "CCG",
+    "serviceDescription": "Confluent Cloud for Government (CCG) Software-as-a-Service (SaaS) is a fully managed, cloud-native Kafka service for connecting and processing data using a cloud computing environment. It enables its customers to focus on business needs instead of managing the underlying infrastructure supporting their Kafka instance(s). It is available to public, federal, state, local, and tribal governments, as well as research institutions, federal contractors, government contractors, etc.\n\nThe CCG offering consists of two components: the Cloud Control Plane and the Data Plane (Kafka clusters). The Cloud Control Plane is hosted in Amazon Web Services (AWS) GovCloud and Google Cloud Platform (GCP) and is used by customers to select and deploy their managed Kafka resources to a Satellite Cluster. The Satellite Cluster consists of one or many Kubernetes nodes running Kafka, deployed across one or many availability zones (AZs) based on options selected by the customer. A customer can choose to deploy a Satellite Cluster to AWS GovCloud. The Control Plane is used to manage resources in Satellite Clusters using the Control Pipeline. All customer data is retained in Satellite Clusters, and no customer data from the Satellite Clusters is sent to the Control Plane.",
+    "certificationType": "20x",
     "website": "https://www.confluent.io/industry-solutions/public-sector/",
-    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/Confluent%20Logo.png"
+    "logo": "https://docs.confluent.io/confluentgov/current/_static/images/cflt_ibm.png"
   },
   "serviceProperties": {
     "serviceType": [
@@ -16,24 +27,134 @@
     "deploymentModel": "Public Cloud",
     "businessCategory": [
       "Analytics",
-      "Cybersecurity & Risk Management",
       "Data Management",
-      "Storage"
-    ]
+      "Storage",
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.confluentgov.com",
+      "repositoryDescription": "Confluent Trust Center, US Public Sector documents including the FedRAMP Certification Package.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Agencies may request access to the CCG 20x trust center by sending an email request to fedramp_inquiries@confluentgov.com. In addition, customers who are interested in CCG may view our ATO letter on [SafeBase](https://confluent.safebase.us/?product=us-public-sector)."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://docs.confluent.io/confluentgov/current/security/fedramp.html",
+      "repositoryDescription": "Customer responsibilities and secure configuration guidance for Confluent Cloud for Government.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Trust Center"
+        ],
+        "url": "https://confluent.safebase.us",
+        "repositoryDescription": "Traditional Trust Center",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Click the 'Get access' button on the trust center to request access to documents"
+      },
+      {
+        "repositoryType": [
+          "All reports"
+        ],
+        "url": "https://api.trust.confluentgov.com",
+        "repositoryDescription": "Contents of the repository are machine readable files that are used to generate the human-readable contents in the FedRAMP trust center.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "After getting access to the CCG FedRAMP trust center (trust.confluentgov.com), provision an API key, and follow the API documentation to retrieve JSON reports."
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2026-12-10"
   },
   "contactInformation": [
     {
+      "contactType": "Primary",
+      "contactName": "George Lee",
+      "contactEmail": "gelee@confluent.io"
+    },
+    {
       "contactType": "Security",
-      "contactEmail": "securitycompliance@confluentgov.com"
+      "contactName": "Ioannis Koniaris",
+      "contactEmail": "ikoniaris@confluent.io"
     },
     {
       "contactType": "Sales",
-      "contactEmail": "FedRAMP@confluent.io"
+      "contactName": "Drew Taylor",
+      "contactEmail": "dtaylor@confluent.io"
     }
   ],
   "assessor": {
-    "name": "Fortreum, LLC",
+    "name": "Fortreum",
     "assessorID": "201664"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Dedicated Kafka Cluster",
+      "serviceDescription": "High-throughput or private-networking workloads that need dedicated capacity and manual scaling. For more information, see the [cluster types reference documentation](https://docs.confluent.io/cloud/current/clusters/cluster-types.html)."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "name": "AWS GovCloud",
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "Used to host services that make up CCG's control plane, and also hosts the data plane for customer workloads. Services used includes, but is not limited to, EC2, EBS, EKS, S3, VPC, RDS, DynamoDB, Opensearch, Elasticache, Lambda, Cloudwatch, Cloudtrail, AMP, Aurora, SES, Backup, ACM, IAM, Route53. Confluent by default will determine to use services that have a FedRAMP certification. Any usages of AWS GovCloud services that do not have a certification will have a documented risk assessment completed."
+      },
+      {
+        "name": "Amazon Managed Service for Prometheus (AMP)",
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "Used as CCG's observability solution."
+      },
+      {
+        "name": "Elastic Cloud",
+        "fedRampCertifiedThirdPartyInformationResource": "FR2004446306",
+        "useCase": "Used for security logging and auditing."
+      },
+      {
+        "name": "Github Enterprise Cloud",
+        "fedRampCertifiedThirdPartyInformationResource": "FR1812058188",
+        "useCase": "Used as Confluent's software version control system for all code."
+      },
+      {
+        "name": "Google Cloud Platform",
+        "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
+        "useCase": "Used to host services that make up CCG's control plane. Services used includes, but is not limited to, GKE, BigQuery, VPC, Managed Airflow, and GCS."
+      },
+      {
+        "name": "Google Workspace",
+        "fedRampCertifiedThirdPartyInformationResource": "F1206081364",
+        "useCase": "Used to host Google Workspace accounts for email, docs, and collaboration specific for Confluent's FedRAMP program."
+      },
+      {
+        "name": "LaunchDarkly",
+        "fedRampCertifiedThirdPartyInformationResource": "FR2120962552",
+        "useCase": "Used as the feature flag solution for CCG's services."
+      },
+      {
+        "name": "Okta IDaaS Regulated Cloud",
+        "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
+        "useCase": "Used as the workforce identity provider for Confluent's FedRAMP systems and customer IAM solution for CCG."
+      },
+      {
+        "name": "PagerDuty Operations Cloud",
+        "fedRampCertifiedThirdPartyInformationResource": "FR2310974411",
+        "useCase": "Used as the paging solution as part of CCG's incident response process to alert employees of potential service issues."
+      },
+      {
+        "name": "Palo Alto Networks Government Cloud Services",
+        "fedRampCertifiedThirdPartyInformationResource": "FR1913470600",
+        "useCase": "Used as the VPN solution for Confluent's FedRAMP systems."
+      },
+      {
+        "name": "Zendesk",
+        "fedRampCertifiedThirdPartyInformationResource": "FR1821856903",
+        "useCase": "Used as the customer support portal for CCG customers."
+      }
+    ]
   },
   "ZD_frid_retro": "FR2409863458XL",
   "id_matches_expected": true

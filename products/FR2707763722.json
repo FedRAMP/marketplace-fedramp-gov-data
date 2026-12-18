@@ -1,0 +1,43 @@
+{
+  "serviceIdentification": {
+    "providerName": "Ubiety Technologies, Inc.",
+    "serviceName": "SignalWise",
+    "serviceAcronym": "SignalWise",
+    "serviceDescription": "SignalWise is Ubiety Technologies, Inc.’s AWS-hosted product for outdoor sensing and localization. It provides sensor status, localized-device counts and localization state for operational awareness. Current use is internal and evaluation only. We are working toward a SOC 2 Type II examination and FedRAMP 20x Class A certification. The intended federal use is direct use by agencies to review sensor status, localized-device counts and localization state for operational awareness.",
+    "certificationType": "20x",
+    "certificationPath": "Program",
+    "certificationClass": "A",
+    "fedRampPackageId": "Ubiety Technologies, Inc.",
+    "website": "https://ubiety.io/",
+    "logo": "https://ubiety.io/assets/ubiety-logo-BvHFbCMC.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.signalwise.io",
+      "repositoryDescription": "SignalWise public service overview, security contact and published control information.",
+      "authenticationRequired": false
+    },
+    "businessCategory": [
+      "Analytics"
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactEmail": "infosec@ubiety.io"
+    },
+    {
+      "contactType": "Sales",
+      "contactEmail": "sales@signalwise.io"
+    }
+  ],
+  "ZD_frid_retro": "FR2707763722",
+  "id_matches_expected": false
+}

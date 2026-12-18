@@ -1,4 +1,5 @@
 {
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "fedRampPackageId": "FR1823368486",
     "providerName": "Cisco AppDynamics",
@@ -6,46 +7,36 @@
     "serviceAcronym": "AppDynamics GovAPM",
     "serviceDescription": "AppDynamics GovAPM is a software-as-a-service (SaaS) application performance monitoring (APM) solution. AppDynamics GovAPM provides end-to-end visibility into the performance of applications. AppDynamics application performance monitoring and business intelligence solutions provide organizations real-time visibility into application environments and strategic insights that drive business outcomes. By utilizing industry-leading monitoring and analytics features, IT departments can automatically identify performance anomalies and resolve issues before they impact customers or revenue streams. Our unique combination of application performance and business metrics gives enterprises the power to deliver reliable performance and a flawless customer experience.",
     "certificationType": "Rev5",
-    "website": "https://www.appdynamics.com/",
+    "website": "https://www.splunk.com/en_us/products/splunk-appdynamics.html",
     "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/AppDynamics%20Logo.png"
   },
   "serviceProperties": {
-    "serviceType": [
-      "SaaS"
-    ],
-    "deploymentModel": "Government Community Cloud",
     "businessCategory": [
       "Analytics",
       "Data Management",
       "Operations Management",
       "System Administration"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "serviceType": [
+      "SaaS"
     ]
   },
   "contactInformation": [
     {
       "contactType": "Security",
+      "contactName": "Splunk Compliance FedRAMP",
       "contactEmail": "splunk-fedramp@cisco.com"
     },
     {
       "contactType": "Sales",
-      "contactEmail": "fedrampsales@appdynamics.com"
+      "contactName": "Splunk AppDynamics Sales",
+      "contactEmail": "appdfedrampsales@cisco.com"
     }
   ],
   "assessor": {
     "name": "Schellman Compliance, LLC",
     "assessorID": "136571"
-  },
-  "thirdPartyInformationResources": {
-    "certified": [
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "F1511207635",
-        "useCase": ""
-      },
-      {
-        "fedRampCertifiedThirdPartyInformationResource": "FR2119265538",
-        "useCase": ""
-      }
-    ]
   },
   "ZD_frid_retro": "FR1823368486",
   "id_matches_expected": true
