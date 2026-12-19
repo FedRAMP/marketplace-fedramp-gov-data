@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-18T05:12:00.104Z",
-    "total_entries": 6162,
+    "export_timestamp": "2026-12-19T05:02:28.104Z",
+    "total_entries": 6166,
     "description": "FedRAMP data ATOs export from GSA system"
   },
   "data": {
@@ -8506,7 +8506,7 @@
         "uuid": "70e7c339-2669-479e-9bf1-f041f7532280",
         "product_id": "FR2401047002",
         "agency_id": "22-005-06",
-        "is_active": true,
+        "is_active": false,
         "is_reuse": false,
         "is_uplift": false,
         "ato_date": "2024-09-19T04:00:00.000Z",
@@ -73948,6 +73948,54 @@
         "ato_date": "2026-12-04T05:00:00.000Z",
         "exp_date": "",
         "log_date": "2026-12-17T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "8fc790f9",
+        "product_id": "FR2503350987",
+        "agency_id": "22-005-20",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2026-09-14T04:00:00.000Z",
+        "exp_date": "2029-09-14T04:00:00.000Z",
+        "log_date": "2026-12-18T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "4bb792bf",
+        "product_id": "FR1814168113",
+        "agency_id": "22-042-02",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2026-12-17T05:00:00.000Z",
+        "exp_date": "",
+        "log_date": "2026-12-18T05:00:00.000Z",
+        "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "ed26a38c",
+        "product_id": "FR2401047002",
+        "agency_id": "22-005-06",
+        "is_active": true,
+        "is_reuse": false,
+        "is_uplift": false,
+        "ato_date": "2026-12-08T05:00:00.000Z",
+        "exp_date": "",
+        "log_date": "2026-12-18T05:00:00.000Z",
+        "log_reason": "Updated ATO - Initial Authorization Agency"
+      },
+      {
+        "uuid": "ceaf86d7",
+        "product_id": "FR2335153827",
+        "agency_id": "22-034",
+        "is_active": true,
+        "is_reuse": true,
+        "is_uplift": false,
+        "ato_date": "2025-12-08T05:00:00.000Z",
+        "exp_date": "2028-12-08T05:00:00.000Z",
+        "log_date": "2026-12-18T05:00:00.000Z",
         "log_reason": "Reuse Authorization"
       }
     ]

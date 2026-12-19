@@ -17,7 +17,10 @@
     "deploymentModel": "Government-Only Cloud",
     "businessCategory": [
       "Cybersecurity & Risk Management",
-      "Data Management"
+      "Data Management",
+      "Collaboration",
+      "Communication",
+      "Artificial Intelligence (AI)"
     ],
     "trustCenter": {
       "repositoryType": [
@@ -80,12 +83,6 @@
       "dateAvailable": "2027-03-01",
       "securityCategory": "High",
       "serviceDescription": "Classification and labeling of sensitive information across email, documents, and supported Microsoft Office and Microsoft 365 environments. This service is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
-    },
-    {
-      "serviceName": "Event Fusion Center (EFC)",
-      "dateAvailable": "2027-03-01",
-      "securityCategory": "High",
-      "serviceDescription": "Event Fusion Center provides centralized audit and event logging for Fortra Mission Forge. It aggregates activity and configuration data from across the platform to support auditability and review of system activity. EFC is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
     }
   ],
   "packageMetadata": {
@@ -95,8 +92,8 @@
       "email": "drew.ellis@fortra.com",
       "phone": "9522085667"
     },
-    "version": 18,
-    "lastUpdated": "2026-12-10T17:29:24.517905+00:00",
+    "version": 20,
+    "lastUpdated": "2026-12-18T15:16:34.269798+00:00",
     "sourceOfUpdate": "csp:cpo"
   },
   "ZD_frid_retro": "FR2706858910",

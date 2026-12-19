@@ -31,6 +31,7 @@
       "authenticationRequired": true,
       "accessRequestInstructions": "Public materials need no sign-in. For restricted materials, request access on the trust center (https://trust.reflex.dev) or by email to security@reflex.dev. FedRAMP and federal agencies get access without signing an agreement. Each grant is a personal or system access token that works in the browser and the documented API."
     },
+    "nextOngoingCertificationReportDate": "2027-03-14",
     "additionalRepositories": [
       {
         "repositoryType": [
@@ -81,6 +82,19 @@
       "serviceDescription": "Organization, user, SSO (SAML and OIDC), role-based permissions, audit logs and billing. Proposed security category: Moderate. Not authorized by FedRAMP yet."
     }
   ],
+  "packageMetadata": {
+    "accountableOfficial": {
+      "name": "Simon Young",
+      "title": "Head of Engineering",
+      "email": "security@reflex.dev",
+      "phone": null
+    },
+    "version": "0.3.0",
+    "lastUpdated": "2026-12-18T08:30:00-08:00",
+    "updateSource": "Reflex engineering, from the FedRAMP catalog that generates reflex.dev/fedramp and its JSON files. Changes are reviewed and released like any other change to reflex.dev.",
+    "reviewCadence": "Reviewed at least every 3 months.",
+    "schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json"
+  },
   "ZD_frid_retro": "FR2707460394",
   "id_matches_expected": true
 }
