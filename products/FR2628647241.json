@@ -27,7 +27,16 @@
       "Finance",
       "Accounting"
     ],
-    "additionalRepositories": [],
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Availability Reporting"
+        ],
+        "url": "https://status.partos.ai",
+        "repositoryDescription": "Current and historical availability of the services in use, including availability incidents, over at least the past 90 days (CDS-CSO-AVR). Human-readable status page; machine-readable availability, updated daily, at https://partos.ai/fedramp/availability.json. Both are hosted outside the offering and remain available if it is unavailable.",
+        "authenticationRequired": false
+      }
+    ],
     "nextOngoingCertificationReportDate": "2027-02-11",
     "nextQuarterlyReviewDate": "2027-02-17",
     "trustCenter": {
