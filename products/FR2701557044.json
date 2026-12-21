@@ -83,12 +83,16 @@
     "assessorID": "201591"
   },
   "metadata": {
-    "version": "20261219T231441Z",
-    "lastUpdated": "2026-12-19T23:16:48Z",
-    "updateSource": "Offering profile at persistent validation snapshot 20261219T231441Z, commit ad2c1b95dd2a (scripts/fedramp_20x_snapshot.py, every 24 hours)"
+    "version": "20261220T231423Z",
+    "lastUpdated": "2026-12-20T23:16:33Z",
+    "updateSource": "Offering profile at persistent validation snapshot 20261220T231423Z, commit f53e77b16630 (scripts/fedramp_20x_snapshot.py, every 24 hours)"
   },
   "thirdPartyInformationResources": {
     "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "AI model provider: answers the pipeline's AI steps with Anthropic Claude models served by Amazon Bedrock. Customer source code and extracted business rules are sent to Amazon Bedrock inside the AWS environment over an encrypted connection; model calls to any other address are refused."
+      },
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
         "useCase": "Stores the platform's signed container images"
@@ -103,12 +107,6 @@
       }
     ],
     "nonCertified": [
-      {
-        "name": "Anthropic API",
-        "provider": "Anthropic",
-        "useCase": "AI model provider: answers the pipeline's AI steps. Customer source code and extracted business rules are sent to the API over an encrypted connection to a restricted list of allowed addresses. This service is not FedRAMP-authorized.",
-        "website": "https://www.anthropic.com"
-      },
       {
         "name": "GitLab",
         "provider": "GitLab",
