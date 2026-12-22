@@ -1,13 +1,14 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
-    "fedRampPackageId": "Anthropic-Claude",
+    "fedRampPackageId": "FR2633053633",
     "ueiNumber": "SPQZL8XDKGK7",
     "providerName": "Anthropic",
     "serviceName": "Claude",
     "serviceAcronym": "Claude",
-    "serviceDescription": "Claude is Anthropic's AI assistant, delivered as a cloud service and accessed through multiple interfaces that share the same underlying platform, models, and security controls: the Claude application on web, desktop, and mobile; Claude Code for agentic software development; Claude Cowork for delegating multi-step knowledge work; and the Claude API and Developer Platform for programmatic access to Claude models and agent-building capabilities. Users interact with Claude in natural language to draft and analyze documents, reason over uploaded files, search connected data sources, write and run code, and automate multi-step work. Organization administrators manage identity, access, data retention, and audit controls across all interfaces from a single deployment. Customer content is not used to train Anthropic's models by default.",
+    "serviceDescription": "Claude is a software-as-a-service AI assistant that lets organizations use Anthropic's Claude models through a managed web, desktop, and mobile application. Users interact with Claude in natural language to draft and analyze documents, reason over uploaded files, search connected data sources, and automate multi-step work. Developers can also use Claude models through the Claude API and manage their API keys in the Claude Console. Administrators manage the deployment through organization-level identity, access, data-retention, and audit controls. Customer conversations and uploaded content are not used to train Anthropic's models by default. This cloud service offering covers only Claude Enterprise and the Claude API, not other plans such as Claude Free and Pro.",
     "certificationType": "20x",
+    "certificationClass": "A",
     "website": "https://claude.com/product/overview",
     "logo": "https://assets.claude.ai/brand/logos/anthropic-logo.svg"
   },
@@ -18,7 +19,26 @@
     "deploymentModel": "Public Cloud",
     "businessCategory": [
       "Artificial Intelligence (AI)"
-    ]
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.anthropic.com/",
+      "repositoryDescription": "These are the documents for Anthropic's FedRAMP 20x Class A application: Certification Package Overview, Security Decision Record, Ongoing Certification Report, SOC 2 Type II report (October 1, 2025 to September 30, 2026), security policies, Claude Enterprise Secure Configuration Guide, a sample incident evaluation log, and a sample Final Incident Report. The date of the next Ongoing Certification Report is an estimate.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "To open restricted documents, email fedramp@anthropic.com from your agency email address. Anthropic then shares them with you through the Trust Center. U.S. federal users are not required to sign an NDA."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://trust.anthropic.com/",
+      "repositoryDescription": "Claude Enterprise Secure Configuration Guide, available through the Trust Center or on request from fedramp@anthropic.com.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "To open restricted documents, email fedramp@anthropic.com from your agency email address. Anthropic then shares them with you through the Trust Center. U.S. federal users are not required to sign an NDA."
+    },
+    "nextOngoingCertificationReportDate": "2027-03-15"
   },
   "contactInformation": [
     {
@@ -43,8 +63,28 @@
   },
   "certifiedServices": [
     {
-      "serviceName": "Claude",
-      "serviceDescription": "Claude is Anthropic's AI assistant, delivered as a single cloud service and accessed through multiple interfaces that share the same underlying platform, models, and security controls. This certification covers all Claude services offered to enterprise and government customers, including: the Claude application on web, desktop, and mobile; Claude Code, for agentic software development from the terminal, IDE, desktop, or mobile; Claude Cowork, for delegating multi-step knowledge work; and the Claude API and Developer Platform, for programmatic access to Claude models and agent-building capabilities. Organization administrators manage identity, access, data retention, and audit controls across all interfaces from a single enterprise deployment.",
+      "serviceName": "Claude (Chat)",
+      "serviceDescription": "Claude is Anthropic's AI assistant, available in web, desktop, and mobile apps. Security category: Moderate.",
+      "dateAvailable": "2023-07-11"
+    },
+    {
+      "serviceName": "Claude Code",
+      "serviceDescription": "Claude Code is for agentic software development. Security category: Moderate.",
+      "dateAvailable": "2025-02-24"
+    },
+    {
+      "serviceName": "Claude Cowork",
+      "serviceDescription": "Claude Cowork is for delegating multi-step knowledge work. Security category: Moderate.",
+      "dateAvailable": "2026-01-12"
+    },
+    {
+      "serviceName": "Claude API",
+      "serviceDescription": "The Claude API gives developers programmatic access to Claude models. Security category: Moderate.",
+      "dateAvailable": "2023-03-14"
+    },
+    {
+      "serviceName": "Claude Console",
+      "serviceDescription": "The Claude Console is where developers manage their API keys. Security category: Moderate.",
       "dateAvailable": "2023-03-14"
     }
   ],
@@ -52,7 +92,15 @@
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
-        "useCase": "Google Cloud Platform (Vertex AI) serves model inference for FedRAMP customers; GCP also hosts production data stores (AlloyDB)."
+        "useCase": "Google Cloud Platform stores and processes customer data. It hosts product clusters, databases (including AlloyDB), storage, and a portion of the first-party inference clusters. Vertex AI serves a portion of inference requests, and Google Cloud AI services process customer content for purposes that include search."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Amazon Web Services hosts a portion of the first-party inference clusters. It also stores customer data."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1209051525",
+        "useCase": "Microsoft Azure hosts a portion of the first-party inference clusters. It also stores organization and account data."
       }
     ],
     "nonCertified": [
@@ -60,19 +108,19 @@
         "name": "Cloudflare",
         "provider": "Cloudflare, Inc.",
         "website": "https://www.cloudflare.com",
-        "useCase": "Edge ingress operating in proxy mode: DNS, TLS termination, WAF, and rate limiting for all customer traffic before forwarding to Anthropic load balancers."
+        "useCase": "Edge ingress operating in proxy mode in front of Anthropic's customer-facing domains: DNS, TLS termination, WAF, DDoS protection, and rate limiting before forwarding to Anthropic load balancers. Some API traffic does not pass through Cloudflare."
       },
       {
         "name": "WorkOS",
         "provider": "WorkOS, Inc.",
         "website": "https://workos.com",
-        "useCase": "Enterprise single sign-on broker. Hosts customer organization SSO configuration, domain verification, and identity-provider connections; issues SP-initiated authorization URLs."
+        "useCase": "Enterprise single sign-on and SCIM directory sync broker. Hosts customer organization SSO configuration, domain verification, and identity-provider connections; issues SP-initiated authorization URLs."
       },
       {
         "name": "Datadog",
         "provider": "Datadog, Inc.",
         "website": "https://www.datadoghq.com",
-        "useCase": "Logging and monitoring for production services. Contains log data that could affect the security of customer data."
+        "useCase": "Logging and monitoring for production services. Datadog receives logs, metrics, and distributed traces from Anthropic's services."
       },
       {
         "name": "Wiz",
@@ -87,13 +135,19 @@
         "useCase": "Web search backend. When a user invokes web search, query content is transmitted to Brave and results are returned to the product service."
       },
       {
-        "name": "ElevenLabs",
-        "provider": "ElevenLabs, Inc.",
-        "website": "https://elevenlabs.io",
-        "useCase": "Text-to-speech service for voice output features; processes customer content passed for synthesis."
+        "name": "hCaptcha",
+        "provider": "Intuition Machines, Inc.",
+        "website": "https://www.hcaptcha.com",
+        "useCase": "Bot detection, such as when users sign in on the web or authorize Claude Code. Receives account and device metadata."
+      },
+      {
+        "name": "Sift",
+        "provider": "Sift Science, Inc.",
+        "website": "https://sift.com",
+        "useCase": "Fraud risk scoring for accounts. Receives account and device metadata."
       }
     ]
   },
   "ZD_frid_retro": "FR2633053633",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

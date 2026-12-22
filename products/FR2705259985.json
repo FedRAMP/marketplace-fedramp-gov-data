@@ -4,7 +4,7 @@
     "providerName": "Artemis Global Technologies, Inc.",
     "serviceName": "Artemis Platform",
     "serviceAcronym": "Artemis",
-    "serviceDescription": "Artemis Platform detects important threats and provides the context SOC teams need to respond. It streams only detection-critical logs and retrieves the rest on demand through a federated approach. Customers may optionally install a customer-managed endpoint agent that sends data to Artemis. Outside the FedRAMP Class A boundary: the Slack and Microsoft Teams integrations, the Artemis mobile app, and Apollo MDR.\n\n**Intended use (MKT-IIP-AGU): Indirect Use.** Artemis Platform is intended to be used as a third-party security operations resource in cloud offerings used directly by U.S. federal agencies. Providers would use Artemis in place of Splunk for selected threat detection and investigation workflows in the environment supporting the federal offering.\n\n**Certification sought:** FedRAMP 20x Program Certification, Class A.",
+    "serviceDescription": "Artemis Platform detects important threats and provides the context SOC teams need to respond. It streams only detection-critical logs and retrieves the rest on demand through a federated approach. Customers may optionally install a customer-managed endpoint agent that sends data to Artemis. Outside the FedRAMP Class A boundary: the Slack and Microsoft Teams integrations (using the Artemis AI agents from Slack or Teams; using Slack or Teams to communicate is not affected), the Artemis mobile app, and Apollo MDR.\n\n**Intended use (MKT-IIP-AGU): Indirect Use.** Artemis Platform is intended to be used as a third-party security operations resource in cloud offerings used directly by U.S. federal agencies. Providers would use Artemis in place of Splunk for selected threat detection and investigation workflows in the environment supporting the federal offering.\n\n**Certification sought:** FedRAMP 20x Program Certification, Class A.",
     "certificationType": "20x",
     "certificationPath": "Program",
     "certificationClass": "A",
@@ -29,16 +29,7 @@
       "url": "https://trust.artemissecurity.com",
       "repositoryDescription": "Artemis Vanta Trust Center. Holds the FedRAMP Certification Data: the Certification Package (human-readable and JSON), the SOC 2 Type II report, bridge letter, engagement documentation and report schedule, and sample Ongoing Certification and Final Incident Reports. Ongoing Certification Reports will be added once Artemis is certified.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Select \"Request access\" and use your official agency email address. Requests from .mil addresses, from FedRAMP and GSA (fedramp.gov, gsa.gov), and from the main email domains of the 24 CFO Act agencies, the Executive Office of the President and CISA are approved automatically and give standing access to Artemis's FedRAMP materials. Artemis reviews other .gov requests and grants access once federal agency affiliation is verified. If Artemis denies an agency access request, Artemis notifies FedRAMP within 5 business days. Questions: fedramp@artemissecurity.com."
-    },
-    "secureConfigurationGuidance": {
-      "repositoryType": [
-        "Secure Configuration Guidance"
-      ],
-      "url": "https://trust.artemissecurity.com/resources?s=p9a9a8atoa7x6k4beyb01i&name=artemis-platform-secure-configuration-guide-%28fed-ramp-20-x%29",
-      "repositoryDescription": "Artemis Platform Secure Configuration Guide (FedRAMP 20x), version 1.1 (2026-11-27), published as a public resource on the Artemis Vanta Trust Center.",
-      "authenticationRequired": false,
-      "accessRequestInstructions": "Open the link, or open Resources on the Trust Center and select View on \"Artemis Platform Secure Configuration Guide (FedRAMP 20x)\". No access request is needed."
+      "accessRequestInstructions": "Select \"Request access\" and use your official agency email address. Requests from .mil addresses, from FedRAMP and GSA (fedramp.gov, gsa.gov), and from the main email domains of the 24 CFO Act agencies, the Executive Office of the President and CISA are approved automatically and give standing access to Artemis's FedRAMP materials. Artemis reviews other .gov requests and grants access once federal agency affiliation is verified. Questions: fedramp@artemissecurity.com."
     },
     "nextOngoingCertificationReportDate": "2027-02-25",
     "additionalRepositories": [
@@ -65,7 +56,7 @@
     },
     {
       "contactType": "Primary",
-      "contactName": "Edward Vaisman, Founding Builder and Data Protection Officer (accountable official)"
+      "contactName": "Edward Vaisman, Founding Builder and Data Protection Officer (FedRAMP Program Owner), accountable official"
     }
   ],
   "advisors": [
@@ -127,7 +118,7 @@
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "AWS US East/West (FedRAMP Certified, Class C (Moderate)). Hosts all compute, storage and networking for the offering in the dedicated FedRAMP workload account, in US regions, including the self-hosted ClickHouse database used only for FedRAMP organizations. Self-hosted open-source PostHog also runs in the dedicated FedRAMP workload account, inside the boundary; it is not a third-party or cloud service. A separate AWS account holds the shared commercial PostHog analytics stack (self-hosted PostHog and its ClickHouse); that account serves commercial customers only, is not used for FedRAMP organizations and is outside the minimum assessment scope. Sole cloud hosting provider. Federal customer data is processed, stored and transmitted in US regions only. Mitigations: private encrypted RDS with TLS verification, dedicated Redis over TLS, AWS Network Firewall default drop with a TLS SNI allowlist, FIPS endpoints for the application task, administrative access through AWS IAM Identity Center limited to three administrators with no IAM users."
+        "useCase": "AWS US East/West (FedRAMP Certified, Class C (Moderate)). Hosts all compute, storage and networking for the offering in the dedicated FedRAMP workload account, in US regions, including the self-hosted ClickHouse database used only for FedRAMP organizations. Self-hosted open-source PostHog also runs in the FedRAMP workload account, inside the boundary; it is not a third-party or cloud service. The commercial PostHog account, the shared commercial PostHog analytics stack (self-hosted PostHog and its ClickHouse), serves commercial customers only, is not used for FedRAMP organizations and is outside the minimum assessment scope. Sole cloud hosting provider. Federal customer data is processed, stored and transmitted in US regions only. Mitigations: private encrypted RDS with TLS verification, dedicated Redis over TLS, AWS Network Firewall default drop with a TLS SNI allowlist, FIPS endpoints for the application task, administrative access through AWS IAM Identity Center limited to three administrators with no IAM users."
       },
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
