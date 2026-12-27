@@ -339,7 +339,7 @@
       {
         "name": "Intercom",
         "provider": "Intercom, Inc.",
-        "useCase": "In-app customer support chat for organizations neither in CUI mode nor with US data residency. Processes customer user contact details, support conversation content and the address and title of the page the messenger is open on; no project documents. The messenger never loads for an organization in CUI mode or with US data residency, and those organizations' memberships are never shared with Intercom.",
+        "useCase": "Earlier customer support conversations. Until 2026-12-24 Intercom was the in-app support chat for organizations neither in CUI mode nor with US data residency. Since then the application provides that chat itself and stores its messages inside the boundary, and it no longer loads Intercom's messenger or shares user details with Intercom for any organization. Intercom still holds the earlier conversations, including the screenshots customers attached, with customer users' contact details and the address and title of the page the messenger was open on. It also receives the replies customers send to its emails, which Specset staff read and answer there. Specset sends it no project documents.",
         "website": "https://www.intercom.com"
       },
       {
@@ -359,6 +359,12 @@
         "provider": "US National Oceanic and Atmospheric Administration (federal agency)",
         "useCase": "Public weather and tide data for project daily logs. Receives a project site's latitude and longitude only; forecasts and tide data are returned to the daily log. Nothing is stored at the service. A US federal government data service, not a cloud service offering.",
         "website": "https://www.weather.gov"
+      },
+      {
+        "name": "USGS The National Map imagery services",
+        "provider": "US Geological Survey (federal agency)",
+        "useCase": "Public aerial photographs of a site, for agents with the code sandbox. Receives the corners of the area, the image size and Specset's contact address only. Not used for organizations in CUI mode or with US data residency. A US federal government data service, not a cloud service offering.",
+        "website": "https://apps.nationalmap.gov"
       },
       {
         "name": "Apryse",
@@ -429,7 +435,7 @@
     ]
   },
   "informationFlows": {
-    "summary": "Customer data enters only through HTTPS to Google Cloud load balancers and is processed and stored inside the Google Cloud Assured Workloads project specset-prod-assured (us-west1; Cloud Storage in the US multi-region). Kubernetes network policies limit the workloads' connections: beyond the database, cache, vector database and workflow service on the project's private network, the application server and workers may reach only the 38 hostnames on the egress allow-list, each named exactly. Which of those an organization's data may reach is decided per organization: in CUI mode, model processing, embeddings and web grounding use only Vertex AI in the Assured Workloads project at location us, and the commercial model providers, Amazon Textract, web search, the hosted scraping service, support chat and the construction integrations are disabled. With US data residency, model processing and embeddings use only United States routes (Vertex AI at location us, Amazon Bedrock United States inference profiles and Azure OpenAI US Data Zone deployments), web search and product-documentation lookups are off until the application release that sends them to Amazon Bedrock AgentCore Web Search, called in us-west-2, and the hosted scraping service and support chat are disabled.",
+    "summary": "Customer data enters only through HTTPS to Google Cloud load balancers and is processed and stored inside the Google Cloud Assured Workloads project specset-prod-assured (us-west1; Cloud Storage in the US multi-region). Kubernetes network policies limit the workloads' connections: beyond the database, cache, vector database and workflow service on the project's private network, the application server and workers may reach only the hostnames on the egress allow-list, each named exactly. Which of those an organization's data may reach is decided per organization: in CUI mode, model processing, embeddings and web grounding use only Vertex AI in the Assured Workloads project at location us, and the commercial model providers, Amazon Textract, web search, the hosted scraping service, USGS aerial photographs, support chat and the construction integrations are disabled. With US data residency, model processing and embeddings use only United States routes (Vertex AI at location us, Amazon Bedrock United States inference profiles and Azure OpenAI US Data Zone deployments), web search and product-documentation lookups are off until the application release that sends them to Amazon Bedrock AgentCore Web Search, called in us-west-2, and the hosted scraping service, USGS aerial photographs and support chat are disabled.",
     "securityCategory": "The offering is categorized Moderate. Each third-party information resource carries its own FIPS 199 category in the information-resources inventory.",
     "machineReadable": "Permitted connections (MAS-CSO-FLO): every permitted connection between the offering's components and to external resources, generated from the deployed configuration, with the code and the derivation. Listed under documentation.",
     "flows": [
@@ -438,15 +444,15 @@
         "from": "Customer users' browsers, the specset command-line tool and MCP clients",
         "to": "Application API server and static web application (inside the boundary)",
         "path": "HTTPS (TLS 1.2+ policy) to Google Cloud's global external Application Load Balancer; API requests pass Cloud Armor; static files come from Cloud Storage",
-        "data": "Customer content, account data and credentials",
+        "data": "Customer content, support messages, account data and credentials",
         "securityCategory": "Moderate"
       },
       {
-        "name": "Support chat",
-        "from": "Customer users' browsers, for organizations not in CUI mode",
+        "name": "Replies to support emails from Intercom",
+        "from": "Customer users' own email, when they reply to a support email that Intercom sent",
         "to": "Intercom (United States hosting)",
-        "path": "HTTPS from the in-app support messenger; the messenger never loads for an organization in CUI mode",
-        "data": "Customer users' contact details and identification hashes, and support conversation content; no project documents",
+        "path": "Email, outside the application. The application's own support chat, which replaced Intercom's messenger on 2026-12-24, is part of the customer access flow",
+        "data": "Customer users' contact details and what they write or attach in the reply",
         "securityCategory": "Moderate"
       },
       {
@@ -492,7 +498,7 @@
       {
         "name": "Customer-initiated integrations and public data",
         "from": "Application API server and workers",
-        "to": "Procore and Autodesk Platform Services (the customer's own tenant; disabled in CUI mode), Firecrawl (public bid portals; disabled in CUI mode), NOAA and National Weather Service APIs (project-site coordinates)",
+        "to": "Procore and Autodesk Platform Services (the customer's own tenant; disabled in CUI mode), Firecrawl (public bid portals; disabled in CUI mode), NOAA and National Weather Service APIs (project-site coordinates), USGS The National Map (corners of a site area; disabled in CUI mode and with US data residency)",
         "path": "HTTPS to each service's listed hostnames only",
         "data": "As described for each in the inventory",
         "securityCategory": "Moderate or Low, per the inventory"
@@ -529,9 +535,9 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.24",
-    "lastUpdated": "2026-12-23T15:34:00Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.24 follows version 2026.12.08. Since 2026.12.08: Amazon Textract, which reads the text of scanned submittal pages for organizations not in CUI mode, is listed among the AWS US East/West supporting services, in the AI processing flow for organizations not in CUI mode, among the services organizations in CUI mode don't use, and as reached at its FIPS endpoint in the data-in-transit module entry; Amazon Bedrock AgentCore Web Search, whose host the egress allow-list admits since 2026-12-22, is listed among the AWS US East/West supporting services and in the AI processing flow for organizations not in CUI mode, and the information-flow summary and the Perplexity entry say that an organization with US data residency has its web searches and product-documentation lookups off until the application release that sends them to it; the AWS organization's AI services opt-out of 2026-12-21 is stated, with Amazon Bedrock AgentCore not among the services it lists; and the egress allow-list count is 38 hostnames. Version 2026.12.08 gave 34, which no longer counted Amazon Bedrock in AWS GovCloud (US) at its FIPS endpoint (added 2026-12-07) or the Google Map Tiles host (added 2026-12-17); the Amazon Bedrock AgentCore host (added 2026-12-22) and Amazon Textract's FIPS host make 38. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
+    "version": "2026.12.26",
+    "lastUpdated": "2026-12-26T20:14:51Z",
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.26 follows version 2026.12.24. Since 2026.12.24: the USGS National Map imagery services, which give agents with the code sandbox public aerial photographs of a site, are listed among the third-party information resources and in the information flows, and are not used for organizations in CUI mode or with US data residency; the application's own support chat, which replaced Intercom's messenger on 2026-12-24 for organizations neither in CUI mode nor with US data residency, is described, the Intercom entry covers the earlier conversations it holds and the email replies it still receives, and the information flow from customers' browsers to Intercom is replaced by one for those replies; and the information-flow summary no longer counts the hostnames on the egress allow-list, which are still each named exactly. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [
     {

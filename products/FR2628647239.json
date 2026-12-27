@@ -358,14 +358,14 @@
     "schemaPinSynced": "2026-12-01"
   },
   "metadata": {
-    "lastUpdated": "2026-12-25T05:31:32Z",
+    "lastUpdated": "2026-12-27T03:13:06Z",
     "responsibleOfficial": {
       "contactEmail": "rajesh@adventbusiness.com",
       "name": "Rajesh Gupta",
       "title": "Vice President and Secretary, System Owner and ISSO, Advent Business Company Inc."
     },
     "updateSource": "Generated at request time by the deployed certification-data service; content changes reach it only through the automated build and deployment pipeline under Advent's change management procedure.",
-    "version": "1.0.0+7036c1aa"
+    "version": "1.0.0+3c94b9f2"
   },
   "ongoingCertificationReportFeedback": {
     "acknowledgement": "Automatic on receipt (AFC-CSO-ACK mechanism, shared).",
@@ -382,14 +382,17 @@
   },
   "quarterlyReview": {
     "cadence": "One review every 3 months, held 4 business days after each Ongoing Certification Report. If a report is released late, the review follows the actual release date and this date is updated within 1 business day.",
-    "calendarFileStatus": "The calendar file and the meeting link are published here no later than 10 business days before the review.",
+    "calendarFile": "https://enablement.cc/ml/20x/quarterly-review.ics",
+    "dialIn": "None. The review is joined by the video link.",
+    "meetingLink": "https://teams.live.com/meet/937920503845?p=tE56KBXEWwV6O8Ut2z",
     "nextReviewDate": "2027-01-26",
     "openTo": "All necessary parties: FedRAMP, agency customers and their assessors. No account or token is needed to register.",
     "registration": "Write to the FedRAMP Security Inbox at fedramp-security@adventbusiness.com, which answers with the calendar file and the meeting details.",
     "rules": [
       "CCM-QTR-NRD",
       "CCM-QTR-REG"
-    ]
+    ],
+    "startTime": "2027-01-26T16:00:00Z"
   },
   "securityCategorization": {
     "authority": "MINIMUM_ASSESSMENT_SCOPE.md §3 (information flows and security categories) and §9.1 item 8 (Class C declaration). Available token-gated at https://enablement.cc/ml/20x/doc/mas.",
