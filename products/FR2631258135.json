@@ -367,6 +367,12 @@
         "website": "https://apps.nationalmap.gov"
       },
       {
+        "name": "Google Maps Platform Map Tiles API",
+        "provider": "Google LLC",
+        "useCase": "Satellite imagery under a site's 3D models, shown in the viewer only. Off until an organization allows it, someone who manages the project turns it on for that site, and the viewer agrees. Google receives the area shown, zoom and tile coordinates, and may keep and use them under its terms; it receives no user, project, model or document. Not used for organizations in CUI mode or with US data residency, or for projects with a contract or task order number.",
+        "website": "https://mapsplatform.google.com"
+      },
+      {
         "name": "Apryse",
         "provider": "Apryse Software Inc. (formerly PDFTron Systems Inc.)",
         "useCase": "Document-processing software from one vendor, used two ways, both inside the boundary or in the user's browser. The server-side PDF library runs in the application and worker pods on customer documents, and the structured-output module it needs is downloaded from the vendor at container image build and pinned by SHA-256 checksum. The browser viewer runs under an offline OEM license key, so viewing makes no call to the vendor. No customer document data is sent to the vendor; the resource is in scope as a software-supply-chain dependency that affects document-processing availability and build integrity.",
@@ -435,7 +441,7 @@
     ]
   },
   "informationFlows": {
-    "summary": "Customer data enters only through HTTPS to Google Cloud load balancers and is processed and stored inside the Google Cloud Assured Workloads project specset-prod-assured (us-west1; Cloud Storage in the US multi-region). Kubernetes network policies limit the workloads' connections: beyond the database, cache, vector database and workflow service on the project's private network, the application server and workers may reach only the hostnames on the egress allow-list, each named exactly. Which of those an organization's data may reach is decided per organization: in CUI mode, model processing, embeddings and web grounding use only Vertex AI in the Assured Workloads project at location us, and the commercial model providers, Amazon Textract, web search, the hosted scraping service, USGS aerial photographs, support chat and the construction integrations are disabled. With US data residency, model processing and embeddings use only United States routes (Vertex AI at location us, Amazon Bedrock United States inference profiles and Azure OpenAI US Data Zone deployments), web search and product-documentation lookups are off until the application release that sends them to Amazon Bedrock AgentCore Web Search, called in us-west-2, and the hosted scraping service, USGS aerial photographs and support chat are disabled.",
+    "summary": "Customer data enters only through HTTPS to Google Cloud load balancers and is processed and stored inside the Google Cloud Assured Workloads project specset-prod-assured (us-west1; Cloud Storage in the US multi-region). Kubernetes network policies limit the workloads' connections: beyond the database, cache, vector database and workflow service on the project's private network, the application server and workers may reach only the hostnames on the egress allow-list, each named exactly. Which of those an organization's data may reach is decided per organization: in CUI mode, model processing, embeddings and web grounding use only Vertex AI in the Assured Workloads project at location us, and the commercial model providers, Amazon Textract, web search, the hosted scraping service, USGS aerial photographs, Google satellite imagery, support chat and the construction integrations are disabled. With US data residency, model processing and embeddings use only United States routes (Vertex AI at location us, Amazon Bedrock United States inference profiles and Azure OpenAI US Data Zone deployments), web search and product-documentation lookups are off until the application release that sends them to Amazon Bedrock AgentCore Web Search, called in us-west-2, and the hosted scraping service, USGS aerial photographs, Google satellite imagery and support chat are disabled.",
     "securityCategory": "The offering is categorized Moderate. Each third-party information resource carries its own FIPS 199 category in the information-resources inventory.",
     "machineReadable": "Permitted connections (MAS-CSO-FLO): every permitted connection between the offering's components and to external resources, generated from the deployed configuration, with the code and the derivation. Listed under documentation.",
     "flows": [
@@ -498,7 +504,7 @@
       {
         "name": "Customer-initiated integrations and public data",
         "from": "Application API server and workers",
-        "to": "Procore and Autodesk Platform Services (the customer's own tenant; disabled in CUI mode), Firecrawl (public bid portals; disabled in CUI mode), NOAA and National Weather Service APIs (project-site coordinates), USGS The National Map (corners of a site area; disabled in CUI mode and with US data residency)",
+        "to": "Procore and Autodesk Platform Services (the customer's own tenant; disabled in CUI mode), Firecrawl (public bid portals; disabled in CUI mode), NOAA and National Weather Service APIs (project-site coordinates), USGS The National Map (corners of a site area; disabled in CUI mode and with US data residency), Google Maps Platform Map Tiles API (the site area shown in the 3D viewer, for projects that opt in; disabled in CUI mode and with US data residency)",
         "path": "HTTPS to each service's listed hostnames only",
         "data": "As described for each in the inventory",
         "securityCategory": "Moderate or Low, per the inventory"
@@ -535,9 +541,9 @@
       "title": "CEO and Co-Founder",
       "email": "gordon@specset.com"
     },
-    "version": "2026.12.26",
-    "lastUpdated": "2026-12-26T20:14:51Z",
-    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.26 follows version 2026.12.24. Since 2026.12.24: the USGS National Map imagery services, which give agents with the code sandbox public aerial photographs of a site, are listed among the third-party information resources and in the information flows, and are not used for organizations in CUI mode or with US data residency; the application's own support chat, which replaced Intercom's messenger on 2026-12-24 for organizations neither in CUI mode nor with US data residency, is described, the Intercom entry covers the earlier conversations it holds and the email replies it still receives, and the information flow from customers' browsers to Intercom is replaced by one for those replies; and the information-flow summary no longer counts the hostnames on the egress allow-list, which are still each named exactly. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
+    "version": "2026.12.27",
+    "lastUpdated": "2026-12-27T19:38:10Z",
+    "updateSource": "github.com/specsetai/fedramp-marketplace (main branch; schema-validated by the repository's validate workflow; published to specset.com/fedramp/). Version 2026.12.27 follows version 2026.12.26. Since 2026.12.26: the Google Maps Platform Map Tiles API, which shows satellite imagery under a site's 3D models for projects that opt in, is listed among the third-party information resources and in the information flows, and is not used for organizations in CUI mode or with US data residency; and the policy and procedure reference gives the current editions of the Privileged access procedure and the Secure Configuration Guide. The Class A Security Decision Record is at version 2026.09.14.31. Earlier versions are in this repository's history."
   },
   "documentation": [
     {
@@ -740,9 +746,9 @@
       "type": "Procedure",
       "file": "https://docs.specset.com/docs/secure-configuration",
       "summary": "For the administrators of a customer organization: the accounts that control an organization, the recommended security settings for one holding federal information or CUI, and how account access is requested and recovered.",
-      "wordCount": 2871,
+      "wordCount": 3133,
       "currentVersion": "2026.12.03.1",
-      "lastUpdated": "2026-12-05",
+      "lastUpdated": "2026-12-27",
       "relatedFedRampPractices": [
         "SCG-CSO-RSC",
         "SCG-CSO-PUB",
@@ -817,9 +823,9 @@
       "type": "Procedure",
       "file": "privileged-access-procedure.pdf",
       "summary": "How the founders obtain administrative access to production per task, with a reason and for a limited time, through Privileged Access Manager, and the last-resort path.",
-      "wordCount": 3599,
-      "currentVersion": "2026-12-08",
-      "lastUpdated": "2026-12-08",
+      "wordCount": 3619,
+      "currentVersion": "2026-12-18",
+      "lastUpdated": "2026-12-18",
       "relatedFedRampPractices": [
         "KSI-IAM-JIT",
         "KSI-IAM-ELP"
