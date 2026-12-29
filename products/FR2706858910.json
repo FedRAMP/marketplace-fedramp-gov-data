@@ -32,6 +32,16 @@
       "accessRequestInstructions": "Fortra Mission Forge certification information is made available through the Fortra Government Solutions Trust Center, hosted on the RegScale platform.\n\nPublicly releasable information is accessible through the Trust Center without authentication. Access to restricted certification materials, including the System Security Plan, security assessment documentation, and supporting evidence, is provided to authorized federal agencies, FedRAMP representatives, assessors, and other eligible parties.\n\nIndividuals requesting restricted materials may submit an access request through the Trust Center. Once access is approved, authorized users can authenticate to the Trust Center and retrieve the materials available to their assigned access level.\n\nThe Trust Center is accessible at https://trust.fedramp.fortra.com/.",
       "sharingDecisionPolicy": "Fortra Government Solutions determines access to restricted Mission Forge certification materials based on the requester's identity, organizational affiliation, legitimate business or government purpose, and need for the requested information.\n\nAuthorized federal agency representatives, FedRAMP personnel, designated independent assessors, and other eligible parties may be granted access to certification materials appropriate to their responsibilities.\n\nAccess requests are evaluated according to established information-sharing and security requirements. Access is limited to the materials appropriate for the requester's authorized purpose.\n\nMaterials designated for public release are made available without individual approval. Restricted materials are provided through controlled Trust Center access to protect sensitive security information while supporting federal assessment, authorization, procurement, and oversight activities."
     },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Cryptographic Module Inventory"
+        ],
+        "url": "https://trust.fedramp.fortra.com/api/v1/fedramp/rev5/systems/missionforge/crypto.json",
+        "repositoryDescription": "Cryptographic module inventory (CMU-CSO-CMD): modules, CMVP validation status, requirement levels and risk decisions.",
+        "authenticationRequired": false
+      }
+    ],
     "nextOngoingCertificationReportDate": "2027-04-02",
     "significantChangeNotificationMechanism": {
       "description": "Significant changes are evaluated against the CR26 change types, approved in-app, and notified to each recorded recipient (FedRAMP, agencies) with per-recipient delivery state. Every CR26 notification window is tracked as a business-day obligation with automated reminders; late notices are permanently flagged in the history and audit feeds.",
@@ -85,6 +95,26 @@
       "serviceDescription": "Classification and labeling of sensitive information across email, documents, and supported Microsoft Office and Microsoft 365 environments. This service is included in the Mission Forge assessment scope. FedRAMP authorization is pending."
     }
   ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "AWS GovCloud: AWS services used in the Fortra Mission Forge management and production planes, including Amazon Elastic Compute Cloud (Amazon EC2), Amazon EKS, Amazon Relational Database Service (Amazon RDS/Aurora), Amazon S3, Amazon VPC, AWS Transit Gateway, AWS Web Application Firewall (AWS WAF), AWS Network Firewall, AWS Key Management Service (AWS KMS), AWS Secrets Manager, Amazon CloudWatch, AWS CloudTrail, Amazon GuardDuty, Amazon Inspector, AWS Security Hub, AWS Systems Manager, Amazon WorkSpaces, AWS Backup, Amazon Simple Email Service (Amazon SES), Amazon Simple Notification Service (Amazon SNS), Amazon Simple Queue Service (Amazon SQS), AWS Certificate Manager, AWS Private CA, and Amazon Data Firehose. | Authorization (as stated in SSP): JAB; F1603047866 | Nature of agreement (as stated in SSP): Licensing and Usage; Service Level Agreement (SLA)"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1824057433",
+        "useCase": "Microsoft 365 Government Community Cloud-High: Microsoft Entra ID/Entra Government functions used for directory services, MFA, SharePoint, AWS federation, and administrative/customer federation as described in the RADD. | Authorization (as stated in SSP): Agency; FR1824057433 | Nature of agreement (as stated in SSP): Licensing and Usage; SLA"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR2310974411",
+        "useCase": "PagerDuty Operations Cloud | Authorization (as stated in SSP): Agency; FR2310974411 | Nature of agreement (as stated in SSP): Licensing and Usage; SLA"
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1919071020A",
+        "useCase": "SentinelOne Singularity Platform High | Authorization (as stated in SSP): Agency; FR1919071020A | Nature of agreement (as stated in SSP): Licensing and Usage; SLA"
+      }
+    ]
+  },
   "packageMetadata": {
     "accountableOfficial": {
       "name": "Drew Ellis",
@@ -92,8 +122,8 @@
       "email": "drew.ellis@fortra.com",
       "phone": "9522085667"
     },
-    "version": 20,
-    "lastUpdated": "2026-12-18T15:16:34.269798+00:00",
+    "version": 21,
+    "lastUpdated": "2026-12-28T18:19:59.933781+00:00",
     "sourceOfUpdate": "csp:cpo"
   },
   "ZD_frid_retro": "FR2706858910",

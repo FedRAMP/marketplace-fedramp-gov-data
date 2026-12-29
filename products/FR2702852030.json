@@ -7,18 +7,18 @@
       "email": "landon@rmpacgroup.com",
       "phone": "(478) 293-7711"
     },
-    "version": "2026.12.04.1",
-    "lastUpdated": "2026-12-04T17:00:00Z",
+    "version": "2026.12.28.6",
+    "lastUpdated": "2026-12-28T21:10:00Z",
     "sourceOfUpdate": "RMPAC ONE source repository, file rmpac-ai/trust/fedramp.json, maintained by the Chief Technology Officer; the Trust Center page renders from this file."
   },
-  "certificationStatus": "Not FedRAMP Certified. RMPAC ONE is listed on the FedRAMP Marketplace in the Initial Implementation Phase as FR2702852030 (FedRAMP 20x, Program Certification path; status: not yet certified): https://www.fedramp.gov/marketplace/products/FR2702852030/. No FedRAMP independent assessment has been performed.",
+  "certificationStatus": "Not FedRAMP Certified. RMPAC ONE is listed on the FedRAMP Marketplace in the Initial Implementation Phase as FR2702852030 (FedRAMP 20x, Program Certification path; status: not yet certified): https://www.fedramp.gov/marketplace/products/FR2702852030/. The offering being brought to FedRAMP Certification is RMPAC ONE for Government, the edition that runs entirely in AWS GovCloud (US). No FedRAMP independent assessment has been performed.",
   "serviceIdentification": {
     "fedRampPackageId": "FR2702852030",
     "ueiNumber": "RBZDM29WB3J3",
     "providerName": "RMPAC AI LLC",
     "serviceName": "RMPAC ONE",
     "serviceAcronym": "RMPAC ONE",
-    "serviceDescription": "RMPAC ONE is a software-as-a-service construction intelligence and management platform. One workspace carries a construction job from opportunity to closeout:\n\n- **Find and win work:** federal opportunity search (SAM.gov), leads, a bid board, estimates by CSI division, bid packages sent to invited subcontractors, bid leveling and proposals.\n- **Buy and deliver:** procurement buyout, purchase commitments, deliveries and supplier records.\n- **Run the job:** submittals, RFIs, daily logs, punch lists, observations, changes, schedules, meetings, drawings and specifications, with photos and documents attached.\n- **Manage the money:** schedules of values, budgets, AIA G702-style pay applications, cash flow, margin and certified payroll.\n- **Review plans:** a PDF plan workspace for markups and measurements, and a takeoff tool that builds bills of materials from drawing sets by deterministic rules.\n- **Ask questions:** an AI assistant that answers from the customer's own records. Prices researched on the web are shown with their source for a person to accept, change or ignore.\n\nIntended agency use (Direct Use): federal facilities, engineering and acquisition staff who plan, procure, build, oversee and close out construction and renovation projects, used directly within an agency-authorized federal information system. Each agency authorizes its own use.\n\nRMPAC ONE runs on Cloudflare (application hosting, database and file storage) and Amazon Web Services US East (identity, APIs, account database and document text extraction). See the third-party information resources below.",
+    "serviceDescription": "RMPAC ONE is a software-as-a-service construction intelligence and management platform. The offering in scope for FedRAMP is **RMPAC ONE for Government** (https://gov.rmpacone.com), a separate deployment of RMPAC ONE that runs entirely in AWS GovCloud (US) for federal agencies and the contractors working on their projects. The commercial edition at www.rmpacone.com is a different deployment and is outside the FedRAMP scope.\n\nOne workspace carries a construction job from opportunity to closeout:\n\n- **Find and win work:** federal opportunity search (SAM.gov) and award history (USAspending.gov), leads, a bid board, estimates by CSI division, bid packages sent to invited subcontractors, bid leveling and proposals.\n- **Buy and deliver:** procurement buyout, purchase commitments, deliveries and supplier records.\n- **Run the job:** submittals, RFIs, daily logs, punch lists, observations, changes, schedules, meetings, drawings and specifications, with photos and documents attached.\n- **Manage the money:** schedules of values, budgets, AIA G702-style pay applications, cash flow, margin and certified payroll.\n- **Review plans:** a PDF plan workspace for markups and measurements, and a takeoff tool that builds bills of materials from drawing sets by deterministic rules.\n- **Ask questions:** an AI assistant that answers from the customer's own records, using Claude models on Amazon Bedrock inside AWS GovCloud (US).\n\nIntended agency use (Direct Use): federal facilities, engineering and acquisition staff who plan, procure, build, oversee and close out construction and renovation projects, used directly within an agency-authorized federal information system. Each agency authorizes its own use.\n\n**Where it runs:** AWS GovCloud (US), region us-gov-west-1: a load balancer with FIPS TLS settings behind AWS WAF, the application in private subnets, an encrypted Aurora PostgreSQL database that the application signs in to with short-lived IAM credentials over verified TLS, versioned document storage in Amazon S3 encrypted with an AWS KMS key, and sign-in through Amazon Cognito with multi-factor authentication required. The application's server may reach outside services only through an allowlist; every other outbound request is refused and logged. Its pages load scripts, workers and web fonts only from RMPAC ONE for Government itself (the open-source browser libraries are served from the site, pinned by version and checked by hash), and a Content Security Policy tells the browser to refuse any script, worker or font from anywhere else. The AWS account keeps an audit trail of every API call (AWS CloudTrail, with log validation), records every resource's configuration (AWS Config), runs threat detection (Amazon GuardDuty), checks itself continuously against AWS Foundational Security Best Practices and NIST SP 800-53 Rev. 5 (AWS Security Hub), and scans the application's container images for vulnerabilities continuously (Amazon Inspector). See the third-party information resources below.",
     "certificationType": "20x",
     "website": "https://www.rmpacone.com",
     "logo": "https://www.rmpacone.com/images/rmpac-one_logo_trademark.png"
@@ -27,7 +27,7 @@
     "serviceType": [
       "SaaS"
     ],
-    "deploymentModel": "Public Cloud",
+    "deploymentModel": "Government Community Cloud",
     "businessCategory": [
       "Construction",
       "Operations Management",
@@ -42,18 +42,18 @@
         "Trust Center"
       ],
       "url": "https://www.rmpacone.com/trust/",
-      "repositoryDescription": "RMPAC ONE Trust Center: FedRAMP status, the services in scope, third-party information resources, goals and milestones toward FedRAMP Certification (updated at least quarterly) and how to request FedRAMP Certification Data. Machine-readable data: https://www.rmpacone.com/trust/fedramp.json. No authentication is required for public information.",
+      "repositoryDescription": "RMPAC ONE Trust Center: FedRAMP status, the offering and services in scope (RMPAC ONE for Government), third-party information resources, goals and milestones toward FedRAMP Certification (updated at least quarterly) and how to request FedRAMP Certification Data. Machine-readable data: https://www.rmpacone.com/trust/fedramp.json. No authentication is required for public information.",
       "authenticationRequired": false
     }
   },
   "agencyUseCase": {
     "useCase": "Direct Use",
-    "description": "Agency facilities, engineering and acquisition staff use RMPAC ONE directly to run their build process on construction and renovation projects (submittals, RFIs, daily logs, pay applications, procurement and plan review) as part of an agency-authorized federal information system."
+    "description": "Agency facilities, engineering and acquisition staff use RMPAC ONE for Government directly to run their build process on construction and renovation projects (submittals, RFIs, daily logs, pay applications, procurement and plan review) as part of an agency-authorized federal information system."
   },
   "certificationProgress": {
-    "currentPhase": "Listed on the FedRAMP Marketplace in the Initial Implementation Phase (FR2702852030), working toward FedRAMP 20x Certification",
-    "updated": "2026-12-01",
-    "nextUpdateDue": "2027-01-26",
+    "currentPhase": "Listed on the FedRAMP Marketplace in the Initial Implementation Phase (FR2702852030), working toward FedRAMP 20x Certification of RMPAC ONE for Government",
+    "updated": "2026-12-28",
+    "nextUpdateDue": "2027-03-28",
     "milestones": [
       {
         "target": "2026-Q4",
@@ -74,37 +74,58 @@
         "goal": "Appear on the FedRAMP Marketplace in the Initial Implementation Phase (FR2702852030)."
       },
       {
+        "target": "2026-Q4",
+        "status": "Done",
+        "completed": "2026-12-28",
+        "goal": "Choose the offering to certify: RMPAC ONE for Government, hosted entirely in AWS GovCloud (US) (MAS-CSO-IIR)."
+      },
+      {
         "target": "2027-Q1",
         "status": "Planned",
         "goal": "Keep all source code under version control, with every production change logged and reviewed (KSI-CMT-LMC)."
       },
       {
         "target": "2027-Q1",
-        "status": "Planned",
+        "status": "In progress",
         "goal": "Offer phishing-resistant sign-in (passkeys) to every user, and require it for RMPAC staff and customer administrators (KSI-IAM-APM)."
       },
       {
         "target": "2027-Q1",
-        "status": "Planned",
-        "goal": "Write and test an incident response procedure, establish a monitored FedRAMP Security Inbox, and start security training for all staff (KSI-INR-RIR, KSI-CED-RAT)."
+        "status": "In progress",
+        "goal": "Adopt and test an incident response procedure, establish a monitored FedRAMP Security Inbox, and start security training for all staff (KSI-INR-RIR, KSI-CED-RAT)."
+      },
+      {
+        "target": "2027-Q1",
+        "status": "In progress",
+        "goal": "Request proposals from at least three FedRAMP Recognized independent assessors."
       },
       {
         "target": "2027-Q2",
-        "status": "Planned",
-        "goal": "Start persistent vulnerability detection and publish the Secure Configuration Guide (VDR-CSO-DET, SCG-CSO-RSC)."
+        "status": "In progress",
+        "goal": "Run persistent vulnerability detection across the application, its software dependencies and its browser libraries (VDR-CSO-DET, KSI-SCR-MON)."
       },
       {
         "target": "2027-Q2",
-        "status": "Planned",
-        "goal": "Complete the FIPS 199 categorization, information flow documentation and third-party risk documentation for every service in scope (MAS-CSO-IIR, MAS-CSO-FLO, MAS-CSO-TPR)."
+        "status": "Done",
+        "completed": "2026-12-28",
+        "goal": "Serve every browser library and web font from RMPAC ONE for Government itself instead of public script and font networks, and have the browser refuse scripts from anywhere else with a Content Security Policy (KSI-SCR-MIT)."
+      },
+      {
+        "target": "2027-Q2",
+        "status": "In progress",
+        "goal": "Complete the FIPS 199 categorization, information flow documentation and third-party risk documentation for every service in scope, and publish the Secure Configuration Guide (MAS-CSO-IIR, MAS-CSO-FLO, MAS-CSO-TPR, SCG-CSO-RSC)."
       },
       {
         "target": "2027-Q3",
         "status": "Planned",
-        "goal": "Engage a FedRAMP Recognized independent assessor and schedule a FedRAMP 20x Class B assessment."
+        "goal": "Engage a FedRAMP Recognized independent assessor and schedule a FedRAMP 20x assessment of RMPAC ONE for Government."
       }
     ],
     "updates": [
+      {
+        "date": "2026-12-28",
+        "summary": "Quarterly progress update. Set the scope of the FedRAMP effort to RMPAC ONE for Government, the edition that runs entirely in AWS GovCloud (US), and updated this Trust Center to describe it. Turned on continuous vulnerability scanning of the application's container images (Amazon Inspector), blocked public sharing of disk snapshots and closed the unused default network security groups. Drafted the incident response, change management, training and vulnerability management procedures and the boundary, data flow, third-party and FIPS 199 documents for review. Added passkey sign-in for every user of RMPAC ONE for Government: phishing-resistant, bound to gov.rmpacone.com, and verified with the person's fingerprint, face or PIN, so it counts as multi-factor on its own. Rebuilt the application's image without its unused package manager and with current operating system packages; Amazon Inspector's re-scan found no vulnerabilities in it. Moved every browser library and web font onto RMPAC ONE for Government itself, pinned by version and each checked against a second, independent source, removed the unused Google and Apple sign-in scripts from its pages, and added a Content Security Policy so the browser refuses scripts, workers and fonts from anywhere else; the public script and font networks are no longer third-party resources of the offering. Chose the FedRAMP Recognized assessors to ask for proposals. Next: proposals from at least three FedRAMP Recognized assessors, requiring passkeys for administrators, the security inbox, version control and security training."
+      },
       {
         "date": "2026-12-01",
         "summary": "RMPAC ONE is listed on the FedRAMP Marketplace in the Initial Implementation Phase as FR2702852030 (FedRAMP 20x, Program Certification path; status: not yet certified): https://www.fedramp.gov/marketplace/products/FR2702852030/. Work continues on the milestones above."
@@ -123,7 +144,7 @@
     {
       "contactType": "Security",
       "contactName": "Landon Hill, Chief Technology Officer",
-      "contactEmail": "landon@rmpacgroup.com",
+      "contactEmail": "secure@rmpacone.com",
       "contactPhone": "(478) 293-7711"
     },
     {
@@ -136,7 +157,7 @@
   "certifiedServices": [
     {
       "serviceName": "Opportunity Intelligence",
-      "serviceDescription": "Federal opportunity search over SAM.gov public data, leads, the bid board, go/no-go reviews, competitor and forecast views.",
+      "serviceDescription": "Federal opportunity search over SAM.gov public data, award history from USAspending.gov, leads, the bid board, go/no-go reviews, competitor and forecast views.",
       "securityCategory": "Pending FIPS 199 categorization"
     },
     {
@@ -145,8 +166,8 @@
       "securityCategory": "Pending FIPS 199 categorization"
     },
     {
-      "serviceName": "Bid Portal",
-      "serviceDescription": "bid.rmpacone.com, where invited subcontractors read bid documents, ask questions and submit their numbers through a per-invitation link.",
+      "serviceName": "Bid Rooms",
+      "serviceDescription": "Per-invitation bid rooms on gov.rmpacone.com where invited subcontractors read bid documents, ask questions and submit their numbers.",
       "securityCategory": "Pending FIPS 199 categorization"
     },
     {
@@ -181,99 +202,63 @@
     },
     {
       "serviceName": "BOM and Takeoff",
-      "serviceDescription": "Builds bills of materials from uploaded drawing sets by deterministic rules. For text-only documents with no drawings, a language model merges duplicate lines across documents.",
+      "serviceDescription": "Builds bills of materials from uploaded drawing sets by deterministic rules, reading tables with Amazon Textract in AWS GovCloud (US). For text-only documents with no drawings, a language model merges duplicate lines across documents.",
       "securityCategory": "Pending FIPS 199 categorization"
     },
     {
       "serviceName": "Ask Wattson",
-      "serviceDescription": "An AI assistant scoped to construction work that answers from the customer's own records and attached documents.",
+      "serviceDescription": "An AI assistant scoped to construction work that answers from the customer's own records and attached documents, using Claude models on Amazon Bedrock in AWS GovCloud (US).",
       "securityCategory": "Pending FIPS 199 categorization"
     },
     {
       "serviceName": "Documents and Attachments",
-      "serviceDescription": "File storage for plans, specifications, photos and paperwork attached to jobs and records, with large uploads sent in parts.",
+      "serviceDescription": "File storage for plans, specifications, photos and paperwork attached to jobs and records, kept in Amazon S3 in AWS GovCloud (US) and encrypted with an AWS KMS key.",
       "securityCategory": "Pending FIPS 199 categorization"
     }
   ],
   "thirdPartyInformationResources": {
     "certified": [
       {
-        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "AWS US East/West, region us-east-1: Amazon Cognito (user directory, sign-in, multi-factor authentication), Amazon API Gateway and AWS Lambda (account, subscription and takeoff APIs), Amazon RDS for PostgreSQL (account and takeoff records) and Amazon Textract (table extraction from uploaded drawings)."
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "AWS GovCloud (US), region us-gov-west-1 (us-gov-east-1 only for account-wide audit logging and threat detection): Elastic Load Balancing, AWS WAF, Amazon ECS on AWS Fargate, Amazon Aurora PostgreSQL, Amazon S3, AWS KMS, AWS Secrets Manager, Amazon Cognito (user directory, sign-in, multi-factor authentication), Amazon Bedrock (Claude models for the AI assistant), Amazon Textract (table extraction from uploaded drawings), Amazon SES (email), Amazon ECR with Amazon Inspector (container images and their vulnerability scans), Amazon CloudWatch Logs, AWS CloudTrail, AWS Config, Amazon GuardDuty, AWS Security Hub and IAM Access Analyzer. The listing of AWS GovCloud (US) does not by itself establish that every service, feature or region used here is covered by its certification; RMPAC confirms each one in its third-party risk documentation."
       }
     ],
     "nonCertified": [
       {
-        "name": "Cloudflare Pages, Workers, Workers AI, D1, R2 and network services",
-        "provider": "Cloudflare, Inc.",
-        "website": "https://www.cloudflare.com",
-        "useCase": "Hosts the application and its server functions, the job and catalog databases (D1) and stored documents (R2), and provides DNS, TLS and the content delivery network. When a user turns on voice in the AI assistant, Workers AI speech models (OpenAI Whisper to transcribe, Deepgram Aura to speak) receive the spoken question and the answer text; RMPAC ONE does not keep the recordings. This is Cloudflare's standard commercial service, not the FedRAMP Authorized Cloudflare for Government offering (FR2000863987A)."
-      },
-      {
-        "name": "Anthropic API (Claude)",
-        "provider": "Anthropic, PBC",
-        "website": "https://www.anthropic.com",
-        "useCase": "Language model behind the AI assistant and drafting aids (RFI and preconstruction drafts, reading uploaded documents, merging bill-of-material lines from text-only documents). Receives the prompt and the customer records or document text needed to answer it."
-      },
-      {
-        "name": "Perplexity API",
-        "provider": "Perplexity AI, Inc.",
-        "website": "https://www.perplexity.ai",
-        "useCase": "Public web research for material prices (returned with a cited source for a person to accept), lead-time estimates and manufacturer details. Receives item descriptions and manufacturer names. Perplexity has a FedRAMP listing (FR2604643715); RMPAC has not confirmed that its API account is covered by it."
-      },
-      {
-        "name": "xAI API",
-        "provider": "X.AI Corp.",
-        "website": "https://x.ai",
-        "useCase": "Public web research for material prices, returned with a cited source for a person to accept. Receives item descriptions."
-      },
-      {
-        "name": "1build API",
-        "provider": "1build, Inc.",
-        "website": "https://www.1build.com",
-        "useCase": "Construction cost reference data. Receives material descriptions and locations."
-      },
-      {
-        "name": "Resend",
-        "provider": "Resend, Inc.",
-        "website": "https://resend.com",
-        "useCase": "Sends transactional email (invitations, notices, alerts). Receives recipient addresses and message content."
-      },
-      {
-        "name": "Stripe",
-        "provider": "Stripe, Inc.",
-        "website": "https://stripe.com",
-        "useCase": "Subscription billing. Card data is entered on Stripe and never reaches RMPAC ONE."
-      },
-      {
-        "name": "Google and Apple sign-in",
-        "provider": "Google LLC; Apple Inc.",
-        "website": "https://developers.google.com/identity",
-        "useCase": "Optional federated sign-in. Returns the user's name and email address to Amazon Cognito."
-      },
-      {
         "name": "SAM.gov Opportunities API",
         "provider": "U.S. General Services Administration",
         "website": "https://open.gsa.gov/api/get-opportunities-public-api/",
-        "useCase": "Reads public federal contract opportunity data. Receives search terms only."
+        "useCase": "Reads public federal contract opportunity data, called from the application's server. Receives search terms and RMPAC's API key only."
+      },
+      {
+        "name": "USAspending.gov API",
+        "provider": "U.S. Department of the Treasury, Bureau of the Fiscal Service",
+        "website": "https://api.usaspending.gov",
+        "useCase": "Reads public federal award history for opportunity research, called from the application's server. Receives search terms only."
       },
       {
         "name": "Open-Meteo",
         "provider": "Open-Meteo",
         "website": "https://open-meteo.com",
-        "useCase": "Weather observations for daily logs. Receives a job site's latitude and longitude."
+        "useCase": "Weather observations for daily logs, called from the application's server. Receives a job site's latitude and longitude."
       },
       {
-        "name": "OpenStreetMap (Nominatim geocoding and map tiles) and Zippopotam.us",
-        "provider": "OpenStreetMap Foundation; Zippopotam.us",
+        "name": "RMPAC public news feed",
+        "provider": "RMPAC AI LLC (commercial deployment on AWS US East and Cloudflare)",
+        "website": "https://www.rmpacone.com/news/",
+        "useCase": "Supplies RMPAC's public news posts for the News tab. The server reads them with GET requests that carry nothing of the user's (no sign-in token, cookie or address); the posts' pictures, and the landing page's explainer video, load in the user's browser from RMPAC's public media host. Nothing is written to the commercial side."
+      },
+      {
+        "name": "Cloudflare DNS",
+        "provider": "Cloudflare, Inc.",
+        "website": "https://www.cloudflare.com",
+        "useCase": "Authoritative DNS for rmpacone.com, including the gov.rmpacone.com name that points to the AWS GovCloud load balancer. DNS only: traffic to RMPAC ONE for Government goes straight to AWS GovCloud (US) and does not pass through Cloudflare. This is Cloudflare's standard commercial service, not the FedRAMP Authorized Cloudflare for Government offering (FR2000863987A)."
+      },
+      {
+        "name": "OpenStreetMap map tiles",
+        "provider": "OpenStreetMap Foundation",
         "website": "https://www.openstreetmap.org",
-        "useCase": "Places company and job locations by city or ZIP code, and draws map tiles for shipment tracking. Receives city, state or ZIP code and map coordinates."
-      },
-      {
-        "name": "Public script and font networks (unpkg, jsDelivr, cdnjs, Google Fonts)",
-        "provider": "Various",
-        "website": "https://www.jsdelivr.com",
-        "useCase": "Deliver open-source browser libraries (PDF rendering, OCR, maps, zip files) and web fonts to the user's browser. They receive the user's IP address and the page address, not customer records."
+        "useCase": "Draws map tiles in the user's browser on the shipment tracking page. Receives the map area being viewed and the user's IP address."
       }
     ]
   },

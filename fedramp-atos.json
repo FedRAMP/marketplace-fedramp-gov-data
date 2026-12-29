@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "export_timestamp": "2026-12-28T05:04:11.329Z",
-    "total_entries": 6166,
+    "export_timestamp": "2026-12-29T05:04:38.592Z",
+    "total_entries": 6169,
     "description": "FedRAMP data ATOs export from GSA system"
   },
   "data": {
@@ -72898,7 +72898,7 @@
         "uuid": "d7771423",
         "product_id": "FR2602138115",
         "agency_id": "22-007",
-        "is_active": true,
+        "is_active": false,
         "is_reuse": false,
         "is_uplift": false,
         "ato_date": "2026-09-02T04:00:00.000Z",
@@ -73997,6 +73997,42 @@
         "exp_date": "2028-12-08T05:00:00.000Z",
         "log_date": "2026-12-18T05:00:00.000Z",
         "log_reason": "Reuse Authorization"
+      },
+      {
+        "uuid": "586ae4aa",
+        "product_id": "FR2624215150",
+        "agency_id": "22-036",
+        "is_active": true,
+        "is_reuse": false,
+        "is_uplift": false,
+        "ato_date": "2026-11-06T05:00:00.000Z",
+        "exp_date": "2028-11-06T05:00:00.000Z",
+        "log_date": "2026-12-28T05:00:00.000Z",
+        "log_reason": ""
+      },
+      {
+        "uuid": "016852df",
+        "product_id": "FR2602138115",
+        "agency_id": "22-007-13",
+        "is_active": true,
+        "is_reuse": false,
+        "is_uplift": false,
+        "ato_date": "2026-09-02T04:00:00.000Z",
+        "exp_date": "2027-10-02T04:00:00.000Z",
+        "log_date": "2026-12-28T05:00:00.000Z",
+        "log_reason": ""
+      },
+      {
+        "uuid": "ac3c3025",
+        "product_id": "",
+        "agency_id": "22-016",
+        "is_active": true,
+        "is_reuse": false,
+        "is_uplift": false,
+        "ato_date": "2026-11-03T05:00:00.000Z",
+        "exp_date": "",
+        "log_date": "2026-12-28T05:00:00.000Z",
+        "log_reason": ""
       }
     ]
   }

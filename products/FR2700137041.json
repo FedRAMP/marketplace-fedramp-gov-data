@@ -1,15 +1,16 @@
 {
-  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "fedRampPackageId": "FR2700137041",
     "ueiNumber": "TJBRVXCUT2M3",
     "providerName": "Dossier",
     "serviceName": "Dossier for Government",
     "serviceAcronym": "DFG",
-    "serviceDescription": "Dossier for Government is a cloud-based competency and training management solution for federal agencies. It replaces paper competency folders with a single system of record for defining the competencies each role requires, assessing staff against those requirements on recurring cycles, delivering the training that closes the gaps, and producing current competency status on demand at the team, facility, or department level.\n\nThe service is built for federal workforces with recurring, externally driven competency obligations — including clinical and nursing education staff, and healthcare technology management personnel responsible for maintaining and repairing medical equipment. Assessment schedules, advance notifications, and overdue flags are tracked by the system rather than depending on manual review of paper files.\n\n**Services included**\n\n- **Dossier Profile** — the core competency management service. Role-based competency definitions and assigned core tasks, assessments with assessor sign-off and proficiency ratings, configurable reassessment cycles, supporting attachments, automated notification of upcoming and overdue assessments, dashboards and reporting, role-based access control, and audit logging.\n- **Dossier Learn** — an integrated learning management system. Course and training assignment, delivery, and completion tracking, linked to the competency requirements held in Dossier Profile.\n- **Dossier Development Program** — structured career development supporting clinical ladder programs. Defined advancement levels and criteria, evidence submission against those criteria, and review and progression tracking.\n\n**Security category.** Each included service is categorized Low under FIPS 199 for confidentiality, integrity, and availability.\n\n**Information handled.** Dossier for Government holds employee competency, training, and development records: employee name, work email address, job title and role, facility and organizational unit, assigned core tasks, competency ratings, assessment and due dates, assessor identity, training and course completion records, development program submissions, supporting attachments such as checklists and certifications, account role assignment, and audit logs of user activity.\n\nThe service is not intended to hold protected health information, patient or beneficiary records, clinical or treatment data, controlled unclassified information, Social Security numbers, or financial or payment data. Permitted use is defined in the terms of service and in the Secure Configuration Guide.\n\nDossier for Government is delivered as multi-tenant SaaS.",
+    "serviceDescription": "Dossier for Government provides workforce competency, training and professional development through Profile, Learn and Development Program/Clinical Laddering. Permitted: workforce identity/employment, competency, education/training, license/credential, evaluation and sign-off records. Prohibited: patient/clinical PHI, CUI, classified or above-FIPS-199-Low information, SSNs/other government IDs, and financial account/payment-card data. File-type allowlisting is not semantic screening. Customer guidance and contract terms enforce content restrictions; no DLP/content screening is claimed. Data Management Policy v2.1 allows export for 30 days after contract end, production deletion within 90 days, daily backups for 30 days and monthly backups for 12 months. Customer data can persist in backups up to 12 months after production deletion; no destruction certificate is offered.",
     "certificationType": "20x",
     "website": "https://dossier.com",
-    "logo": "https://info.dossier.com/hubfs/FedRAMP/Dossier-logo-complete-withclaim-navi-72dpi.png"
+    "logo": "https://info.dossier.com/hubfs/FedRAMP/Dossier-logo-complete-withclaim-navi-72dpi.png",
+    "certificationClass": "A",
+    "certificationPath": "Program"
   },
   "serviceProperties": {
     "serviceType": [
@@ -28,9 +29,9 @@
         "Trust Center"
       ],
       "url": "https://trust.dossier.com",
-      "repositoryDescription": "Dossier FedRAMP-compatible Trust Center, hosted by Vanta. Provides federal agencies and FedRAMP with access to FedRAMP Certification Data for Dossier for Government.",
+      "repositoryDescription": "Dossier Trust Center landing page; direct CPO/SDR/OCR/FIR links are supplied separately. Resource listing is not itself a direct JSON endpoint.",
       "authenticationRequired": true,
-      "accessRequestInstructions": "Visit https://trust.dossier.com and submit an access request. As part of the request process, the requester completes and accepts a non-disclosure agreement. Access requests are approved within one business day. Once approved, the requester is granted access to FedRAMP Certification Data; access remains active and does not require a new approval for each subsequent retrieval. Federal agencies and FedRAMP may also contact fedramp@dossier.com with access questions."
+      "accessRequestInstructions": "Request access at https://trust.dossier.com/ or contact fedramp@dossier.com. Roger coordinates with Jarle. FedRAMP access must not be conditioned on an NDA; agencies and other necessary parties receive appropriate controlled access. Actual final-release access is pending verification."
     },
     "secureConfigurationGuidance": {
       "repositoryType": [
@@ -51,7 +52,7 @@
         "authenticationRequired": false
       }
     ],
-    "nextOngoingCertificationReportDate": "2026-12-31"
+    "nextOngoingCertificationReportDate": "2027-03-11"
   },
   "contactInformation": [
     {
@@ -67,33 +68,509 @@
       "contactPhone": "650-999-3258"
     }
   ],
-  "assessor": {
-    "name": "Prescient Security LLC",
-    "assessorID": "202040"
-  },
   "certifiedServices": [
     {
       "serviceName": "Dossier Profile",
-      "serviceDescription": "The core competency management service. Defines the competencies and core tasks required for each role, records assessments with assessor sign-off and proficiency ratings, manages recurring reassessment cycles with advance and overdue notification, and provides dashboards, reporting, and audit logs of user activity.\n\nSecurity category: Low."
+      "serviceDescription": "Profile competency platform on the multi-tenant AWS US deployment; Development Program shares the technical platform. Provider categorizes confidentiality, integrity and availability as Low. Initial Implementation candidate; not yet FedRAMP certified and not an agency authorization.",
+      "x-securityCategories": {
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low",
+        "basis": "Provider-published categorization; agency validates intended use"
+      }
     },
     {
       "serviceName": "Dossier Learn",
-      "serviceDescription": "An integrated learning management system. Assigns, delivers, and tracks completion of courses and training, linked to the competency requirements held in Dossier Profile so that identified gaps route to the training that closes them.\n\nSecurity category: Low."
+      "serviceDescription": "Learn LMS on AWS following provider-reported October 27, 2026 migration from Azure. Provider categorizes confidentiality, integrity and availability as Low. Initial Implementation candidate; not yet FedRAMP certified and not an agency authorization.",
+      "x-securityCategories": {
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low",
+        "basis": "Provider-published categorization; agency validates intended use"
+      }
     },
     {
       "serviceName": "Dossier Development Program",
-      "serviceDescription": "Structured career development supporting clinical ladder programs. Defines advancement levels and their criteria, accepts evidence submitted against those criteria, and tracks review and progression decisions.\n\nSecurity category: Low."
+      "serviceDescription": "Development Program/Clinical Laddering, a Profile feature with separate commercial packaging and the same technical AWS platform. Provider categorizes confidentiality, integrity and availability as Low. Initial Implementation candidate; not yet FedRAMP certified and not an agency authorization.",
+      "x-securityCategories": {
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low",
+        "basis": "Provider-published categorization; agency validates intended use"
+      }
     }
   ],
   "thirdPartyInformationResources": {
     "certified": [
       {
         "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
-        "useCase": "Amazon Web Services provides the cloud infrastructure on which Dossier for Government is hosted, including compute, storage, networking, and database services within the Minimum Assessment Scope. Dossier for Government runs in AWS US regions on the same multi-tenant environment as Dossier's commercial service."
+        "useCase": "AWS infrastructure reference retained from published CPO/Marketplace. Exact service/region coverage is not independently established by this package; no blanket inherited compliance is asserted."
       }
     ],
-    "nonCertified": []
+    "x-otherSecurityDependencies": [
+      {
+        "name": "Google Workspace",
+        "role": "Workforce identity",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      },
+      {
+        "name": "Bitbucket / Jira",
+        "role": "Source and change management",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      },
+      {
+        "name": "Octopus Deploy",
+        "role": "Deployment",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      },
+      {
+        "name": "Twingate",
+        "role": "Administrative access",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      },
+      {
+        "name": "Vanta",
+        "role": "Evidence and risk monitoring",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      },
+      {
+        "name": "NordPass",
+        "role": "Emergency secrets",
+        "certificationStatus": "Not asserted by this package; disclose as security-affecting dependency, not automatically a certified resource"
+      }
+    ],
+    "x-classificationLimit": "Listing one AWS FedRAMP identifier does not establish certification coverage for every service or shared dependency."
   },
+  "advisors": [
+    {
+      "name": "Prescient Security, LLC",
+      "role": "Package preparation/supporting review; optional separate FedRAMP IV&V not elected"
+    }
+  ],
+  "metadata": {
+    "responsibleOfficial": {
+      "name": "Roger Lee",
+      "title": "COO US",
+      "contact": "roger.lee@dossier.com"
+    },
+    "version": "2026-12-11 / CR26.v33",
+    "lastUpdated": "2026-12-11T15:15:39+00:00",
+    "updateSource": "Prescient Security, LLC; package facts as of December 11, 2026. Provider final approval and verification pending."
+  },
+  "policyReferenceCatalog": {
+    "date": "2026-12-03",
+    "authority": "November provider revisions/addenda prevail over conflicting older packet text. New draft federal reporting procedure is unapproved until provider release approval. Dates not given in a source are not invented.",
+    "policies": [
+      {
+        "name": "A04-Access-Control-Policy-Addendum-FedRAMP",
+        "filename": "A04-Access-Control-Policy-Addendum-FedRAMP.pdf",
+        "package_path": "05-evidence/provider-responses/A04-Access-Control-Policy-Addendum-FedRAMP.pdf",
+        "summary": "Current provider-supplied Access Control Policy Addendum FedRAMP; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 1288,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.0",
+        "last_update": "2026-11-25",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "KSI-IAM-APM",
+          "KSI-IAM-AAM",
+          "KSI-IAM-ELP"
+        ]
+      },
+      {
+        "name": "A04-Access-Control-Policy",
+        "filename": "A04-Access-Control-Policy.pdf",
+        "package_path": "05-evidence/provider-responses/A04-Access-Control-Policy.pdf",
+        "summary": "Current provider-supplied Access Control Policy; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 2497,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "2.0",
+        "last_update": "2026-11-25",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "KSI-IAM-APM",
+          "KSI-IAM-AAM",
+          "KSI-IAM-ELP"
+        ]
+      },
+      {
+        "name": "A07-Data-Management-Policy",
+        "filename": "A07-Data-Management-Policy.pdf",
+        "package_path": "05-evidence/provider-responses/A07-Data-Management-Policy.pdf",
+        "summary": "Current provider-supplied Data Management Policy; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 3794,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "2.1; version history November 20, effective November 23",
+        "last_update": "2026-11-23",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "VDR-CSO-RES",
+          "SDR-CSO-FRR"
+        ]
+      },
+      {
+        "name": "A08-FedRAMP-Awareness-and-Training-Policy",
+        "filename": "A08-FedRAMP-Awareness-and-Training-Policy.pdf",
+        "package_path": "05-evidence/provider-responses/A08-FedRAMP-Awareness-and-Training-Policy.pdf",
+        "summary": "Current provider-supplied FedRAMP Awareness and Training Policy; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 1046,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.0",
+        "last_update": "2026-10-12",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "KSI-CED-RAT"
+        ]
+      },
+      {
+        "name": "A08-FedRAMP-Awareness-and-Training-Procedure",
+        "filename": "A08-FedRAMP-Awareness-and-Training-Procedure.pdf",
+        "package_path": "05-evidence/provider-responses/A08-FedRAMP-Awareness-and-Training-Procedure.pdf",
+        "summary": "Current provider-supplied FedRAMP Awareness and Training Procedure; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 1056,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.0",
+        "last_update": "2026-10-12",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "KSI-CED-RAT"
+        ]
+      },
+      {
+        "name": "A08-Human-Resource-Security-Policy",
+        "filename": "A08-Human-Resource-Security-Policy.pdf",
+        "package_path": "05-evidence/provider-responses/A08-Human-Resource-Security-Policy.pdf",
+        "summary": "Current provider-supplied Human Resource Security Policy; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 824,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.1",
+        "last_update": "2026-10-09",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "KSI-CED-RAT"
+        ],
+        "source_date_note": "Version history October 9, 2026; front-page original effective date remains October 3, 2023."
+      },
+      {
+        "name": "A08-Incident-Response-Plan-Addendum-FedRAMP",
+        "filename": "A08-Incident-Response-Plan-Addendum-FedRAMP.pdf",
+        "package_path": "05-evidence/provider-responses/A08-Incident-Response-Plan-Addendum-FedRAMP.pdf",
+        "summary": "Current provider-supplied Incident Response Plan Addendum FedRAMP; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 804,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.0",
+        "last_update": "2026-11-25",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "IEC-CSO-EFR",
+          "IEC-CSO-FIR",
+          "KSI-INR-RIR"
+        ]
+      },
+      {
+        "name": "A08-Incident-Response-Plan",
+        "filename": "A08-Incident-Response-Plan.pdf",
+        "package_path": "05-evidence/provider-responses/A08-Incident-Response-Plan.pdf",
+        "summary": "Current provider-supplied Incident Response Plan; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 2383,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "1.1",
+        "last_update": "2026-11-25",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "IEC-CSO-EFR",
+          "IEC-CSO-FIR",
+          "KSI-INR-RIR"
+        ]
+      },
+      {
+        "name": "A12-Risk-Management-Policy",
+        "filename": "A12-Risk-Management-Policy.pdf",
+        "package_path": "05-evidence/provider-responses/A12-Risk-Management-Policy.pdf",
+        "summary": "Current provider-supplied Risk Management Policy; federal addenda supplement the enterprise policy without editing original evidence.",
+        "word_count": 3735,
+        "word_count_method": "Whitespace-separated PDF extracted text, including headings/footer; not OCR-estimated.",
+        "current_version": "2.2",
+        "last_update": "2026-11-25",
+        "related_practices": [
+          "CDS-CSO-IRP",
+          "VDR-CSO-RES",
+          "SDR-CSO-FRR"
+        ]
+      },
+      {
+        "name": "Access Control — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "3–7",
+        "summary": "Access Control policy. Historical baseline only; separate November/current provider version takes precedence.",
+        "word_count": 2044,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "24.11.2023",
+        "currentness": "Superseded baseline reference",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Asset Management — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "8–10",
+        "summary": "Asset Management policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 499,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "October 09, 2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Business Continuity and Disaster Recovery — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "11–15",
+        "summary": "Business Continuity and Disaster Recovery policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 1469,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "10.12.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Code of Conduct — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "16–19",
+        "summary": "Code of Conduct policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 1033,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "3.0",
+        "last_update": "October 02, 2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Cryptography — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "20–21",
+        "summary": "Cryptography policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 367,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "09.10.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Data Management — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "22–27",
+        "summary": "Data Management policy. Historical baseline only; separate November/current provider version takes precedence.",
+        "word_count": 1804,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "28.11.2023",
+        "currentness": "Superseded baseline reference",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Human Resource Security — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "28–30",
+        "summary": "Human Resource Security policy. Historical baseline only; separate November/current provider version takes precedence.",
+        "word_count": 789,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "03.10.2023",
+        "currentness": "Superseded baseline reference",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Incident Response — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "31–38",
+        "summary": "Incident Response policy. Historical baseline only; separate November/current provider version takes precedence.",
+        "word_count": 2257,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "15.12.2023",
+        "currentness": "Superseded baseline reference",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Information Security — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "39–44",
+        "summary": "Information Security policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 2299,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "09.10.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Information Security Roles and Responsibilities — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "45–49",
+        "summary": "Information Security Roles and Responsibilities policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 820,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "August 08, 2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Operations Security — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "50–55",
+        "summary": "Operations Security policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 1923,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "10.12.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Physical Security — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "56–57",
+        "summary": "Physical Security policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 614,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "05.09.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Risk Management — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "58–65",
+        "summary": "Risk Management policy. Historical baseline only; separate November/current provider version takes precedence.",
+        "word_count": 2504,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "15.11.2023 Date Revised: 15.11.2023",
+        "currentness": "Superseded baseline reference",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Secure Development — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "66–69",
+        "summary": "Secure Development policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 860,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "27.11.2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Third Party Management — Vanta packet section",
+        "filename": "Policy-packet.pdf",
+        "package_path": "05-evidence/latest-vanta/Policy-packet.pdf",
+        "pages": "70–74",
+        "summary": "Third Party Management policy. Included enterprise baseline; export date is not a policy approval or effective date.",
+        "word_count": 1002,
+        "word_count_method": "Whitespace-separated extracted text for stated PDF pages.",
+        "current_version": "Version not explicitly identified in exported section",
+        "last_update": "November 01, 2023",
+        "currentness": "Supplied baseline; no newer revision located",
+        "related_practices": [
+          "CDS-CSO-IRP"
+        ]
+      },
+      {
+        "name": "Current-rule reporting and publication procedure",
+        "filename": "reporting-and-publication-procedure.json / .html",
+        "package_path": "03-ongoing-certification/reporting-and-publication-procedure.json",
+        "summary": "Staged federal inbox, OCR, incident, vulnerability and publication/maintenance procedures; supplements unchanged November source policies after provider adoption.",
+        "word_count": 666,
+        "word_count_method": "Whitespace-delimited JSON serialization including field labels; source procedure is structured JSON.",
+        "current_version": "2026-12-11 / CR26.v33",
+        "last_update": "2026-12-03",
+        "related_practices": [
+          "AFC-CSO-INB",
+          "CCM-OCR-AVL",
+          "IEC-CSO-DPR",
+          "IEC-CSO-FIR",
+          "VDR-CSO-FAV",
+          "CDS-CSO-CBF"
+        ],
+        "approval": "Pending provider adoption"
+      }
+    ]
+  },
+  "minimumAssessmentScope": {
+    "summary": "Dossier Profile, Development Program/Clinical Laddering and Learn operate in the existing multi-tenant AWS production environment, us-west-1. Dossier reports Learn cutover on October 27, 2026 and post-cutover fixes through November 16. November 25 provider-supplied inventory shows three US servers (Profile production, Learn, Twingate connector) with scans and one Singapore server outside DFG customer hosting. Aurora and Learn SQL Server remain in scope. At the December 8 closeout meeting, Dossier reported the AWS migration and remaining old Azure environment cleanup complete. Exact cleanup date and fresh independent testing were not supplied. Common security-affecting dependencies remain in scope. Singapore customer workloads are excluded; common administrators, Google identity, source/build/release, support and other security-affecting dependencies remain in the assessment scope.",
+    "derivation": "Provider E11 November 25 inventory, A02/A06 architecture and screenshots, G03 scope decisions, then corroborating current Vanta exports; normalized by component/dependency role. Not a live discovery scan. Export populations are not assumed identical to DFG.",
+    "dataScope": "Permitted: workforce identity/employment, competency, education/training, license/credential, evaluation and sign-off records. Prohibited: patient/clinical PHI, CUI, classified or above-FIPS-199-Low information, SSNs/other government IDs, and financial account/payment-card data. File-type allowlisting is not semantic screening. Customer guidance and contract terms enforce content restrictions; no DLP/content screening is claimed. Data Management Policy v2.1 allows export for 30 days after contract end, production deletion within 90 days, daily backups for 30 days and monthly backups for 12 months. Customer data can persist in backups up to 12 months after production deletion; no destruction certificate is offered.",
+    "detailedInventoryPackagePath": "01-package-overview/minimum-assessment-scope.json",
+    "componentGroups": [
+      "US Profile / Development Program production",
+      "US Learn production",
+      "US databases, networking, encrypted storage and backups",
+      "Shared identity, source/build/release, support, administration and monitoring"
+    ],
+    "classification": "Provider-published Low/Low/Low; not an agency ATO or awarded certification",
+    "meetingUpdate": "Provider confirmed scope continuity and migration/old-environment cleanup by December 8. Shared security dependencies remain included. No new independent test."
+  },
+  "x-release": {
+    "status": "Point-in-time submission package; provider release prerequisites remain",
+    "fedrampID": "FR2700137041",
+    "profile": "20x / Program / A",
+    "ruleVersion": "CR26.v33",
+    "canonicalPublicCpoUri": "https://info.dossier.com/hubfs/FedRAMP/dossier-certification-package-overview.json",
+    "optionalFedRampIvvElected": false,
+    "certifiedServicesMeaning": "Proposed services in target scope; no certification has been awarded by this preparation.",
+    "providerVerification": null,
+    "hostingChecksComplete": false,
+    "meetingDate": "2026-12-08"
+  },
+  "x-nextOcrConfirmation": "Roger Lee confirmed on December 19, 2026: next OCR target March 11, 2027, replacing the earlier December 31, 2026 target.",
   "ZD_frid_retro": "FR2700137041",
   "id_matches_expected": true
 }
