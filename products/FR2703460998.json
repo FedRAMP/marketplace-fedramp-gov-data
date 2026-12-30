@@ -1,14 +1,17 @@
 {
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "serviceIdentification": {
     "providerName": "Legora",
     "serviceName": "Legora",
     "serviceAcronym": "LEGORA",
-    "serviceDescription": "## Offering\n\nLegora is an AI workspace for legal teams: legal research, document review, drafting, and legal and regulatory monitoring in one place. Counsel work in Legora or directly in Word or Outlook, across large volumes of documents, with every answer cited to the authority or document it came from. The proposed listing covers the Legora SaaS offering delivered through its commercial U.S. environment. The features and information types available for each federal use will be agreed with the agency.\n\n## Listing status\n\nLegora is preparing an Initial Implementation Marketplace listing request under FedRAMP 20x.\n\nLast updated: 2026-11-05.\n\n## Intended agency use\n\nUse type: Direct Use.\n\nScope: Proposed scope for provider review.\n\nLegora intends federal agency counsel to use its workspace directly, in a federal agency information system that will receive an Authorization to Operate. The intended use is the day-to-day legal work every agency carries: FOIA and other records requests, employment matters, contracting and procurement, and litigation and investigations. In each case counsel are working through large volumes of agency records, researching the statutes and regulations that apply to the agency, and preparing drafts for attorney review. An initial evaluation would use public or synthetic material. The agency would determine permissible data and authorize use.\n\n## Secure configuration guidance\n\nApplicable guidance and a public reference will be confirmed for the proposed offering before the listing request.\n\n## Progress\n\nUpdate cadence: At least quarterly.\n\nNext review target: 2027-02-04.\n\n### Prepare the Marketplace listing\n\nTarget: Before the listing request.\n\nProgress: Public overview and JSON drafted for review.\n\nNext action: Approve the listing facts, publish the public files and validate their live URLs.\n\n### Request Initial Implementation status\n\nTarget: After public content approval and live validation.\n\nProgress: Request materials prepared for review.\n\nNext action: Submit the provider listing form and retain the acknowledgement.\n\n### Document certification readiness\n\nTarget: Next quarterly progress update.\n\nProgress: A working certification package is being developed.\n\nNext action: Record progress on offering scope, security evidence and the certification application.\n\n### Plan the next assessment\n\nTarget: Within two years of the initial Marketplace listing date.\n\nProgress: Assessment scheduling remains a planning item.\n\nNext action: Document a scheduled Class B, C or D assessment within the required period.",
+    "serviceDescription": "Legora provides AI-powered tools for legal research, document review, drafting and monitoring. Legora is currently pursuing FedRAMP 20x Class A certification. The offering includes the 13 services listed below and operates in Legora’s commercial US production environment.",
     "certificationType": "20x",
-    "fedRampPackageId": "Legora (LEGORA)",
+    "fedRampPackageId": "FR2703460998",
     "ueiNumber": "",
     "website": "https://legora.com",
-    "logo": "https://framerusercontent.com/images/t4E7HtGvgFipxaYtePy1dSQAjks.png"
+    "logo": "https://framerusercontent.com/images/t4E7HtGvgFipxaYtePy1dSQAjks.png",
+    "certificationClass": "A",
+    "certificationPath": "Program"
   },
   "serviceProperties": {
     "serviceType": [
@@ -24,11 +27,33 @@
       "repositoryType": [
         "Trust Center"
       ],
-      "url": "https://security.legora.com/",
-      "repositoryDescription": "Public security overview and access to available assurance documentation.\n\nThe Trust Center provides public security information and an access request process for available assurance documentation. Public FedRAMP listing information is maintained on this page and in its companion JSON.",
-      "authenticationRequired": true,
-      "accessRequestInstructions": "Open the public Trust Center. For restricted documentation, select Request access and complete the access request. Contact fedramp-security@legora.com for help."
-    }
+      "url": "https://security.legora.com",
+      "repositoryDescription": "FedRAMP Trust Center with access instructions.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "Visit https://security.legora.com and select Request access. You will receive an email once access is granted."
+    },
+    "nextOngoingCertificationReportDate": "2027-05-20",
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://support.legora.com/sign-in-and-authentication#for-admins-and-it",
+      "repositoryDescription": "Administrator guide for secure sign-in.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Policies and Procedures"
+        ],
+        "url": "https://security.legora.com",
+        "repositoryDescription": "Policies and procedures available at the user's access level.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Visit https://security.legora.com and select Request access. You will receive an email once access is granted."
+      }
+    ],
+    "availabilityService": "https://status.legora.com/",
+    "documentationOverview": "The Certification Package Overview and Secure Configuration Guide are public. Applicable security policies are available to authorised users through the Trust Center."
   },
   "contactInformation": [
     {
@@ -45,173 +70,137 @@
   "certifiedServices": [
     {
       "serviceName": "Agent",
-      "serviceDescription": "Agent functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Review documents, answer questions and draft summaries.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Editor",
-      "serviceDescription": "Editor functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Draft and revise legal documents with colleagues.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Tabular Review",
-      "serviceDescription": "Tabular Review functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Compare terms across documents and trace findings to the source text.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Workflows",
-      "serviceDescription": "Workflows functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Run repeatable document reviews and generate draft reports.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Legal Research",
-      "serviceDescription": "Legal Research functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Research legal questions and check cited sources.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
-      }
-    },
-    {
-      "serviceName": "Portal",
-      "serviceDescription": "Portal functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
-      "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Monitors",
-      "serviceDescription": "Monitors functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Track regulatory developments by topic and jurisdiction.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Lists",
-      "serviceDescription": "Lists functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Track obligations, owners and deadlines from agreements.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Skills",
-      "serviceDescription": "Skills functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Save and reuse instructions for legal tasks.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Intake",
-      "serviceDescription": "Intake functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Submit, route and track legal requests.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Integrations",
-      "serviceDescription": "Integrations functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Retrieve documents through enabled connectors.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Word add-in",
-      "serviceDescription": "Word add-in functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions. For Word/Outlook add-ins and the mobile app, inclusion describes the associated Legora-operated cloud functionality and cloud-side interfaces. Separately installed agency-managed client software and the agency device layer are outside the FedRAMP cloud-offering scope; their use does not confer a separate FedRAMP certification on the local client.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Review clauses and suggest edits in Microsoft Word.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Outlook add-in",
-      "serviceDescription": "Outlook add-in functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions. For Word/Outlook add-ins and the mobile app, inclusion describes the associated Legora-operated cloud functionality and cloud-side interfaces. Separately installed agency-managed client software and the agency device layer are outside the FedRAMP cloud-offering scope; their use does not confer a separate FedRAMP certification on the local client.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Summarize email threads and draft replies in Outlook.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     },
     {
       "serviceName": "Mobile app",
-      "serviceDescription": "Mobile app functionality is included in the intended Class A offering within the accepted prod-US scope and existing provider restrictions. For Word/Outlook add-ins and the mobile app, inclusion describes the associated Legora-operated cloud functionality and cloud-side interfaces. Separately installed agency-managed client software and the agency device layer are outside the FedRAMP cloud-offering scope; their use does not confer a separate FedRAMP certification on the local client.",
-      "scopeStatus": "Included in intended assessment scope; not yet FedRAMP certified",
+      "serviceDescription": "Review documents and continue conversations with Agent.",
       "securityCategory": {
-        "status": "Not assigned in supplied approved records",
-        "confidentiality": null,
-        "integrity": null,
-        "availability": null,
-        "disposition": "No approved per-service confidentiality, integrity and availability impact categorization has been supplied. The intended FedRAMP Class A designation describes assessment depth and is not a FIPS 199 Low, Moderate or High categorization. No security impact level or achieved certification is asserted."
+        "confidentiality": "Low",
+        "integrity": "Low",
+        "availability": "Low"
       }
     }
   ],
+  "packageMetadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-12-29T09:09:19+00:00",
+    "sourceOfUpdate": "Legora",
+    "certificationStatus": "Initial Implementation",
+    "statusSource": "https://www.fedramp.gov/marketplace/products/FR2703460998/",
+    "certificationPackageOverviewUri": "https://security.legora.com/doc/trust?r=272mlpflr61o4ovdrkfyr&rid=6aec9e7c95c5b505f039b93e"
+  },
+  "listingProgress": "Legora has reviewed all seven security indicators and prepared the Class A package for submission.",
+  "assessmentScope": {
+    "selection": "Legora reviewed inventories, configurations and dependencies for resources that may handle federal customer data or affect its confidentiality, integrity or availability.",
+    "clientScope": "For the Word and Outlook add-ins and the mobile app, the assessment covers only Legora’s cloud services.",
+    "usageConditions": "Use synthetic data only in prompts, uploads, mail and connected sources."
+  },
+  "reportingNote": "Provisional, subject to the certification date.",
   "ZD_frid_retro": "FR2703460998",
-  "id_matches_expected": false
+  "id_matches_expected": true
 }

@@ -28,6 +28,15 @@
       "repositoryDescription": "Cimplifi's trust center, where Cimplifi stores and shares its FedRAMP Certification Data. Its public information can be read by anyone without signing in. The certification package is shared with the parties Cimplifi has given access.",
       "authenticationRequired": true,
       "accessRequestInstructions": "The first page of the trust center says how to ask Cimplifi for access to the certification package. A person who has been given access signs in there through Cimplifi's identity provider, and a system reads the same material through the API the trust center describes."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://support.cimplifi.com/en/articles/5077888",
+      "repositoryDescription": "Cimplifi's guidance for the customer administrators of Cimplifi Government, a page in Cimplifi's support site. It explains how administrator accounts are given, used and removed, and what each security setting an administrator controls does.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "A Cimplifi Government customer signs in to Cimplifi's support site with their Cimplifi Government account. Anyone else can ask Cimplifi for the guidance at support@cimplifi.com."
     }
   },
   "contactInformation": [
@@ -135,7 +144,7 @@
   },
   "metadata": {
     "version": "0.1.0",
-    "lastUpdated": "2026-12-19T22:09:10Z",
+    "lastUpdated": "2026-12-29T13:00:26Z",
     "updateSource": "Cimplifi.Compliance build",
     "responsibleOfficial": {
       "name": "Ari Perlstein",
