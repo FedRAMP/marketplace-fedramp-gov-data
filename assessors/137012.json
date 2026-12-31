@@ -4,13 +4,13 @@
   "a2laId": "137012",
   "a2laAccreditationDate": "2015-03-02",
   "serviceDescription": "GMS Registrar is a Federal Risk Authorization and Management Program (FedRAMP) accredited Third Party Assessment Organization (3PAO) providing security assessments for Cloud Service Providers.",
-  "contactInformation": [
-    {
-      "contactType": "Primary",
-      "contactEmail": "customerservice@gmsaudit.com",
-      "contactName": "Jennifer Plass"
-    }
-  ],
+  "contactInformation": {
+    "pointOfContactName": "Jennifer Plass",
+    "jobTitle": "Certification Director",
+    "email": "customerservice@gmsaudit.com",
+    "phone": "440-460-1760",
+    "companyWebsite": "https://www.gmsaudit.com"
+  },
   "servicesOffered": [
     {
       "serviceName": "FedRAMP assessment"
