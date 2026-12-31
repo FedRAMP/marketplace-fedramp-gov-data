@@ -2,7 +2,7 @@
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "schemaVersion": "0.2.0",
   "publicationStatus": "draft",
-  "lastReviewed": "2026-11-08",
+  "lastReviewed": "2026-12-30",
   "serviceIdentification": {
     "providerName": "Hamming.ai",
     "serviceName": "Hamming",
@@ -43,7 +43,27 @@
       "repositoryDescription": "Public landing page for Hamming security and compliance information. Access to restricted documentation requires approval.",
       "authenticationRequired": false,
       "accessRequestInstructions": "Request access to restricted documentation through https://trust.hamming.ai."
-    }
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Policies and Procedures"
+        ],
+        "url": "https://trust.hamming.ai",
+        "repositoryDescription": "Hamming's security policies and procedures, with a human-readable and machine-readable (JSON) reference listing each document's name, file, summary, word count, current version, date of last update, and related FedRAMP practices.",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Request access through https://trust.hamming.ai, or email security@hamming.ai with the organization, FedRAMP review purpose, and reviewer names and email addresses."
+      },
+      {
+        "repositoryType": [
+          "Availability Reporting"
+        ],
+        "url": "https://hamming.ai/status",
+        "repositoryDescription": "Current and historical availability of the Hamming web app and API over the past 90 days, including availability incidents. Human-readable at https://hamming.ai/status and machine-readable (JSON) at https://hamming.ai/status.json. Served outside the Hamming production environment so it stays available during an outage.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-03-16"
   },
   "contactInformation": [
     {

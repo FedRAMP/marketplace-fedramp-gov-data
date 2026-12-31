@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "8a97e13050",
-    "lastUpdated": "2026-12-29T22:06:05.000Z",
+    "version": "ab974f3db6",
+    "lastUpdated": "2026-12-30T19:55:48.000Z",
     "updateSource": "Automated release pipeline",
     "responsibleOfficial": {
       "pointOfContactName": "Brent Shulman",
@@ -357,7 +357,7 @@
         "useCase": "Desktop application builds, signing, and automatic updates.",
         "usageAndConfiguration": "ToDesktop builds, signs, and distributes the Electron desktop application and its updates to user devices. The application loads app.silkline.ai and bundles only its shell, so federal customer data does not reach ToDesktop.",
         "justification": "Silkline uses ToDesktop to operate the desktop distribution and update channel.",
-        "mitigationMeasures": "The Chief Technology Officer decided on 2026-10-20 that ToDesktop is a third-party resource outside the boundary. macOS builds are signed with Silkline's Developer ID and notarized by Apple, and Windows installers carry an Authenticode signature issued to Silkline, Inc.",
+        "mitigationMeasures": "The Chief Technology Officer decided on 2026-10-20 that ToDesktop is a third-party resource outside the boundary. macOS builds are signed with Silkline's Developer ID and notarized by Apple, and Windows installers carry an Authenticode signature issued to Silkline, Inc. A build reaches users only when the Desktop Release workflow on the main branch releases it, after ToDesktop's auto-update smoke test passes for that build. The release uses a release-only service account credential held in AWS Secrets Manager and readable only by the release job; the credential that builds cannot release.",
         "compensatingControls": "The application installs an update only when its signature matches Silkline's: the Apple team identifier on macOS and the Silkline, Inc. publisher on Windows. ToDesktop posts each release to Rootly, and a Rootly alert workflow alerts the engineering team when the Desktop Release workflow could not have built it."
       },
       {
