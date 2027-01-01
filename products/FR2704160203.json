@@ -1,8 +1,7 @@
 {
   "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
   "schemaVersion": "0.2.0",
-  "publicationStatus": "draft",
-  "lastReviewed": "2026-12-30",
+  "lastReviewed": "2026-12-31",
   "serviceIdentification": {
     "providerName": "Hamming.ai",
     "serviceName": "Hamming",
@@ -80,15 +79,15 @@
   "certifiedServices": [
     {
       "serviceName": "Continuous Testing",
-      "serviceDescription": "Automated evaluations, recurring regression tests, and load testing to assess agent security, quality, and performance. Federal assessment scope and security category are pending confirmation; this is not a certification claim."
+      "serviceDescription": "Automated evaluations, recurring regression tests, and load testing to assess agent security, quality, and performance. Security category: Moderate. Included in the FedRAMP Minimum Assessment Scope. FedRAMP certification is in progress; this service is not yet certified."
     },
     {
       "serviceName": "Runtime Monitoring",
-      "serviceDescription": "Monitor production conversations for security risks, quality issues, and performance changes, with reports and alerts to support investigation. Federal assessment scope and security category are pending confirmation; this is not a certification claim."
+      "serviceDescription": "Monitor production conversations for security risks, quality issues, and performance changes, with reports and alerts to support investigation. Security category: Moderate. Included in the FedRAMP Minimum Assessment Scope. FedRAMP certification is in progress; this service is not yet certified."
     },
     {
       "serviceName": "Red Teaming",
-      "serviceDescription": "Adversarial testing to identify vulnerabilities and evaluate resistance to unsafe or policy-violating behavior. Federal assessment scope and security category are pending confirmation; this is not a certification claim."
+      "serviceDescription": "Adversarial testing to identify vulnerabilities and evaluate resistance to unsafe or policy-violating behavior. Security category: Moderate. Included in the FedRAMP Minimum Assessment Scope. FedRAMP certification is in progress; this service is not yet certified."
     }
   ],
   "advisors": [],

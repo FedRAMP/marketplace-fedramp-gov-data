@@ -1,14 +1,14 @@
 {
   "serviceIdentification": {
-    "fedRampPackageId": "FR2707460378",
-    "providerName": "Medeloop",
+    "providerName": "Medeloop, Inc.",
     "serviceName": "Medeloop Analytics",
     "serviceAcronym": "MLA",
-    "serviceDescription": "Medeloop Analytics is an AI research platform for healthcare data. A researcher asks a clinical or public-health question in plain English; Medeloop's AI research agent designs the study with the researcher, builds the patient cohort, runs the biostatistics, verifies its own results against an independent check, and returns an auditable report with figures, tables and a journal-style abstract. The researcher does not write code.\n\nAnalysis runs inside the cloud account where the data already resides, in isolated microVMs with no internet access, reached only over private cloud networking. Each job receives short-lived, read-only credentials scoped to a single researcher and a single dataset. Raw records are not copied out of the customer environment; what returns to the platform are the results of each analysis step, designed to be aggregate statistics and screened before release.",
+    "serviceDescription": "Medeloop Analytics helps agency researchers design studies, analyze health data, and review reports with figures and tables. Analysis runs in an isolated sandbox in the agency AWS account or a separate Medeloop AWS data account. Step results return to the application. AI providers process prompts and step results.",
     "certificationType": "20x",
     "certificationPath": "Program",
     "certificationClass": "A",
-    "website": "https://medeloop.ai",
+    "fedRampPackageId": "FR2707460378",
+    "website": "https://medeloop.ai/",
     "logo": "https://medeloop.ai/fedramp/medeloop-analytics-logo.png"
   },
   "serviceProperties": {
@@ -26,41 +26,30 @@
         "Trust Center"
       ],
       "url": "https://medeloop.ai/trust",
-      "repositoryDescription": "Public Trust Center. Sets out the independent attestations Medeloop holds, the regulations it operates under, the control frameworks its controls map to, how customer data is protected, and the status of this FedRAMP certification effort. Certification documents and the SOC 2 report are available on request through the contacts listed there.",
-      "authenticationRequired": false
+      "repositoryDescription": "The public Trust Center describes progress and access to the controlled overview, decision record, policies, independent report and reporting examples. Contact security@medeloop.ai for access. FedRAMP reviewers must be able to review all materials without signing an NDA or accepting vendor terms.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "Go to https://trust.medeloop.ai and enter your work email. FedRAMP and GSA staff (fedramp.gov and gsa.gov addresses) receive a one-time code by email with no approval step. Other federal agency staff can request access by emailing security@medeloop.ai with their name, agency and the documents they need. No NDA or acceptance of terms is required. Direct links to individual documents open after sign-in."
     },
-    "additionalRepositories": [
-      {
-        "repositoryType": [
-          "Public Certification Data"
-        ],
-        "url": "https://medeloop.ai/fedramp/",
-        "repositoryDescription": "Public FedRAMP certification data for Medeloop Analytics, including this Certification Package Overview in machine-readable form.",
-        "authenticationRequired": false
-      }
-    ]
+    "nextOngoingCertificationReportDate": "2027-03-28"
   },
   "contactInformation": [
     {
-      "contactType": "Primary",
-      "contactName": "Medeloop FedRAMP Program",
-      "contactEmail": "fedramp@medeloop.ai"
+      "contactType": "Sales",
+      "contactEmail": "sales@medeloop.ai"
     },
     {
       "contactType": "Security",
-      "contactName": "Medeloop Security",
       "contactEmail": "security@medeloop.ai"
-    },
-    {
-      "contactType": "Sales",
-      "contactName": "Medeloop Sales",
-      "contactEmail": "sales@medeloop.ai"
     }
   ],
+  "assessor": {
+    "name": "Prescient Security, LLC.",
+    "assessorID": "202040"
+  },
   "certifiedServices": [
     {
       "serviceName": "Medeloop Analytics",
-      "serviceDescription": "The complete Medeloop Analytics platform: the research agent that designs a study with the researcher, builds the patient cohort, runs the biostatistics, verifies its results against an independent check, and returns an auditable report. Includes the web application, the research agent and supporting services, and the analysis sandbox deployed into the customer cloud account."
+      "serviceDescription": "Analytics web application, AI research agent, cohort selection, isolated analysis, statistical verification and study reports. Moderate security category. Excludes Care, Studies, Grants, legacy analytics, Federated Analysis and Azure and Google Cloud data connections."
     }
   ],
   "ZD_frid_retro": "FR2707460378",
